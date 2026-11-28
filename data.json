@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-28 16:58:24",
-  "generated_at_utc": "2026-11-28T08:58:24Z",
+  "generated_at": "2026-11-29 00:28:02",
+  "generated_at_utc": "2026-11-28T16:28:02Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -29,8 +29,8 @@
   "note": "数据来自 CANNJudge 公开接口 /api/problems/<id>/ranking；history.mine 来自登录接口（本队登录账号的全量提交），history.team 是本队排行榜行的增量快照（含其他队友账号），history.rivals 是公开排行榜前 N 名的增量快照。分数与状态以测试界面为准。"
  },
  "summary": {
-  "score_sum": 297.49,
-  "weighted_sum": 666.32,
+  "score_sum": 306.37,
+  "weighted_sum": 684.19,
   "submitted": 9,
   "passed": 7,
   "total_problems": 10
@@ -51,7 +51,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/concatd",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/concatd/ranking",
    "submitted": true,
-   "rank": 217,
+   "rank": 224,
    "submitter": "everclover",
    "status": "Pass",
    "score": 60.06,
@@ -1213,15 +1213,6 @@
       "n": 5
      },
      {
-      "k": "6a503eb3eb903bac17ae5aa6|6b08eecb85ad43bbe0135d7c",
-      "t": "2026-11-27 10:45:31",
-      "u": "guowenyan",
-      "st": "Pass",
-      "a": 4067.3,
-      "s": 73.14,
-      "n": 5
-     },
-     {
       "k": "6a7f8249a52e0f540a9f19b6|6b0900cf85ad43bbe044c3a3",
       "t": "2026-11-27 12:02:23",
       "u": "louzongzhi",
@@ -1330,51 +1321,6 @@
       "n": 5
      },
      {
-      "k": "6a7f8249a52e0f540a9f19b6|6b0a1d5885ad43bbe0448e5e",
-      "t": "2026-11-28 08:16:24",
-      "u": "louzongzhi",
-      "st": "Pass",
-      "a": 3970.7,
-      "s": 76.42,
-      "n": 5
-     },
-     {
-      "k": "6a7f8249a52e0f540a9f19b6|6b0a1f3785ad43bbe0488183",
-      "t": "2026-11-28 08:24:23",
-      "u": "louzongzhi",
-      "st": "Pass",
-      "a": 4069.3,
-      "s": 73.62,
-      "n": 5
-     },
-     {
-      "k": "6a7f8249a52e0f540a9f19b6|6b0a22f785ad43bbe050c819",
-      "t": "2026-11-28 08:40:23",
-      "u": "louzongzhi",
-      "st": "Pass",
-      "a": 4011.3,
-      "s": 76.5,
-      "n": 5
-     },
-     {
-      "k": "6af5d0a16bd0f9be37df8df2|6b0a24b985ad43bbe054b9ee",
-      "t": "2026-11-28 08:47:53",
-      "u": "benson",
-      "st": "Pass",
-      "a": 4084.0,
-      "s": 73.65,
-      "n": 5
-     },
-     {
-      "k": "6a7f8249a52e0f540a9f19b6|6b0a24db85ad43bbe054ffed",
-      "t": "2026-11-28 08:48:27",
-      "u": "louzongzhi",
-      "st": "Pass",
-      "a": 4050.7,
-      "s": 75.76,
-      "n": 5
-     },
-     {
       "k": "6a5f34e31336c465ba44d08b|6b0a713685ad43bbe02e5586",
       "t": "2026-11-28 14:14:14",
       "u": "Octazen",
@@ -1384,12 +1330,48 @@
       "n": 5
      },
      {
-      "k": "6a7f8249a52e0f540a9f19b6|6b0a7ef685ad43bbe05afdc0",
-      "t": "2026-11-28 15:12:54",
-      "u": "louzongzhi",
+      "k": "6ae9de7e1dac5d235b1380dd|6b0aac3285ad43bbe0f87f51",
+      "t": "2026-11-28 18:25:54",
+      "u": "alreadygamer",
       "st": "Pass",
-      "a": 4029.3,
-      "s": 76.57,
+      "a": 4209.3,
+      "s": 74.36,
+      "n": 5
+     },
+     {
+      "k": "6af6fb506bd0f9be372367d8|6b0ab5e085ad43bbe0151750",
+      "t": "2026-11-28 19:07:12",
+      "u": "wingmob",
+      "st": "Pass",
+      "a": 4088.0,
+      "s": 73.82,
+      "n": 5
+     },
+     {
+      "k": "6aa8ec032d3dd2c5ae459f72|6b0aebb385ad43bbe0b50cec",
+      "t": "2026-11-28 22:56:51",
+      "u": "MinieShu",
+      "st": "Pass",
+      "a": 3864.7,
+      "s": 79.01,
+      "n": 5
+     },
+     {
+      "k": "6af0b2cf6bd0f9be37bf91a0|6b0af23385ad43bbe0c8c9c5",
+      "t": "2026-11-28 23:24:35",
+      "u": "WF_1110",
+      "st": "Pass",
+      "a": 4320.0,
+      "s": 73.51,
+      "n": 5
+     },
+     {
+      "k": "6ae963061dac5d235bfde7f6|6b0afde885ad43bbe0ec165e",
+      "t": "2026-11-29 00:14:32",
+      "u": "风起云渡",
+      "st": "Pass",
+      "a": 4100.0,
+      "s": 74.09,
       "n": 5
      }
     ],
@@ -1422,7 +1404,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 444,
+   "rank": 452,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.26,
@@ -2573,6 +2555,33 @@
       "a": 3686.7,
       "s": 79.33,
       "n": 5
+     },
+     {
+      "k": "6ae824731dac5d235b981aca|6b0aad4a85ad43bbe0fbd7ee",
+      "t": "2026-11-28 18:30:34",
+      "u": "hunb",
+      "st": "Pass",
+      "a": 3752.8,
+      "s": 78.99,
+      "n": 5
+     },
+     {
+      "k": "6ae84a931dac5d235be88217|6b0afa8385ad43bbe0e147f0",
+      "t": "2026-11-29 00:00:03",
+      "u": "18215908644",
+      "st": "Pass",
+      "a": 3786.0,
+      "s": 79.34,
+      "n": 5
+     },
+     {
+      "k": "6aec3c0b1dac5d235b991ede|6b0afc7a85ad43bbe0e7abe6",
+      "t": "2026-11-29 00:08:26",
+      "u": "ff66ccff",
+      "st": "Pass",
+      "a": 3765.3,
+      "s": 78.53,
+      "n": 5
      }
     ],
     "team": [
@@ -2604,7 +2613,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/ctclossv2",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/ctclossv2/ranking",
    "submitted": true,
-   "rank": 551,
+   "rank": 556,
    "submitter": "everclover",
    "status": "Compile Error",
    "score": 0.0,
@@ -4279,33 +4288,6 @@
       "n": 5
      },
      {
-      "k": "6ae88e711dac5d235b778a20|6b0a18bc85ad43bbe03abd5d",
-      "t": "2026-11-28 07:56:44",
-      "u": "一家Dumb Rock_四宫宁月",
-      "st": "Pass",
-      "a": 4370.0,
-      "s": 79.29,
-      "n": 5
-     },
-     {
-      "k": "6ae88e711dac5d235b778a20|6b0a1f9085ad43bbe0494865",
-      "t": "2026-11-28 08:25:52",
-      "u": "一家Dumb Rock_四宫宁月",
-      "st": "Pass",
-      "a": 4339.3,
-      "s": 74.49,
-      "n": 5
-     },
-     {
-      "k": "6ae416151dac5d235b2dbc6a|6b0a221a85ad43bbe04ee11c",
-      "t": "2026-11-28 08:36:42",
-      "u": "columbinahypo",
-      "st": "Pass",
-      "a": 5000.7,
-      "s": 57.52,
-      "n": 5
-     },
-     {
       "k": "6ae88e711dac5d235b778a20|6b0a2aac85ad43bbe0632c86",
       "t": "2026-11-28 09:13:16",
       "u": "一家Dumb Rock_四宫宁月",
@@ -4315,129 +4297,75 @@
       "n": 5
      },
      {
-      "k": "6addbd081dac5d235b76f0d7|6b0a4fcf85ad43bbe0cb35a1",
-      "t": "2026-11-28 11:51:43",
-      "u": "STUrabbit",
-      "st": "Pass",
-      "a": 5291.3,
-      "s": 57.54,
-      "n": 5
-     },
-     {
-      "k": "6afdb85d85ad43bbe06c9b12|6b0a6f3785ad43bbe0281bf2",
-      "t": "2026-11-28 14:05:43",
-      "u": "gcw_XMfgpeLP",
-      "st": "Pass",
-      "a": 5100.7,
-      "s": 57.86,
-      "n": 5
-     },
-     {
-      "k": "6ae202751dac5d235b7b0eea|6b0a786385ad43bbe0457900",
-      "t": "2026-11-28 14:44:51",
+      "k": "6ae202751dac5d235b7b0eea|6b0a9b4f85ad43bbe0be0556",
+      "t": "2026-11-28 17:13:51",
       "u": "托马头",
       "st": "Pass",
-      "a": 4480.0,
-      "s": 70.21,
+      "a": 4627.3,
+      "s": 71.37,
       "n": 5
      },
      {
-      "k": "6ae968a61dac5d235b0aa82f|6b0a791c85ad43bbe047cfd5",
-      "t": "2026-11-28 14:47:57",
+      "k": "6afdb85d85ad43bbe06c9b12|6b0acb2c85ad43bbe04eed63",
+      "t": "2026-11-28 20:38:04",
+      "u": "gcw_XMfgpeLP",
+      "st": "Pass",
+      "a": 4998.0,
+      "s": 59.54,
+      "n": 5
+     },
+     {
+      "k": "6b0a77d585ad43bbe043b5dd|6b0ad21785ad43bbe0625842",
+      "t": "2026-11-28 21:07:35",
+      "u": "lipy23",
+      "st": "Pass",
+      "a": 5000.7,
+      "s": 64.56,
+      "n": 5
+     },
+     {
+      "k": "6aba24d1694b590c3cc4f772|6b0ae64485ad43bbe0a45732",
+      "t": "2026-11-28 22:33:40",
+      "u": "budi",
+      "st": "Pass",
+      "a": 4944.7,
+      "s": 62.95,
+      "n": 5
+     },
+     {
+      "k": "6ae9a21a1dac5d235b8d76fe|6b0ae93885ad43bbe0ad2698",
+      "t": "2026-11-28 22:46:16",
+      "u": "phdexe",
+      "st": "Pass",
+      "a": 5150.4,
+      "s": 59.82,
+      "n": 5
+     },
+     {
+      "k": "6ae968a61dac5d235b0aa82f|6b0af77a85ad43bbe0d8301f",
+      "t": "2026-11-28 23:47:06",
       "u": "HUA",
       "st": "Pass",
-      "a": 4831.3,
-      "s": 57.97,
+      "a": 4461.3,
+      "s": 64.45,
       "n": 5
      },
      {
-      "k": "6aba24d1694b590c3cc4f772|6b0a86f585ad43bbe074f165",
-      "t": "2026-11-28 15:47:01",
-      "u": "budi",
+      "k": "6ae8745d1dac5d235b3fbcc5|6b0af86d85ad43bbe0db0c41",
+      "t": "2026-11-28 23:51:09",
+      "u": "AAA芯片批发孟姐",
       "st": "Pass",
-      "a": 5099.3,
-      "s": 60.4,
+      "a": 4986.0,
+      "s": 63.9,
       "n": 5
      },
      {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a8b4b85ad43bbe0842304",
-      "t": "2026-11-28 16:05:31",
-      "u": "KousakaReina",
+      "k": "6ab8d2f9694b590c3c04032a|6b0aff2085ad43bbe0efc35d",
+      "t": "2026-11-29 00:19:44",
+      "u": "CQ668",
       "st": "Pass",
-      "a": 5226.0,
-      "s": 60.58,
-      "n": 5
-     },
-     {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a8dee85ad43bbe08db68a",
-      "t": "2026-11-28 16:16:46",
-      "u": "KousakaReina",
-      "st": "Pass",
-      "a": 5221.3,
-      "s": 59.36,
-      "n": 5
-     },
-     {
-      "k": "6aba24d1694b590c3cc4f772|6b0a8e1b85ad43bbe08e4e58",
-      "t": "2026-11-28 16:17:31",
-      "u": "budi",
-      "st": "Pass",
-      "a": 5142.7,
-      "s": 58.8,
-      "n": 5
-     },
-     {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a8f3785ad43bbe0923207",
-      "t": "2026-11-28 16:22:15",
-      "u": "KousakaReina",
-      "st": "Pass",
-      "a": 5210.7,
-      "s": 60.37,
-      "n": 5
-     },
-     {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a912285ad43bbe098bf6c",
-      "t": "2026-11-28 16:30:26",
-      "u": "KousakaReina",
-      "st": "Pass",
-      "a": 5166.7,
-      "s": 59.76,
-      "n": 5
-     },
-     {
-      "k": "6aba24d1694b590c3cc4f772|6b0a917085ad43bbe099cf04",
-      "t": "2026-11-28 16:31:44",
-      "u": "budi",
-      "st": "Pass",
-      "a": 5060.7,
-      "s": 60.01,
-      "n": 5
-     },
-     {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a93d185ad43bbe0a22938",
-      "t": "2026-11-28 16:41:53",
-      "u": "KousakaReina",
-      "st": "Pass",
-      "a": 5094.7,
-      "s": 60.1,
-      "n": 5
-     },
-     {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a954e85ad43bbe0a764f0",
-      "t": "2026-11-28 16:48:14",
-      "u": "KousakaReina",
-      "st": "Pass",
-      "a": 5153.3,
-      "s": 59.93,
-      "n": 5
-     },
-     {
-      "k": "6aba24d1694b590c3cc4f772|6b0a960085ad43bbe0a9f558",
-      "t": "2026-11-28 16:51:12",
-      "u": "budi",
-      "st": "Pass",
-      "a": 5154.0,
-      "s": 60.21,
+      "a": 4860.7,
+      "s": 61.15,
       "n": 5
      }
     ],
@@ -4479,10 +4407,10 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 177,
+   "rank": 181,
    "submitter": "everclover",
    "status": "Pass",
-   "score": 42.88,
+   "score": 42.86,
    "submit_time": "2026-11-10 00:21:43",
    "submission_id": "6af1f3176bd0f9be37e9f499",
    "testcases": [
@@ -5677,15 +5605,6 @@
       "n": 5
      },
      {
-      "k": "6a83f5a8a52e0f540abcd826|6b09094085ad43bbe05b755b",
-      "t": "2026-11-27 12:38:24",
-      "u": "xdz997",
-      "st": "Pass",
-      "a": 6400.0,
-      "s": 61.98,
-      "n": 5
-     },
-     {
       "k": "6abb247f694b590c3c67911e|6b09111a85ad43bbe0727372",
       "t": "2026-11-27 13:11:54",
       "u": "wwq233",
@@ -5808,24 +5727,6 @@
       "u": "Clean",
       "st": "Pass",
       "a": 5646.0,
-      "s": 66.39,
-      "n": 5
-     },
-     {
-      "k": "6ae9a8c21dac5d235b9c555d|6b0a87aa85ad43bbe0773cbc",
-      "t": "2026-11-28 15:50:02",
-      "u": "Xiaoxi",
-      "st": "Pass",
-      "a": 5198.7,
-      "s": 65.51,
-      "n": 5
-     },
-     {
-      "k": "6ae9a8c21dac5d235b9c555d|6b0a8ef485ad43bbe09141dc",
-      "t": "2026-11-28 16:21:08",
-      "u": "Xiaoxi",
-      "st": "Pass",
-      "a": 5088.0,
       "s": 66.34,
       "n": 5
      },
@@ -5835,7 +5736,43 @@
       "u": "Xiaoxi",
       "st": "Pass",
       "a": 5069.3,
-      "s": 68.82,
+      "s": 68.78,
+      "n": 5
+     },
+     {
+      "k": "6af6fb506bd0f9be372367d8|6b0aa28385ad43bbe0d8f6b6",
+      "t": "2026-11-28 17:44:35",
+      "u": "wingmob",
+      "st": "Pass",
+      "a": 4863.3,
+      "s": 72.82,
+      "n": 5
+     },
+     {
+      "k": "6abb247f694b590c3c67911e|6b0ae10885ad43bbe09409bc",
+      "t": "2026-11-28 22:11:20",
+      "u": "wwq233",
+      "st": "Pass",
+      "a": 5405.3,
+      "s": 63.21,
+      "n": 5
+     },
+     {
+      "k": "6ae6b0d51dac5d235bb95da0|6b0afe1d85ad43bbe0ecb270",
+      "t": "2026-11-29 00:15:25",
+      "u": "风起云都",
+      "st": "Pass",
+      "a": 5085.3,
+      "s": 68.92,
+      "n": 5
+     },
+     {
+      "k": "6ae8745d1dac5d235b3fbcc5|6b0afeea85ad43bbe0ef1f61",
+      "t": "2026-11-29 00:18:50",
+      "u": "AAA芯片批发孟姐",
+      "st": "Pass",
+      "a": 5083.3,
+      "s": 70.49,
       "n": 5
      }
     ],
@@ -5868,10 +5805,10 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 221,
+   "rank": 224,
    "submitter": "tomatorigid",
    "status": "Pass",
-   "score": 33.58,
+   "score": 33.29,
    "submit_time": "2026-11-28 01:39:45",
    "submission_id": "6b09c06185ad43bbe0682dfe",
    "testcases": [
@@ -5880,14 +5817,14 @@
      "status": "Pass",
      "time": 5986.7,
      "precision": 1,
-     "best": 3976.7
+     "best": 3953.3
     },
     {
      "i": 2,
      "status": "Pass",
      "time": 5840.0,
      "precision": 1,
-     "best": 3903.3
+     "best": 3900.0
     },
     {
      "i": 3,
@@ -5901,14 +5838,14 @@
      "status": "Pass",
      "time": 6233.3,
      "precision": 1,
-     "best": 4020.0
+     "best": 3986.7
     },
     {
      "i": 5,
      "status": "Pass",
      "time": 7593.3,
      "precision": 1,
-     "best": 4113.3
+     "best": 4053.3
     },
     {
      "i": 6,
@@ -7543,30 +7480,12 @@
       "n": 5
      },
      {
-      "k": "6ab212600304f72a563a8b96|6b0a1aeb85ad43bbe03f45b4",
-      "t": "2026-11-28 08:06:03",
-      "u": "negativeone",
-      "st": "Pass",
-      "a": 4926.0,
-      "s": 57.73,
-      "n": 5
-     },
-     {
-      "k": "6ae9a21a1dac5d235b8d76fe|6b0a242d85ad43bbe05380ca",
-      "t": "2026-11-28 08:45:33",
-      "u": "phdexe",
-      "st": "Pass",
-      "a": 4907.3,
-      "s": 60.1,
-      "n": 5
-     },
-     {
       "k": "6aeb4a9a1dac5d235bde135e|6b0a2e9985ad43bbe06d4e5d",
       "t": "2026-11-28 09:30:01",
       "u": "suluo278",
       "st": "Pass",
       "a": 4837.3,
-      "s": 59.06,
+      "s": 57.92,
       "n": 5
      },
      {
@@ -7575,79 +7494,52 @@
       "u": "Clean",
       "st": "Pass",
       "a": 4534.8,
-      "s": 55.54,
+      "s": 54.73,
       "n": 5
      },
      {
-      "k": "6ae87f131dac5d235b57654b|6b0a86cb85ad43bbe07464f2",
-      "t": "2026-11-28 15:46:19",
+      "k": "6af3e30f6bd0f9be3737f822|6b0a994385ad43bbe0b67be8",
+      "t": "2026-11-28 17:05:07",
+      "u": "zombie",
+      "st": "Pass",
+      "a": 4866.0,
+      "s": 55.19,
+      "n": 5
+     },
+     {
+      "k": "6ae87f131dac5d235b57654b|6b0a9f2685ad43bbe0cc3e21",
+      "t": "2026-11-28 17:30:14",
       "u": "Tomorrow",
       "st": "Pass",
-      "a": 4896.7,
-      "s": 55.66,
+      "a": 4854.0,
+      "s": 55.22,
       "n": 5
      },
      {
-      "k": "6af6fb506bd0f9be372367d8|6b0a895485ad43bbe07cff94",
-      "t": "2026-11-28 15:57:08",
+      "k": "6af6fb506bd0f9be372367d8|6b0ab3c985ad43bbe00f5db3",
+      "t": "2026-11-28 18:58:17",
       "u": "wingmob",
       "st": "Pass",
-      "a": 4850.0,
-      "s": 52.86,
+      "a": 4682.7,
+      "s": 57.6,
       "n": 5
      },
      {
-      "k": "6af3e30f6bd0f9be3737f822|6b0a8c4585ad43bbe0878bb1",
-      "t": "2026-11-28 16:09:41",
-      "u": "zombie",
+      "k": "6ab269a90304f72a566f0a8f|6b0ad09685ad43bbe05ddf8e",
+      "t": "2026-11-28 21:01:10",
+      "u": "zz6",
       "st": "Pass",
-      "a": 4862.7,
-      "s": 55.89,
+      "a": 4202.7,
+      "s": 64.63,
       "n": 5
      },
      {
-      "k": "6af3e30f6bd0f9be3737f822|6b0a8eb585ad43bbe0906de4",
-      "t": "2026-11-28 16:20:05",
-      "u": "zombie",
+      "k": "6ae72cd11dac5d235b35aea6|6b0adc5085ad43bbe0851466",
+      "t": "2026-11-28 21:51:12",
+      "u": "HyperVoid",
       "st": "Pass",
-      "a": 4853.3,
-      "s": 56.65,
-      "n": 5
-     },
-     {
-      "k": "6af3e30f6bd0f9be3737f822|6b0a911c85ad43bbe098a69b",
-      "t": "2026-11-28 16:30:20",
-      "u": "zombie",
-      "st": "Pass",
-      "a": 4901.3,
-      "s": 53.11,
-      "n": 5
-     },
-     {
-      "k": "6af3e30f6bd0f9be3737f822|6b0a92ab85ad43bbe09e28ce",
-      "t": "2026-11-28 16:36:59",
-      "u": "zombie",
-      "st": "Pass",
-      "a": 4700.7,
-      "s": 57.46,
-      "n": 5
-     },
-     {
-      "k": "6af3e30f6bd0f9be3737f822|6b0a942685ad43bbe0a33e99",
-      "t": "2026-11-28 16:43:18",
-      "u": "zombie",
-      "st": "Pass",
-      "a": 4878.7,
-      "s": 56.4,
-      "n": 5
-     },
-     {
-      "k": "6af3e30f6bd0f9be3737f822|6b0a964b85ad43bbe0ab10df",
-      "t": "2026-11-28 16:52:27",
-      "u": "zombie",
-      "st": "Pass",
-      "a": 4754.7,
-      "s": 55.39,
+      "a": 4397.3,
+      "s": 54,
       "n": 5
      }
     ],
@@ -8068,10 +7960,10 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 298,
+   "rank": 305,
    "submitter": "tomatorigid",
    "status": "Pass",
-   "score": 23.86,
+   "score": 23.84,
    "submit_time": "2026-11-23 14:58:50",
    "submission_id": "6b03e42a85ad43bbe0f7c8cd",
    "testcases": [
@@ -9860,39 +9752,12 @@
       "n": 5
      },
      {
-      "k": "6ae9ae7e1dac5d235ba8caad|6b0a1b0885ad43bbe03f87fd",
-      "t": "2026-11-28 08:06:32",
-      "u": "13339689393",
-      "st": "Pass",
-      "a": 4602.7,
-      "s": 55.13,
-      "n": 5
-     },
-     {
       "k": "6ae9ae7e1dac5d235ba8caad|6b0a39a385ad43bbe08af874",
       "t": "2026-11-28 10:17:07",
       "u": "13339689393",
       "st": "Pass",
       "a": 4698.7,
-      "s": 58.21,
-      "n": 5
-     },
-     {
-      "k": "6af13f686bd0f9be3790bd28|6b0a456d85ad43bbe0acb870",
-      "t": "2026-11-28 11:07:25",
-      "u": "15985662180Gyq",
-      "st": "Pass",
-      "a": 4380.7,
-      "s": 53.51,
-      "n": 5
-     },
-     {
-      "k": "6ae834821dac5d235bb8eede|6b0a6ebf85ad43bbe026c675",
-      "t": "2026-11-28 14:03:43",
-      "u": "Usagi537",
-      "st": "Pass",
-      "a": 4734.7,
-      "s": 53.16,
+      "s": 58.04,
       "n": 5
      },
      {
@@ -9901,52 +9766,61 @@
       "u": "ff66ccff",
       "st": "Pass",
       "a": 4158.7,
-      "s": 55.08,
+      "s": 54.91,
       "n": 5
      },
      {
-      "k": "6ae762991dac5d235b78a290|6b0a8c2585ad43bbe0871a5f",
-      "t": "2026-11-28 16:09:09",
+      "k": "6ae824731dac5d235b981aca|6b0ae23f85ad43bbe097d914",
+      "t": "2026-11-28 22:16:31",
+      "u": "hunb",
+      "st": "Pass",
+      "a": 3976.7,
+      "s": 65.94,
+      "n": 5
+     },
+     {
+      "k": "6ae762991dac5d235b78a290|6b0ae31d85ad43bbe09a89d4",
+      "t": "2026-11-28 22:20:13",
       "u": "xielizhi",
       "st": "Pass",
-      "a": 3886.1,
-      "s": 72.09,
+      "a": 4038.0,
+      "s": 69.1,
       "n": 5
      },
      {
-      "k": "6ae73f541dac5d235b4a6dca|6b0a8dc485ad43bbe08d123b",
-      "t": "2026-11-28 16:16:04",
-      "u": "HHHzy",
+      "k": "6ae5f03b1dac5d235bf9422f|6b0afaf285ad43bbe0e2b8bc",
+      "t": "2026-11-29 00:01:54",
+      "u": "VincentttWang",
       "st": "Pass",
-      "a": 3897.3,
-      "s": 71.25,
+      "a": 3994.7,
+      "s": 71.77,
       "n": 5
      },
      {
-      "k": "6ae433291dac5d235b47d081|6b0a8fe685ad43bbe0948243",
-      "t": "2026-11-28 16:25:10",
-      "u": "R_232",
+      "k": "6ab269a90304f72a566f0a8f|6b0afdfd85ad43bbe0ec4fbb",
+      "t": "2026-11-29 00:14:53",
+      "u": "zz6",
       "st": "Pass",
-      "a": 4064.0,
-      "s": 71.02,
+      "a": 3836.0,
+      "s": 73.55,
       "n": 5
      },
      {
-      "k": "6ae762991dac5d235b78a290|6b0a918d85ad43bbe09a37d4",
-      "t": "2026-11-28 16:32:13",
-      "u": "xielizhi",
+      "k": "6aeb4a9a1dac5d235bde135e|6b0afe4e85ad43bbe0ed4dda",
+      "t": "2026-11-29 00:16:14",
+      "u": "suluo278",
       "st": "Pass",
-      "a": 3996.7,
-      "s": 73.07,
+      "a": 4276.7,
+      "s": 67.98,
       "n": 5
      },
      {
-      "k": "6ae73f541dac5d235b4a6dca|6b0a933785ad43bbe0a0172b",
-      "t": "2026-11-28 16:39:19",
-      "u": "HHHzy",
+      "k": "6a9bbc87bf41025d604974d4|6b0afeb485ad43bbe0ee80ca",
+      "t": "2026-11-29 00:17:56",
+      "u": "Csure",
       "st": "Pass",
-      "a": 3977.3,
-      "s": 69.32,
+      "a": 4195.3,
+      "s": 62.44,
       "n": 5
      }
     ],
@@ -10352,7 +10226,7 @@
    "rank": 279,
    "submitter": "tomatorigid",
    "status": "Pass",
-   "score": 46.84,
+   "score": 46.71,
    "submit_time": "2026-11-27 16:36:24",
    "submission_id": "6b09410885ad43bbe000b997",
    "testcases": [
@@ -11367,15 +11241,6 @@
       "n": 5
      },
      {
-      "k": "6ae9e5ae1dac5d235b23c54a|6b093c7d85ad43bbe0f313dd",
-      "t": "2026-11-27 16:17:01",
-      "u": "Wh666adw",
-      "st": "Pass",
-      "a": 4194.0,
-      "s": 74.26,
-      "n": 5
-     },
-     {
       "k": "6ae7f9421dac5d235b49e15b|6b095f0785ad43bbe0516c8e",
       "t": "2026-11-27 18:44:23",
       "u": "18122956351",
@@ -11475,102 +11340,39 @@
       "n": 5
      },
      {
-      "k": "6ae9d98b1dac5d235b07f1d6|6b0a1b7a85ad43bbe0408219",
-      "t": "2026-11-28 08:08:26",
-      "u": "Doublesev",
-      "st": "Pass",
-      "a": 3844.0,
-      "s": 79.78,
-      "n": 5
-     },
-     {
-      "k": "6ae9d98b1dac5d235b07f1d6|6b0a1e2a85ad43bbe0464e16",
-      "t": "2026-11-28 08:19:54",
-      "u": "Doublesev",
-      "st": "Pass",
-      "a": 3817.3,
-      "s": 79.31,
-      "n": 5
-     },
-     {
-      "k": "6ac790c9694b590c3ce44d2e|6b0a1edd85ad43bbe047ced0",
-      "t": "2026-11-28 08:22:54",
-      "u": "Ray汐",
-      "st": "Pass",
-      "a": 4005.3,
-      "s": 74.31,
-      "n": 5
-     },
-     {
-      "k": "6ae9d98b1dac5d235b07f1d6|6b0a20d685ad43bbe04c2591",
-      "t": "2026-11-28 08:31:18",
-      "u": "Doublesev",
-      "st": "Pass",
-      "a": 3925.3,
-      "s": 76.84,
-      "n": 5
-     },
-     {
-      "k": "6ac790c9694b590c3ce44d2e|6b0a241b85ad43bbe0534b9d",
-      "t": "2026-11-28 08:45:15",
-      "u": "Ray汐",
-      "st": "Pass",
-      "a": 3876.0,
-      "s": 74.78,
-      "n": 5
-     },
-     {
-      "k": "6ae9d98b1dac5d235b07f1d6|6b0a245085ad43bbe053c75b",
-      "t": "2026-11-28 08:46:08",
-      "u": "Doublesev",
-      "st": "Pass",
-      "a": 3755.3,
-      "s": 85.34,
-      "n": 5
-     },
-     {
       "k": "6ae7347f1dac5d235b3d4559|6b0a74e585ad43bbe03a5c11",
       "t": "2026-11-28 14:29:57",
       "u": "Aiwitch",
       "st": "Pass",
       "a": 4157.3,
-      "s": 75.75,
+      "s": 75.39,
       "n": 5
      },
      {
-      "k": "6ac790c9694b590c3ce44d2e|6b0a7c4185ad43bbe05261a6",
-      "t": "2026-11-28 15:01:21",
-      "u": "Ray汐",
+      "k": "6af6fb506bd0f9be372367d8|6b0ab23a85ad43bbe00a8216",
+      "t": "2026-11-28 18:51:38",
+      "u": "wingmob",
       "st": "Pass",
-      "a": 3876.0,
-      "s": 74.43,
+      "a": 3966.0,
+      "s": 77.78,
       "n": 5
      },
      {
-      "k": "6ae9d98b1dac5d235b07f1d6|6b0a871085ad43bbe07550e4",
-      "t": "2026-11-28 15:47:28",
-      "u": "Doublesev",
+      "k": "6ae5e9dd1dac5d235bf2178b|6b0adc2685ad43bbe0847837",
+      "t": "2026-11-28 21:50:30",
+      "u": "axuan",
       "st": "Pass",
-      "a": 3827.3,
-      "s": 77.73,
+      "a": 3653.5,
+      "s": 90.41,
       "n": 5
      },
      {
-      "k": "6ae9d98b1dac5d235b07f1d6|6b0a913f85ad43bbe099258c",
-      "t": "2026-11-28 16:30:55",
-      "u": "Doublesev",
+      "k": "6ab55a77694b590c3c472923|6b0af97185ad43bbe0de22ef",
+      "t": "2026-11-28 23:55:29",
+      "u": "QQQ_QWQ",
       "st": "Pass",
-      "a": 3744.7,
-      "s": 81.87,
-      "n": 5
-     },
-     {
-      "k": "6ae9d98b1dac5d235b07f1d6|6b0a93fd85ad43bbe0a2b3f5",
-      "t": "2026-11-28 16:42:37",
-      "u": "Doublesev",
-      "st": "Pass",
-      "a": 3991.3,
-      "s": 79.26,
+      "a": 3970.7,
+      "s": 78.47,
       "n": 5
      }
     ],
@@ -12243,45 +12045,45 @@
    "url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter/ranking",
    "submitted": true,
-   "rank": 109,
+   "rank": 78,
    "submitter": "tomatorigid",
    "status": "Pass",
-   "score": 56.01,
-   "submit_time": "2026-11-28 06:06:28",
-   "submission_id": "6b09fee485ad43bbe0039290",
+   "score": 65.35,
+   "submit_time": "2026-11-29 00:21:05",
+   "submission_id": "6b0aff7185ad43bbe0f0e164",
    "testcases": [
     {
      "i": 1,
      "status": "Pass",
-     "time": 4416.7,
+     "time": 4280.0,
      "precision": 1,
      "best": 3536.7
     },
     {
      "i": 2,
      "status": "Pass",
-     "time": 4703.3,
+     "time": 4433.3,
      "precision": 1,
      "best": 3723.3
     },
     {
      "i": 3,
      "status": "Pass",
-     "time": 4980.0,
+     "time": 4603.3,
      "precision": 1,
      "best": 3770.0
     },
     {
      "i": 4,
      "status": "Pass",
-     "time": 4600.0,
+     "time": 4443.3,
      "precision": 1,
      "best": 3580.0
     },
     {
      "i": 5,
      "status": "Pass",
-     "time": 6263.3,
+     "time": 4933.3,
      "precision": 1,
      "best": 3796.7
     },
@@ -13626,7 +13428,7 @@
       "u": "zzzzzzzz",
       "st": "Pass",
       "a": 3938.0,
-      "s": 85.57,
+      "s": 85.49,
       "n": 5
      },
      {
@@ -13635,16 +13437,7 @@
       "u": "风起云都",
       "st": "Pass",
       "a": 4186.0,
-      "s": 78.32,
-      "n": 5
-     },
-     {
-      "k": "6af6fb506bd0f9be372367d8|6b0a883585ad43bbe0790e7d",
-      "t": "2026-11-28 15:52:21",
-      "u": "wingmob",
-      "st": "Pass",
-      "a": 4074.7,
-      "s": 81.88,
+      "s": 78.26,
       "n": 5
      },
      {
@@ -13653,25 +13446,7 @@
       "u": "阿弥陀佛",
       "st": "Pass",
       "a": 4058.7,
-      "s": 76.84,
-      "n": 5
-     },
-     {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a8c8185ad43bbe0887321",
-      "t": "2026-11-28 16:10:41",
-      "u": "KousakaReina",
-      "st": "Pass",
-      "a": 4201.3,
-      "s": 77.52,
-      "n": 5
-     },
-     {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a8ff385ad43bbe094b32d",
-      "t": "2026-11-28 16:25:23",
-      "u": "KousakaReina",
-      "st": "Pass",
-      "a": 4026.0,
-      "s": 79.08,
+      "s": 76.79,
       "n": 5
      },
      {
@@ -13680,43 +13455,43 @@
       "u": "wingmob",
       "st": "Pass",
       "a": 4121.3,
-      "s": 80.91,
+      "s": 80.85,
       "n": 5
      },
      {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a928d85ad43bbe09dbe56",
-      "t": "2026-11-28 16:36:29",
-      "u": "KousakaReina",
+      "k": "6b0a77d585ad43bbe043b5dd|6b0ad02285ad43bbe05c8886",
+      "t": "2026-11-28 20:59:14",
+      "u": "lipy23",
       "st": "Pass",
-      "a": 3888.7,
-      "s": 80.24,
+      "a": 3985.3,
+      "s": 83.13,
       "n": 5
      },
      {
-      "k": "6aeb147c1dac5d235b66b7db|6b0a946f85ad43bbe0a442a9",
-      "t": "2026-11-28 16:44:31",
-      "u": "ZhaiTong650478",
+      "k": "6ae9d8871dac5d235b058caa|6b0aefb385ad43bbe0c18216",
+      "t": "2026-11-28 23:13:55",
+      "u": "Albert",
       "st": "Pass",
-      "a": 3931.3,
-      "s": 84.43,
+      "a": 4090.0,
+      "s": 80.92,
       "n": 5
      },
      {
-      "k": "6a5b17ce1336c465ba1deb0a|6b0a960d85ad43bbe0aa2b58",
-      "t": "2026-11-28 16:51:25",
-      "u": "KousakaReina",
+      "k": "6abfaf84694b590c3c951169|6b0af14885ad43bbe0c612b4",
+      "t": "2026-11-28 23:20:40",
+      "u": "Xzx",
       "st": "Pass",
-      "a": 4042.7,
-      "s": 79.46,
+      "a": 4002.7,
+      "s": 84.83,
       "n": 5
      },
      {
-      "k": "6aeb147c1dac5d235b66b7db|6b0a964985ad43bbe0ab0b80",
-      "t": "2026-11-28 16:52:25",
-      "u": "ZhaiTong650478",
+      "k": "6aedda946bd0f9be37eae80d|6b0aff0485ad43bbe0ef6330",
+      "t": "2026-11-29 00:19:16",
+      "u": "云渺",
       "st": "Pass",
-      "a": 4075.3,
-      "s": 87.99,
+      "a": 4099.3,
+      "s": 84.27,
       "n": 5
      }
     ],
@@ -13755,6 +13530,15 @@
       "st": "Pass",
       "a": 4992.7,
       "s": 56.02,
+      "n": 5
+     },
+     {
+      "k": "6b0aff7185ad43bbe0f0e164",
+      "t": "2026-11-29 00:21:05",
+      "u": "tomatorigid",
+      "st": "Pass",
+      "a": 4538.6,
+      "s": 65.35,
       "n": 5
      }
     ],
@@ -13921,7 +13705,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad/ranking",
    "submitted": true,
-   "rank": 464,
+   "rank": 465,
    "submitter": "tomatorigid",
    "status": "Wrong Answer",
    "score": 0.0,
@@ -15380,75 +15164,12 @@
       "n": 5
      },
      {
-      "k": "6aec3c0b1dac5d235b991ede|6b0a123685ad43bbe02cdbc6",
-      "t": "2026-11-28 07:28:54",
-      "u": "ff66ccff",
-      "st": "Pass",
-      "a": 4220.0,
-      "s": 70.05,
-      "n": 5
-     },
-     {
-      "k": "6ae88e711dac5d235b778a20|6b0a1eb985ad43bbe04777c2",
-      "t": "2026-11-28 08:22:17",
-      "u": "一家Dumb Rock_四宫宁月",
-      "st": "Pass",
-      "a": 4114.0,
-      "s": 71.7,
-      "n": 5
-     },
-     {
-      "k": "6ae88e711dac5d235b778a20|6b0a215b85ad43bbe04d3e26",
-      "t": "2026-11-28 08:33:31",
-      "u": "一家Dumb Rock_四宫宁月",
-      "st": "Pass",
-      "a": 4034.0,
-      "s": 76.61,
-      "n": 5
-     },
-     {
-      "k": "6aec9da31dac5d235b73bc17|6b0a217585ad43bbe04d78ff",
-      "t": "2026-11-28 08:33:57",
-      "u": "tanglangqing",
-      "st": "Pass",
-      "a": 4065.3,
-      "s": 65.33,
-      "n": 5
-     },
-     {
       "k": "6aa7fdcf2d3dd2c5aef6d406|6b0a5bb385ad43bbe0ed4efa",
       "t": "2026-11-28 12:42:27",
       "u": "BLBK5",
       "st": "Pass",
       "a": 4114.0,
       "s": 69.07,
-      "n": 5
-     },
-     {
-      "k": "6ae6e3481dac5d235bebad9a|6b0a665585ad43bbe00d883a",
-      "t": "2026-11-28 13:27:49",
-      "u": "AnoyoS",
-      "st": "Pass",
-      "a": 3882.7,
-      "s": 75.9,
-      "n": 5
-     },
-     {
-      "k": "6ae47af61dac5d235b87b4f1|6b0a6ad085ad43bbe01adc77",
-      "t": "2026-11-28 13:46:56",
-      "u": "gjm_666",
-      "st": "Pass",
-      "a": 4034.0,
-      "s": 64.99,
-      "n": 5
-     },
-     {
-      "k": "6ae7347f1dac5d235b3d4559|6b0a75e385ad43bbe03d708f",
-      "t": "2026-11-28 14:34:11",
-      "u": "Aiwitch",
-      "st": "Pass",
-      "a": 4592.7,
-      "s": 64.39,
       "n": 5
      },
      {
@@ -15461,48 +15182,57 @@
       "n": 5
      },
      {
-      "k": "6ae74d5e1dac5d235b5c6d63|6b0a89ea85ad43bbe07f1b50",
-      "t": "2026-11-28 15:59:38",
-      "u": "K",
-      "st": "Pass",
-      "a": 4002.7,
-      "s": 67.93,
-      "n": 5
-     },
-     {
-      "k": "6ae84a931dac5d235be88217|6b0a94a485ad43bbe0a5048c",
-      "t": "2026-11-28 16:45:24",
-      "u": "18215908644",
-      "st": "Pass",
-      "a": 4085.3,
-      "s": 74.91,
-      "n": 5
-     },
-     {
-      "k": "6ae74d5e1dac5d235b5c6d63|6b0a955f85ad43bbe0a7a815",
-      "t": "2026-11-28 16:48:31",
-      "u": "K",
-      "st": "Pass",
-      "a": 4183.3,
-      "s": 69.73,
-      "n": 5
-     },
-     {
-      "k": "6ae84a931dac5d235be88217|6b0a969685ad43bbe0ac203d",
-      "t": "2026-11-28 16:53:42",
-      "u": "18215908644",
-      "st": "Pass",
-      "a": 4029.3,
-      "s": 72.25,
-      "n": 5
-     },
-     {
       "k": "6ae74d5e1dac5d235b5c6d63|6b0a96d485ad43bbe0ad0a0e",
       "t": "2026-11-28 16:54:44",
       "u": "K",
       "st": "Pass",
       "a": 4098.0,
       "s": 66.33,
+      "n": 5
+     },
+     {
+      "k": "6af6fb506bd0f9be372367d8|6b0ab2f385ad43bbe00ce178",
+      "t": "2026-11-28 18:54:43",
+      "u": "wingmob",
+      "st": "Pass",
+      "a": 4114.0,
+      "s": 69.78,
+      "n": 5
+     },
+     {
+      "k": "6af1991b6bd0f9be37372e23|6b0ad50b85ad43bbe06b5158",
+      "t": "2026-11-28 21:20:11",
+      "u": "霞露零",
+      "st": "Pass",
+      "a": 4332.0,
+      "s": 66.78,
+      "n": 5
+     },
+     {
+      "k": "6ae824731dac5d235b981aca|6b0ad8a185ad43bbe077f675",
+      "t": "2026-11-28 21:35:29",
+      "u": "hunb",
+      "st": "Pass",
+      "a": 4334.7,
+      "s": 65.39,
+      "n": 5
+     },
+     {
+      "k": "6af169a56bd0f9be37e01972|6b0ae9e285ad43bbe0af1a89",
+      "t": "2026-11-28 22:49:06",
+      "u": "Mrturbo",
+      "st": "Pass",
+      "a": 4468.0,
+      "s": 66.93,
+      "n": 5
+     },
+     {
+      "k": "6ae88e711dac5d235b778a20|6b0b000e85ad43bbe0f30b84",
+      "t": "2026-11-29 00:23:42",
+      "u": "一家Dumb Rock_四宫宁月",
+      "st": "Pass",
+      "a": 4066.0,
+      "s": 71.37,
       "n": 5
      }
     ],
@@ -17201,48 +16931,12 @@
       "n": 5
      },
      {
-      "k": "6b08321685ad43bbe0512df4|6b0a159c85ad43bbe034195b",
-      "t": "2026-11-28 07:43:24",
-      "u": "xinxinxin",
-      "st": "Pass",
-      "a": 4127.3,
-      "s": 77.26,
-      "n": 5
-     },
-     {
-      "k": "6b08321685ad43bbe0512df4|6b0a1f3f85ad43bbe0489155",
-      "t": "2026-11-28 08:24:31",
-      "u": "xinxinxin",
-      "st": "Pass",
-      "a": 4148.7,
-      "s": 77.38,
-      "n": 5
-     },
-     {
-      "k": "6b08321685ad43bbe0512df4|6b0a26d785ad43bbe059b0c6",
-      "t": "2026-11-28 08:56:55",
-      "u": "xinxinxin",
-      "st": "Pass",
-      "a": 4204.7,
-      "s": 77.88,
-      "n": 5
-     },
-     {
       "k": "6af5d0a16bd0f9be37df8df2|6b0a282885ad43bbe05cf607",
       "t": "2026-11-28 09:02:32",
       "u": "benson",
       "st": "Pass",
       "a": 4078.7,
-      "s": 82.67,
-      "n": 5
-     },
-     {
-      "k": "6aec3c0b1dac5d235b991ede|6b0a3a7985ad43bbe08d3d46",
-      "t": "2026-11-28 10:20:41",
-      "u": "ff66ccff",
-      "st": "Pass",
-      "a": 4074.7,
-      "s": 77.86,
+      "s": 82.23,
       "n": 5
      },
      {
@@ -17251,7 +16945,7 @@
       "u": "hundredlove",
       "st": "Pass",
       "a": 3843.4,
-      "s": 88.41,
+      "s": 88.19,
       "n": 5
      },
      {
@@ -17260,7 +16954,7 @@
       "u": "DailyPotato",
       "st": "Pass",
       "a": 4046.7,
-      "s": 77.18,
+      "s": 77.05,
       "n": 5
      },
      {
@@ -17269,25 +16963,70 @@
       "u": "xinxinxin",
       "st": "Pass",
       "a": 4296.7,
-      "s": 75.38,
+      "s": 75.24,
       "n": 5
      },
      {
-      "k": "6ae8789d1dac5d235b48ec0d|6b0a790785ad43bbe0478224",
-      "t": "2026-11-28 14:47:35",
-      "u": "chrdw071007",
+      "k": "6aec3c0b1dac5d235b991ede|6b0a9b3b85ad43bbe0bdb175",
+      "t": "2026-11-28 17:13:31",
+      "u": "ff66ccff",
       "st": "Pass",
-      "a": 4263.3,
-      "s": 71.94,
+      "a": 3930.0,
+      "s": 79.08,
       "n": 5
      },
      {
-      "k": "6a9f669dc76b321ca6c60005|6b0a8ca685ad43bbe088f510",
-      "t": "2026-11-28 16:11:18",
+      "k": "6af6fb506bd0f9be372367d8|6b0aaff785ad43bbe00427ee",
+      "t": "2026-11-28 18:41:59",
+      "u": "wingmob",
+      "st": "Pass",
+      "a": 4247.3,
+      "s": 76.06,
+      "n": 5
+     },
+     {
+      "k": "6ae8830b1dac5d235b5fe441|6b0ad6a085ad43bbe0711a2c",
+      "t": "2026-11-28 21:26:56",
+      "u": "magictower",
+      "st": "Pass",
+      "a": 3892.7,
+      "s": 75.6,
+      "n": 5
+     },
+     {
+      "k": "6af0b2cf6bd0f9be37bf91a0|6b0adda085ad43bbe0892a90",
+      "t": "2026-11-28 21:56:48",
+      "u": "WF_1110",
+      "st": "Pass",
+      "a": 4143.3,
+      "s": 72.63,
+      "n": 5
+     },
+     {
+      "k": "6a9f669dc76b321ca6c60005|6b0ae9c685ad43bbe0aecdba",
+      "t": "2026-11-28 22:48:38",
       "u": "芫荽",
       "st": "Pass",
-      "a": 3972.0,
-      "s": 80.92,
+      "a": 3832.7,
+      "s": 83.42,
+      "n": 5
+     },
+     {
+      "k": "6ae54c1f1dac5d235b3edba0|6b0aee5285ad43bbe0bd17d3",
+      "t": "2026-11-28 23:08:02",
+      "u": "liu-watson",
+      "st": "Pass",
+      "a": 4099.3,
+      "s": 71.75,
+      "n": 5
+     },
+     {
+      "k": "6ab8d2f9694b590c3c04032a|6b0af71185ad43bbe0d7023b",
+      "t": "2026-11-28 23:45:21",
+      "u": "CQ668",
+      "st": "Pass",
+      "a": 3997.3,
+      "s": 83.57,
       "n": 5
      }
     ],
