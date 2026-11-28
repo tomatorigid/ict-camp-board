@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 07:10:44",
-  "generated_at_utc": "2026-11-28T23:10:44Z",
+  "generated_at": "2026-11-29 07:16:09",
+  "generated_at_utc": "2026-11-28T23:16:09Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -2725,6 +2725,15 @@
       "st": "Pass",
       "a": 3726.0,
       "s": 75.95,
+      "n": 5
+     },
+     {
+      "k": "6aec3c0b1dac5d235b991ede|6b0b5f5e85ad43bbe0e1321a",
+      "t": "2026-11-29 07:10:22",
+      "u": "ff66ccff",
+      "st": "Pass",
+      "a": 3660.7,
+      "s": 78.11,
       "n": 5
      }
     ],
@@ -7856,6 +7865,15 @@
       "a": 4844.0,
       "s": 62.81,
       "n": 5
+     },
+     {
+      "k": "6ae5f03b1dac5d235bf9422f|6b0b5fe285ad43bbe0e24af5",
+      "t": "2026-11-29 07:12:34",
+      "u": "VincentttWang",
+      "st": "Pass",
+      "a": 4651.3,
+      "s": 62.06,
+      "n": 5
      }
     ],
     "team": [
@@ -10718,7 +10736,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 280,
+   "rank": 281,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.7,
@@ -17963,6 +17981,15 @@
       "st": "Pass",
       "a": 3860.7,
       "s": 85.86,
+      "n": 5
+     },
+     {
+      "k": "6b08321685ad43bbe0512df4|6b0b5fa085ad43bbe0e1bc23",
+      "t": "2026-11-29 07:11:28",
+      "u": "xinxinxin",
+      "st": "Pass",
+      "a": 3795.3,
+      "s": 88.46,
       "n": 5
      }
     ],
