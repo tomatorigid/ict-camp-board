@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 01:21:54",
-  "generated_at_utc": "2026-11-28T17:21:54Z",
+  "generated_at": "2026-11-29 01:27:29",
+  "generated_at_utc": "2026-11-28T17:27:29Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -1440,7 +1440,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 453,
+   "rank": 451,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.26,
@@ -2635,6 +2635,15 @@
       "st": "Pass",
       "a": 3847.3,
       "s": 78.82,
+      "n": 5
+     },
+     {
+      "k": "6ae6e3481dac5d235bebad9a|6b0b0b6f85ad43bbe018b0e3",
+      "t": "2026-11-29 01:12:15",
+      "u": "AnoyoS",
+      "st": "Pass",
+      "a": 3972.2,
+      "s": 77.69,
       "n": 5
      }
     ],
@@ -10038,6 +10047,24 @@
       "a": 3889.3,
       "s": 80.29,
       "n": 5
+     },
+     {
+      "k": "6ab269a90304f72a566f0a8f|6b0b0cfc85ad43bbe01d5ce5",
+      "t": "2026-11-29 01:18:52",
+      "u": "zz6",
+      "st": "Pass",
+      "a": 3932.0,
+      "s": 70.24,
+      "n": 5
+     },
+     {
+      "k": "6aec3c0b1dac5d235b991ede|6b0b0e5985ad43bbe0215d32",
+      "t": "2026-11-29 01:24:41",
+      "u": "ff66ccff",
+      "st": "Pass",
+      "a": 4138.7,
+      "s": 54.03,
+      "n": 5
      }
     ],
     "team": [
@@ -13772,6 +13799,15 @@
       "a": 4048.0,
       "s": 86.03,
       "n": 5
+     },
+     {
+      "k": "6aeb147c1dac5d235b66b7db|6b0b0cf685ad43bbe01d4a56",
+      "t": "2026-11-29 01:18:46",
+      "u": "ZhaiTong650478",
+      "st": "Pass",
+      "a": 4108.0,
+      "s": 88.37,
+      "n": 5
      }
     ],
     "team": [
@@ -15539,6 +15575,15 @@
       "st": "Pass",
       "a": 3758.0,
       "s": 80.24,
+      "n": 5
+     },
+     {
+      "k": "6ae88e711dac5d235b778a20|6b0b0e2485ad43bbe020c8ef",
+      "t": "2026-11-29 01:23:48",
+      "u": "一家Dumb Rock_四宫宁月",
+      "st": "Pass",
+      "a": 4016.7,
+      "s": 74.25,
       "n": 5
      }
     ],
@@ -17378,6 +17423,15 @@
       "st": "Pass",
       "a": 3920.0,
       "s": 82.54,
+      "n": 5
+     },
+     {
+      "k": "6b08321685ad43bbe0512df4|6b0b0dfa85ad43bbe0204257",
+      "t": "2026-11-29 01:23:06",
+      "u": "xinxinxin",
+      "st": "Pass",
+      "a": 3940.7,
+      "s": 81.36,
       "n": 5
      }
     ],
