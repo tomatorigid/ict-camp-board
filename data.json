@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 05:02:47",
-  "generated_at_utc": "2026-11-29T21:02:47Z",
+  "generated_at": "2026-11-30 05:08:25",
+  "generated_at_utc": "2026-11-29T21:08:25Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -1575,7 +1575,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 463,
+   "rank": 464,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.25,
@@ -6512,6 +6512,15 @@
       "a": 5231.3,
       "s": 67.58,
       "n": 5
+     },
+     {
+      "k": "6ae8745d1dac5d235b3fbcc5|6b0c92c585ad43bbe0500cce",
+      "t": "2026-11-30 05:01:57",
+      "u": "AAA芯片批发孟姐",
+      "st": "Pass",
+      "a": 4734.7,
+      "s": 81.44,
+      "n": 5
      }
     ],
     "team": [
@@ -8674,6 +8683,33 @@
       "st": "Pass",
       "a": 4220.0,
       "s": 55.75,
+      "n": 5
+     },
+     {
+      "k": "6aa268f92d3dd2c5ae1c39e6|6b0c91c085ad43bbe04dadd8",
+      "t": "2026-11-30 04:57:36",
+      "u": "m0_73067747",
+      "st": "Pass",
+      "a": 4595.3,
+      "s": 56.55,
+      "n": 5
+     },
+     {
+      "k": "6aa680d92d3dd2c5ae77b2c8|6b0c920285ad43bbe04e3d38",
+      "t": "2026-11-30 04:58:42",
+      "u": "hundredlove",
+      "st": "Pass",
+      "a": 5098.0,
+      "s": 53.24,
+      "n": 5
+     },
+     {
+      "k": "6ae7fa8b1dac5d235b4c13eb|6b0c930685ad43bbe050a51f",
+      "t": "2026-11-30 05:03:02",
+      "u": "Clean",
+      "st": "Pass",
+      "a": 4502.0,
+      "s": 55.17,
       "n": 5
      }
     ],
@@ -17546,6 +17582,15 @@
       "st": "Pass",
       "a": 3821.3,
       "s": 79.94,
+      "n": 5
+     },
+     {
+      "k": "6ae84a931dac5d235be88217|6b0c93ac85ad43bbe05233c0",
+      "t": "2026-11-30 05:05:48",
+      "u": "18215908644",
+      "st": "Pass",
+      "a": 3994.7,
+      "s": 76.57,
       "n": 5
      }
     ],
