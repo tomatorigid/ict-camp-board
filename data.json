@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 05:14:04",
-  "generated_at_utc": "2026-11-29T21:14:04Z",
+  "generated_at": "2026-11-30 05:19:40",
+  "generated_at_utc": "2026-11-29T21:19:40Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -4830,7 +4830,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 187,
+   "rank": 186,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.67,
@@ -6538,6 +6538,24 @@
       "st": "Pass",
       "a": 5178.7,
       "s": 72.37,
+      "n": 5
+     },
+     {
+      "k": "6ae8745d1dac5d235b3fbcc5|6b0c950b85ad43bbe05570ae",
+      "t": "2026-11-30 05:11:39",
+      "u": "AAA芯片批发孟姐",
+      "st": "Pass",
+      "a": 4911.3,
+      "s": 74.66,
+      "n": 5
+     },
+     {
+      "k": "6ae7fa8b1dac5d235b4c13eb|6b0c956c85ad43bbe0564c50",
+      "t": "2026-11-30 05:13:16",
+      "u": "Clean",
+      "st": "Pass",
+      "a": 5463.3,
+      "s": 65.57,
       "n": 5
      }
     ],
@@ -8746,6 +8764,15 @@
       "st": "Pass",
       "a": 4962.0,
       "s": 53.88,
+      "n": 5
+     },
+     {
+      "k": "6a9b910dbf41025d603be913|6b0c94c685ad43bbe054cb7f",
+      "t": "2026-11-30 05:10:30",
+      "u": "LCP7742",
+      "st": "Pass",
+      "a": 4484.7,
+      "s": 58.31,
       "n": 5
      }
     ],
@@ -11753,7 +11780,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 290,
+   "rank": 289,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.69,
@@ -17636,6 +17663,24 @@
       "st": "Pass",
       "a": 3984.0,
       "s": 73.24,
+      "n": 5
+     },
+     {
+      "k": "6ae84a931dac5d235be88217|6b0c95cb85ad43bbe057211e",
+      "t": "2026-11-30 05:14:51",
+      "u": "18215908644",
+      "st": "Pass",
+      "a": 4006.7,
+      "s": 72.28,
+      "n": 5
+     },
+     {
+      "k": "6ae7fa8b1dac5d235b4c13eb|6b0c963785ad43bbe05817b1",
+      "t": "2026-11-30 05:16:39",
+      "u": "Clean",
+      "st": "Pass",
+      "a": 4240.0,
+      "s": 68.59,
       "n": 5
      }
     ],
