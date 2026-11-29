@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 22:32:25",
-  "generated_at_utc": "2026-11-29T14:32:25Z",
+  "generated_at": "2026-11-29 22:38:06",
+  "generated_at_utc": "2026-11-29T14:38:06Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -29,8 +29,8 @@
   "note": "数据来自 CANNJudge 公开接口 /api/problems/<id>/ranking；history.mine 来自登录接口（本队登录账号的全量提交），history.team 是本队排行榜行的增量快照（含其他队友账号），history.rivals 是公开排行榜前 N 名的增量快照。分数与状态以测试界面为准。"
  },
  "summary": {
-  "score_sum": 343.14,
-  "weighted_sum": 794.85,
+  "score_sum": 352.21,
+  "weighted_sum": 822.06,
   "submitted": 9,
   "passed": 8,
   "total_problems": 10
@@ -1526,6 +1526,15 @@
       "a": 4188.7,
       "s": 73.41,
       "n": 5
+     },
+     {
+      "k": "6ae762991dac5d235b78a290|6b0c36b885ad43bbe050c2b1",
+      "t": "2026-11-29 22:29:12",
+      "u": "xielizhi",
+      "st": "Pass",
+      "a": 4062.7,
+      "s": 73.54,
+      "n": 5
      }
     ],
     "team": [
@@ -1557,7 +1566,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 460,
+   "rank": 461,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.25,
@@ -4776,7 +4785,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 185,
+   "rank": 184,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.73,
@@ -6390,7 +6399,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 234,
+   "rank": 233,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.13,
@@ -15235,45 +15244,45 @@
    "url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad/ranking",
    "submitted": true,
-   "rank": 296,
+   "rank": 160,
    "submitter": "everclover",
    "status": "Pass",
-   "score": 37.33,
-   "submit_time": "2026-11-29 22:13:11",
-   "submission_id": "6b0c32f785ad43bbe0451fc9",
+   "score": 46.4,
+   "submit_time": "2026-11-29 22:33:42",
+   "submission_id": "6b0c37c685ad43bbe054331c",
    "testcases": [
     {
      "i": 1,
      "status": "Pass",
-     "time": 7460.0,
+     "time": 7276.7,
      "precision": 1,
      "best": 3723.3
     },
     {
      "i": 2,
      "status": "Pass",
-     "time": 6706.7,
+     "time": 5436.7,
      "precision": 1,
      "best": 3546.7
     },
     {
      "i": 3,
      "status": "Pass",
-     "time": 6196.7,
+     "time": 5133.3,
      "precision": 1,
      "best": 3456.7
     },
     {
      "i": 4,
      "status": "Pass",
-     "time": 6876.7,
+     "time": 5546.7,
      "precision": 1,
      "best": 3543.3
     },
     {
      "i": 5,
      "status": "Pass",
-     "time": 6216.7,
+     "time": 5300.0,
      "precision": 1,
      "best": 3640.0
     },
@@ -17070,6 +17079,24 @@
       "a": 4028.0,
       "s": 76.22,
       "n": 5
+     },
+     {
+      "k": "6ae5e9dd1dac5d235bf2178b|6b0c372685ad43bbe05226e9",
+      "t": "2026-11-29 22:31:02",
+      "u": "axuan",
+      "st": "Pass",
+      "a": 4307.3,
+      "s": 66.67,
+      "n": 5
+     },
+     {
+      "k": "6ae88e711dac5d235b778a20|6b0c37f185ad43bbe054a9c4",
+      "t": "2026-11-29 22:34:25",
+      "u": "一家Dumb Rock_四宫宁月",
+      "st": "Pass",
+      "a": 4084.0,
+      "s": 73.42,
+      "n": 5
      }
     ],
     "team": [
@@ -17161,6 +17188,15 @@
       "st": "Pass",
       "a": 6691.4,
       "s": 37.34,
+      "n": 5
+     },
+     {
+      "k": "6b0c37c685ad43bbe054331c",
+      "t": "2026-11-29 22:33:42",
+      "u": "everclover",
+      "st": "Pass",
+      "a": 5738.7,
+      "s": 46.4,
       "n": 5
      }
     ],
