@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 04:57:08",
-  "generated_at_utc": "2026-11-29T20:57:08Z",
+  "generated_at": "2026-11-30 05:02:47",
+  "generated_at_utc": "2026-11-29T21:02:47Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -6485,6 +6485,33 @@
       "a": 4952.7,
       "s": 77.08,
       "n": 5
+     },
+     {
+      "k": "6aa9225a2d3dd2c5ae5f7edb|6b0c906085ad43bbe04a69b4",
+      "t": "2026-11-30 04:51:44",
+      "u": "我常常因为名字不够雷霆而自卑",
+      "st": "Pass",
+      "a": 5180.0,
+      "s": 66.55,
+      "n": 5
+     },
+     {
+      "k": "6ae8745d1dac5d235b3fbcc5|6b0c912485ad43bbe04c3fa7",
+      "t": "2026-11-30 04:55:00",
+      "u": "AAA芯片批发孟姐",
+      "st": "Pass",
+      "a": 4647.3,
+      "s": 78.22,
+      "n": 5
+     },
+     {
+      "k": "6ae7fa8b1dac5d235b4c13eb|6b0c923a85ad43bbe04ebe25",
+      "t": "2026-11-30 04:59:38",
+      "u": "Clean",
+      "st": "Pass",
+      "a": 5231.3,
+      "s": 67.58,
+      "n": 5
      }
     ],
     "team": [
@@ -6516,7 +6543,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 237,
+   "rank": 238,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.1,
@@ -8629,6 +8656,24 @@
       "st": "Pass",
       "a": 4769.3,
       "s": 54.29,
+      "n": 5
+     },
+     {
+      "k": "6a9b910dbf41025d603be913|6b0c90c785ad43bbe04b59b4",
+      "t": "2026-11-30 04:53:27",
+      "u": "LCP7742",
+      "st": "Pass",
+      "a": 4441.3,
+      "s": 57.52,
+      "n": 5
+     },
+     {
+      "k": "6ae7fa8b1dac5d235b4c13eb|6b0c916e85ad43bbe04ce5d0",
+      "t": "2026-11-30 04:56:14",
+      "u": "Clean",
+      "st": "Pass",
+      "a": 4220.0,
+      "s": 55.75,
       "n": 5
      }
     ],
@@ -15567,7 +15612,7 @@
      "status": "Pass",
      "time": 4433.3,
      "precision": 1,
-     "best": 3456.7
+     "best": 3446.7
     },
     {
      "i": 4,
@@ -17492,6 +17537,15 @@
       "st": "Pass",
       "a": 3989.3,
       "s": 74.08,
+      "n": 5
+     },
+     {
+      "k": "6ae84a931dac5d235be88217|6b0c91c385ad43bbe04db596",
+      "t": "2026-11-30 04:57:39",
+      "u": "18215908644",
+      "st": "Pass",
+      "a": 3821.3,
+      "s": 79.94,
       "n": 5
      }
     ],
