@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 11:31:35",
-  "generated_at_utc": "2026-11-29T03:31:35Z",
+  "generated_at": "2026-11-29 11:37:07",
+  "generated_at_utc": "2026-11-29T03:37:07Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -6120,7 +6120,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 228,
+   "rank": 227,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.13,
@@ -8464,7 +8464,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 302,
+   "rank": 304,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.79,
@@ -12256,6 +12256,15 @@
       "a": 4036.0,
       "s": 77.35,
       "n": 5
+     },
+     {
+      "k": "6ab8d2f9694b590c3c04032a|6b0b9ceb85ad43bbe07a1b67",
+      "t": "2026-11-29 11:32:59",
+      "u": "CQ668",
+      "st": "Pass",
+      "a": 3983.3,
+      "s": 78.15,
+      "n": 5
      }
     ],
     "team": [
@@ -14704,7 +14713,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad/ranking",
    "submitted": true,
-   "rank": 464,
+   "rank": 463,
    "submitter": "tomatorigid",
    "status": "Wrong Answer",
    "score": 0.0,
@@ -16412,6 +16421,15 @@
       "st": "Pass",
       "a": 25539.1,
       "s": 67.7,
+      "n": 5
+     },
+     {
+      "k": "6ae5e9dd1dac5d235bf2178b|6b0b9c2a85ad43bbe077f37a",
+      "t": "2026-11-29 11:29:46",
+      "u": "axuan",
+      "st": "Pass",
+      "a": 4162.0,
+      "s": 69.95,
       "n": 5
      }
     ],
