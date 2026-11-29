@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 22:38:06",
-  "generated_at_utc": "2026-11-29T14:38:06Z",
+  "generated_at": "2026-11-29 22:43:46",
+  "generated_at_utc": "2026-11-29T14:43:46Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -1535,6 +1535,15 @@
       "a": 4062.7,
       "s": 73.54,
       "n": 5
+     },
+     {
+      "k": "6ae73f541dac5d235b4a6dca|6b0c382885ad43bbe0556139",
+      "t": "2026-11-29 22:35:20",
+      "u": "HHHzy",
+      "st": "Pass",
+      "a": 4112.7,
+      "s": 75.13,
+      "n": 5
      }
     ],
     "team": [
@@ -1566,7 +1575,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 461,
+   "rank": 460,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.25,
@@ -8851,7 +8860,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 306,
+   "rank": 307,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.77,
@@ -10956,6 +10965,15 @@
       "a": 4856.7,
       "s": 55.33,
       "n": 5
+     },
+     {
+      "k": "6abfa4e5694b590c3c8ef0c4|6b0c38dc85ad43bbe0578bee",
+      "t": "2026-11-29 22:38:20",
+      "u": "wxj",
+      "st": "Pass",
+      "a": 4184.7,
+      "s": 54.97,
+      "n": 5
      }
     ],
     "team": [
@@ -11357,7 +11375,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 286,
+   "rank": 288,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.69,
@@ -15244,7 +15262,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad/ranking",
    "submitted": true,
-   "rank": 160,
+   "rank": 161,
    "submitter": "everclover",
    "status": "Pass",
    "score": 46.4,
@@ -17096,6 +17114,33 @@
       "st": "Pass",
       "a": 4084.0,
       "s": 73.42,
+      "n": 5
+     },
+     {
+      "k": "6ae5e9dd1dac5d235bf2178b|6b0c38d285ad43bbe05769f4",
+      "t": "2026-11-29 22:38:10",
+      "u": "axuan",
+      "st": "Pass",
+      "a": 4277.3,
+      "s": 68.67,
+      "n": 5
+     },
+     {
+      "k": "6ae74d5e1dac5d235b5c6d63|6b0c392785ad43bbe058793e",
+      "t": "2026-11-29 22:39:35",
+      "u": "K",
+      "st": "Pass",
+      "a": 4116.7,
+      "s": 69.34,
+      "n": 5
+     },
+     {
+      "k": "6ae6e3481dac5d235bebad9a|6b0c396885ad43bbe0593c3b",
+      "t": "2026-11-29 22:40:40",
+      "u": "AnoyoS",
+      "st": "Pass",
+      "a": 4096.7,
+      "s": 76.04,
       "n": 5
      }
     ],
