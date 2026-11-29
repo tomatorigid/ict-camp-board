@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 22:43:46",
-  "generated_at_utc": "2026-11-29T14:43:46Z",
+  "generated_at": "2026-11-29 22:49:18",
+  "generated_at_utc": "2026-11-29T14:49:18Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -4754,6 +4754,15 @@
       "a": 4125.3,
       "s": 72.15,
       "n": 5
+     },
+     {
+      "k": "6ae433291dac5d235b47d081|6b0c39d385ad43bbe05a8822",
+      "t": "2026-11-29 22:42:27",
+      "u": "R_232",
+      "st": "Pass",
+      "a": 4894.7,
+      "s": 59.05,
+      "n": 5
      }
     ],
     "team": [
@@ -4794,7 +4803,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 184,
+   "rank": 186,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.73,
@@ -6408,7 +6417,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 233,
+   "rank": 234,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.13,
@@ -10973,6 +10982,15 @@
       "st": "Pass",
       "a": 4184.7,
       "s": 54.97,
+      "n": 5
+     },
+     {
+      "k": "6abfa4e5694b590c3c8ef0c4|6b0c3a8985ad43bbe05cbe9c",
+      "t": "2026-11-29 22:45:29",
+      "u": "wxj",
+      "st": "Pass",
+      "a": 4005.3,
+      "s": 56.89,
       "n": 5
      }
     ],
@@ -17141,6 +17159,15 @@
       "st": "Pass",
       "a": 4096.7,
       "s": 76.04,
+      "n": 5
+     },
+     {
+      "k": "6ae74d5e1dac5d235b5c6d63|6b0c3a9885ad43bbe05cf526",
+      "t": "2026-11-29 22:45:44",
+      "u": "K",
+      "st": "Pass",
+      "a": 4180.7,
+      "s": 68.45,
       "n": 5
      }
     ],
