@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 20:33:30",
-  "generated_at_utc": "2026-11-29T12:33:30Z",
+  "generated_at": "2026-11-29 20:39:04",
+  "generated_at_utc": "2026-11-29T12:39:04Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -51,7 +51,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/concatd",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/concatd/ranking",
    "submitted": true,
-   "rank": 226,
+   "rank": 228,
    "submitter": "everclover",
    "status": "Pass",
    "score": 59.91,
@@ -1499,6 +1499,15 @@
       "a": 4252.7,
       "s": 74.08,
       "n": 5
+     },
+     {
+      "k": "6a5f34e31336c465ba44d08b|6b0c1b4085ad43bbe0fe79a6",
+      "t": "2026-11-29 20:32:00",
+      "u": "Octazen",
+      "st": "Pass",
+      "a": 4122.7,
+      "s": 73.79,
+      "n": 5
      }
     ],
     "team": [
@@ -1530,7 +1539,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 460,
+   "rank": 459,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.25,
@@ -4740,7 +4749,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 184,
+   "rank": 183,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.73,
@@ -6336,7 +6345,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 232,
+   "rank": 233,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.13,
@@ -11285,7 +11294,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 283,
+   "rank": 284,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.69,
@@ -12660,6 +12669,15 @@
       "st": "Pass",
       "a": 3750.7,
       "s": 76.8,
+      "n": 5
+     },
+     {
+      "k": "6af0b2cf6bd0f9be37bf91a0|6b0c1b5f85ad43bbe0fec138",
+      "t": "2026-11-29 20:32:31",
+      "u": "WF_1110",
+      "st": "Pass",
+      "a": 3770.0,
+      "s": 76.55,
       "n": 5
      }
     ],
@@ -15145,7 +15163,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad/ranking",
    "submitted": true,
-   "rank": 466,
+   "rank": 467,
    "submitter": "tomatorigid",
    "status": "Wrong Answer",
    "score": 0.0,
