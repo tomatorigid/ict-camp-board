@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 20:44:39",
-  "generated_at_utc": "2026-11-29T12:44:39Z",
+  "generated_at": "2026-11-29 20:50:14",
+  "generated_at_utc": "2026-11-29T12:50:14Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -1508,6 +1508,15 @@
       "a": 4122.7,
       "s": 73.79,
       "n": 5
+     },
+     {
+      "k": "6a5f34e31336c465ba44d08b|6b0c1d7785ad43bbe004afc1",
+      "t": "2026-11-29 20:41:27",
+      "u": "Octazen",
+      "st": "Pass",
+      "a": 4172.7,
+      "s": 73.71,
+      "n": 5
      }
     ],
     "team": [
@@ -2856,7 +2865,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/ctclossv2",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/ctclossv2/ranking",
    "submitted": true,
-   "rank": 562,
+   "rank": 561,
    "submitter": "everclover",
    "status": "Compile Error",
    "score": 0.0,
@@ -4749,7 +4758,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 183,
+   "rank": 182,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.73,
@@ -8797,7 +8806,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 305,
+   "rank": 306,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.79,
@@ -18971,6 +18980,15 @@
       "st": "Pass",
       "a": 4136.0,
       "s": 74.84,
+      "n": 5
+     },
+     {
+      "k": "6ae8830b1dac5d235b5fe441|6b0c1e7585ad43bbe007769a",
+      "t": "2026-11-29 20:45:41",
+      "u": "magictower",
+      "st": "Pass",
+      "a": 3892.0,
+      "s": 78.12,
       "n": 5
      }
     ],
