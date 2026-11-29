@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 20:27:51",
-  "generated_at_utc": "2026-11-29T12:27:51Z",
+  "generated_at": "2026-11-29 20:33:30",
+  "generated_at_utc": "2026-11-29T12:33:30Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -2847,7 +2847,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/ctclossv2",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/ctclossv2/ranking",
    "submitted": true,
-   "rank": 561,
+   "rank": 562,
    "submitter": "everclover",
    "status": "Compile Error",
    "score": 0.0,
@@ -4691,6 +4691,15 @@
       "a": 4784.7,
       "s": 60.58,
       "n": 5
+     },
+     {
+      "k": "6aa8ec032d3dd2c5ae459f72|6b0c191485ad43bbe0f87535",
+      "t": "2026-11-29 20:22:44",
+      "u": "MinieShu",
+      "st": "Pass",
+      "a": 4125.3,
+      "s": 72.15,
+      "n": 5
      }
     ],
     "team": [
@@ -6286,6 +6295,15 @@
       "st": "Pass",
       "a": 4784.7,
       "s": 71.15,
+      "n": 5
+     },
+     {
+      "k": "6ae74cd31dac5d235b5bb699|6b0c1ade85ad43bbe0fd65c7",
+      "t": "2026-11-29 20:30:22",
+      "u": "c.",
+      "st": "Pass",
+      "a": 4900.7,
+      "s": 73.35,
       "n": 5
      }
     ],
@@ -8770,7 +8788,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 305,
+   "rank": 304,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.79,
