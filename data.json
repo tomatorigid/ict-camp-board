@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 11:48:10",
-  "generated_at_utc": "2026-11-29T03:48:10Z",
+  "generated_at": "2026-11-29 11:53:46",
+  "generated_at_utc": "2026-11-29T03:53:46Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -2784,7 +2784,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/ctclossv2",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/ctclossv2/ranking",
    "submitted": true,
-   "rank": 559,
+   "rank": 560,
    "submitter": "everclover",
    "status": "Compile Error",
    "score": 0.0,
@@ -4623,7 +4623,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 182,
+   "rank": 183,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.77,
@@ -8072,6 +8072,15 @@
       "a": 4819.3,
       "s": 53.84,
       "n": 5
+     },
+     {
+      "k": "6ae87f131dac5d235b57654b|6b0ba03e85ad43bbe0836155",
+      "t": "2026-11-29 11:47:10",
+      "u": "Tomorrow",
+      "st": "Pass",
+      "a": 5126.7,
+      "s": 50.44,
+      "n": 5
      }
     ],
     "team": [
@@ -10979,7 +10988,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 280,
+   "rank": 281,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.69,
@@ -12294,6 +12303,15 @@
       "n": 5
      },
      {
+      "k": "6ab55a77694b590c3c472923|6b0b9e8385ad43bbe07e7614",
+      "t": "2026-11-29 11:39:47",
+      "u": "QQQ_QWQ",
+      "st": "Pass",
+      "a": 3852.0,
+      "s": 81.29,
+      "n": 5
+     },
+     {
       "k": "6ab8d2f9694b590c3c04032a|6b0b9fc585ad43bbe0820d51",
       "t": "2026-11-29 11:45:09",
       "u": "CQ668",
@@ -12972,7 +12990,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter/ranking",
    "submitted": true,
-   "rank": 81,
+   "rank": 80,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 65.33,
@@ -14536,6 +14554,15 @@
       "st": "Pass",
       "a": 4016.2,
       "s": 84.22,
+      "n": 5
+     },
+     {
+      "k": "6aeb147c1dac5d235b66b7db|6b0ba08e85ad43bbe0844bb6",
+      "t": "2026-11-29 11:48:30",
+      "u": "ZhaiTong650478",
+      "st": "Pass",
+      "a": 3984.7,
+      "s": 85.73,
       "n": 5
      }
     ],
