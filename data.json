@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 20:22:14",
-  "generated_at_utc": "2026-11-29T12:22:14Z",
+  "generated_at": "2026-11-29 20:27:51",
+  "generated_at_utc": "2026-11-29T12:27:51Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -1489,6 +1489,15 @@
       "st": "Pass",
       "a": 3966.7,
       "s": 74.12,
+      "n": 5
+     },
+     {
+      "k": "6ad4bb92193e507d8e82a242|6b0c182685ad43bbe0f597bc",
+      "t": "2026-11-29 20:18:46",
+      "u": "奶蛙",
+      "st": "Pass",
+      "a": 4252.7,
+      "s": 74.08,
       "n": 5
      }
     ],
@@ -8333,6 +8342,15 @@
       "a": 4907.3,
       "s": 52.46,
       "n": 5
+     },
+     {
+      "k": "6aa680d92d3dd2c5ae77b2c8|6b0c18a185ad43bbe0f719b0",
+      "t": "2026-11-29 20:20:49",
+      "u": "hundredlove",
+      "st": "Pass",
+      "a": 4870.0,
+      "s": 53.5,
+      "n": 5
      }
     ],
     "team": [
@@ -8752,7 +8770,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 304,
+   "rank": 305,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.79,
@@ -15109,7 +15127,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad/ranking",
    "submitted": true,
-   "rank": 467,
+   "rank": 466,
    "submitter": "tomatorigid",
    "status": "Wrong Answer",
    "score": 0.0,
@@ -16889,6 +16907,15 @@
       "st": "Pass",
       "a": 3826.0,
       "s": 81.39,
+      "n": 5
+     },
+     {
+      "k": "6ab212600304f72a563a8b96|6b0c18fc85ad43bbe0f8302d",
+      "t": "2026-11-29 20:22:20",
+      "u": "negativeone",
+      "st": "Pass",
+      "a": 3757.3,
+      "s": 81.65,
       "n": 5
      }
     ],
@@ -18899,6 +18926,15 @@
       "st": "Pass",
       "a": 4040.7,
       "s": 76.56,
+      "n": 5
+     },
+     {
+      "k": "6af0b2cf6bd0f9be37bf91a0|6b0c187d85ad43bbe0f6a676",
+      "t": "2026-11-29 20:20:13",
+      "u": "WF_1110",
+      "st": "Pass",
+      "a": 4136.0,
+      "s": 74.84,
       "n": 5
      }
     ],
