@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 04:51:32",
-  "generated_at_utc": "2026-11-29T20:51:32Z",
+  "generated_at": "2026-11-30 04:57:08",
+  "generated_at_utc": "2026-11-29T20:57:08Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -4830,7 +4830,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 187,
+   "rank": 186,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.67,
@@ -6476,6 +6476,15 @@
       "a": 5154.0,
       "s": 67.76,
       "n": 5
+     },
+     {
+      "k": "6ae8745d1dac5d235b3fbcc5|6b0c8f7d85ad43bbe0483a4d",
+      "t": "2026-11-30 04:47:57",
+      "u": "AAA芯片批发孟姐",
+      "st": "Pass",
+      "a": 4952.7,
+      "s": 77.08,
+      "n": 5
      }
     ],
     "team": [
@@ -6507,7 +6516,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 238,
+   "rank": 237,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.1,
@@ -8602,6 +8611,24 @@
       "st": "Pass",
       "a": 4938.7,
       "s": 53.02,
+      "n": 5
+     },
+     {
+      "k": "6aa268f92d3dd2c5ae1c39e6|6b0c8fe685ad43bbe0493dc5",
+      "t": "2026-11-30 04:49:42",
+      "u": "m0_73067747",
+      "st": "Pass",
+      "a": 4359.3,
+      "s": 58.63,
+      "n": 5
+     },
+     {
+      "k": "6aa680d92d3dd2c5ae77b2c8|6b0c904485ad43bbe04a1d66",
+      "t": "2026-11-30 04:51:16",
+      "u": "hundredlove",
+      "st": "Pass",
+      "a": 4769.3,
+      "s": 54.29,
       "n": 5
      }
     ],
@@ -17456,6 +17483,15 @@
       "st": "Pass",
       "a": 4112.7,
       "s": 72.07,
+      "n": 5
+     },
+     {
+      "k": "6ae6e3481dac5d235bebad9a|6b0c906985ad43bbe04a7f8c",
+      "t": "2026-11-30 04:51:53",
+      "u": "AnoyoS",
+      "st": "Pass",
+      "a": 3989.3,
+      "s": 74.08,
       "n": 5
      }
     ],
