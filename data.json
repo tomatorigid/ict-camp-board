@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 20:10:59",
-  "generated_at_utc": "2026-11-29T12:10:59Z",
+  "generated_at": "2026-11-29 20:16:35",
+  "generated_at_utc": "2026-11-29T12:16:35Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -51,7 +51,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/concatd",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/concatd/ranking",
    "submitted": true,
-   "rank": 227,
+   "rank": 226,
    "submitter": "everclover",
    "status": "Pass",
    "score": 59.91,
@@ -6251,6 +6251,15 @@
       "a": 4899.3,
       "s": 71.52,
       "n": 5
+     },
+     {
+      "k": "6ae74cd31dac5d235b5bb699|6b0c167485ad43bbe0f0500e",
+      "t": "2026-11-29 20:11:32",
+      "u": "c.",
+      "st": "Pass",
+      "a": 4950.0,
+      "s": 69.93,
+      "n": 5
      }
     ],
     "team": [
@@ -8287,6 +8296,15 @@
       "st": "Pass",
       "a": 5028.0,
       "s": 51.81,
+      "n": 5
+     },
+     {
+      "k": "6aa680d92d3dd2c5ae77b2c8|6b0c157685ad43bbe0ed5889",
+      "t": "2026-11-29 20:07:18",
+      "u": "hundredlove",
+      "st": "Pass",
+      "a": 4830.7,
+      "s": 53.27,
       "n": 5
      }
     ],
@@ -14842,6 +14860,15 @@
       "st": "Pass",
       "a": 4037.3,
       "s": 85.29,
+      "n": 5
+     },
+     {
+      "k": "6ac63fa7694b590c3c10d258|6b0c15f585ad43bbe0eed40d",
+      "t": "2026-11-29 20:09:25",
+      "u": "hufgin",
+      "st": "Pass",
+      "a": 4221.3,
+      "s": 79.81,
       "n": 5
      }
     ],
