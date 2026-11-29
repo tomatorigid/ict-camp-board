@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 11:26:02",
-  "generated_at_utc": "2026-11-29T03:26:02Z",
+  "generated_at": "2026-11-29 11:31:35",
+  "generated_at_utc": "2026-11-29T03:31:35Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -4574,6 +4574,15 @@
       "a": 5152.0,
       "s": 60.52,
       "n": 5
+     },
+     {
+      "k": "6ab8d2f9694b590c3c04032a|6b0b9ac185ad43bbe07373ec",
+      "t": "2026-11-29 11:23:45",
+      "u": "CQ668",
+      "st": "Pass",
+      "a": 4774.4,
+      "s": 61.96,
+      "n": 5
      }
     ],
     "team": [
@@ -6071,6 +6080,15 @@
       "a": 5122.0,
       "s": 71.93,
       "n": 5
+     },
+     {
+      "k": "6ae6b0d51dac5d235bb95da0|6b0b9a9e85ad43bbe07302d7",
+      "t": "2026-11-29 11:23:10",
+      "u": "风起云都",
+      "st": "Pass",
+      "a": 5028.0,
+      "s": 66.71,
+      "n": 5
      }
     ],
     "team": [
@@ -6102,7 +6120,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 229,
+   "rank": 228,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.13,
@@ -8000,6 +8018,33 @@
       "a": 5020.0,
       "s": 56.4,
       "n": 5
+     },
+     {
+      "k": "6ab269a90304f72a566f0a8f|6b0b99a485ad43bbe0704dc7",
+      "t": "2026-11-29 11:19:00",
+      "u": "zz6",
+      "st": "Pass",
+      "a": 4013.3,
+      "s": 63.46,
+      "n": 5
+     },
+     {
+      "k": "6ae7fa8b1dac5d235b4c13eb|6b0b9b0e85ad43bbe0747009",
+      "t": "2026-11-29 11:25:02",
+      "u": "Clean",
+      "st": "Pass",
+      "a": 4711.3,
+      "s": 52.95,
+      "n": 5
+     },
+     {
+      "k": "6af3e30f6bd0f9be3737f822|6b0b9b4d85ad43bbe075466a",
+      "t": "2026-11-29 11:26:05",
+      "u": "zombie",
+      "st": "Pass",
+      "a": 4878.2,
+      "s": 55.08,
+      "n": 5
      }
     ],
     "team": [
@@ -8419,7 +8464,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 303,
+   "rank": 302,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.79,
@@ -10497,6 +10542,15 @@
       "a": 3872.7,
       "s": 71.19,
       "n": 5
+     },
+     {
+      "k": "6ab269a90304f72a566f0a8f|6b0b9a5a85ad43bbe0725085",
+      "t": "2026-11-29 11:22:02",
+      "u": "zz6",
+      "st": "Pass",
+      "a": 3679.3,
+      "s": 72.76,
+      "n": 5
      }
     ],
     "team": [
@@ -12192,6 +12246,15 @@
       "st": "Pass",
       "a": 3916.0,
       "s": 80.12,
+      "n": 5
+     },
+     {
+      "k": "6ab8d2f9694b590c3c04032a|6b0b9b7d85ad43bbe075fae1",
+      "t": "2026-11-29 11:26:53",
+      "u": "CQ668",
+      "st": "Pass",
+      "a": 4036.0,
+      "s": 77.35,
       "n": 5
      }
     ],
@@ -14641,7 +14704,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad/ranking",
    "submitted": true,
-   "rank": 463,
+   "rank": 464,
    "submitter": "tomatorigid",
    "status": "Wrong Answer",
    "score": 0.0,
@@ -16322,6 +16385,33 @@
       "st": "Pass",
       "a": 4033.3,
       "s": 76.3,
+      "n": 5
+     },
+     {
+      "k": "6af169a56bd0f9be37e01972|6b0b9af585ad43bbe07422f3",
+      "t": "2026-11-29 11:24:38",
+      "u": "Mrturbo",
+      "st": "Pass",
+      "a": 4466.0,
+      "s": 67.92,
+      "n": 5
+     },
+     {
+      "k": "6ae7347f1dac5d235b3d4559|6b0b9afa85ad43bbe074307f",
+      "t": "2026-11-29 11:24:42",
+      "u": "Aiwitch",
+      "st": "Pass",
+      "a": 4447.3,
+      "s": 66.98,
+      "n": 5
+     },
+     {
+      "k": "6ae84a931dac5d235be88217|6b0b9bee85ad43bbe0774b3c",
+      "t": "2026-11-29 11:28:46",
+      "u": "18215908644",
+      "st": "Pass",
+      "a": 25539.1,
+      "s": 67.7,
       "n": 5
      }
     ],
@@ -18278,6 +18368,15 @@
       "st": "Pass",
       "a": 3802.0,
       "s": 85.78,
+      "n": 5
+     },
+     {
+      "k": "6ae765371dac5d235b7d2ab5|6b0b9a4885ad43bbe07215ac",
+      "t": "2026-11-29 11:21:44",
+      "u": "DailyPotato",
+      "st": "Pass",
+      "a": 4415.3,
+      "s": 74.34,
       "n": 5
      }
     ],
