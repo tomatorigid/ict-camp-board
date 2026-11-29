@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 05:08:25",
-  "generated_at_utc": "2026-11-29T21:08:25Z",
+  "generated_at": "2026-11-30 05:14:04",
+  "generated_at_utc": "2026-11-29T21:14:04Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -4830,7 +4830,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 186,
+   "rank": 187,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.67,
@@ -6520,6 +6520,24 @@
       "st": "Pass",
       "a": 4734.7,
       "s": 81.44,
+      "n": 5
+     },
+     {
+      "k": "6aa9225a2d3dd2c5ae5f7edb|6b0c92cb85ad43bbe05014e8",
+      "t": "2026-11-30 05:02:03",
+      "u": "我常常因为名字不够雷霆而自卑",
+      "st": "Pass",
+      "a": 5041.3,
+      "s": 68.68,
+      "n": 5
+     },
+     {
+      "k": "6ae7fa8b1dac5d235b4c13eb|6b0c93d285ad43bbe052931c",
+      "t": "2026-11-30 05:06:26",
+      "u": "Clean",
+      "st": "Pass",
+      "a": 5178.7,
+      "s": 72.37,
       "n": 5
      }
     ],
@@ -8711,6 +8729,24 @@
       "a": 4502.0,
       "s": 55.17,
       "n": 5
+     },
+     {
+      "k": "6a9b910dbf41025d603be913|6b0c931285ad43bbe050c2ba",
+      "t": "2026-11-30 05:03:14",
+      "u": "LCP7742",
+      "st": "Pass",
+      "a": 4494.7,
+      "s": 57.9,
+      "n": 5
+     },
+     {
+      "k": "6aa680d92d3dd2c5ae77b2c8|6b0c945f85ad43bbe053e535",
+      "t": "2026-11-30 05:08:47",
+      "u": "hundredlove",
+      "st": "Pass",
+      "a": 4962.0,
+      "s": 53.88,
+      "n": 5
      }
     ],
     "team": [
@@ -9130,7 +9166,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 311,
+   "rank": 312,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.75,
@@ -11717,7 +11753,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 289,
+   "rank": 290,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.69,
@@ -17591,6 +17627,15 @@
       "st": "Pass",
       "a": 3994.7,
       "s": 76.57,
+      "n": 5
+     },
+     {
+      "k": "6ae6e3481dac5d235bebad9a|6b0c947885ad43bbe0541e77",
+      "t": "2026-11-30 05:09:12",
+      "u": "AnoyoS",
+      "st": "Pass",
+      "a": 3984.0,
+      "s": 73.24,
       "n": 5
      }
     ],
