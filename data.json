@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-29 22:26:42",
-  "generated_at_utc": "2026-11-29T14:26:42Z",
+  "generated_at": "2026-11-29 22:32:25",
+  "generated_at_utc": "2026-11-29T14:32:25Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -29,8 +29,8 @@
   "note": "数据来自 CANNJudge 公开接口 /api/problems/<id>/ranking；history.mine 来自登录接口（本队登录账号的全量提交），history.team 是本队排行榜行的增量快照（含其他队友账号），history.rivals 是公开排行榜前 N 名的增量快照。分数与状态以测试界面为准。"
  },
  "summary": {
-  "score_sum": 343.15,
-  "weighted_sum": 794.88,
+  "score_sum": 343.14,
+  "weighted_sum": 794.85,
   "submitted": 9,
   "passed": 8,
   "total_problems": 10
@@ -51,7 +51,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/concatd",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/concatd/ranking",
    "submitted": true,
-   "rank": 228,
+   "rank": 230,
    "submitter": "everclover",
    "status": "Pass",
    "score": 59.91,
@@ -1516,6 +1516,15 @@
       "st": "Pass",
       "a": 4172.7,
       "s": 73.71,
+      "n": 5
+     },
+     {
+      "k": "6af01c126bd0f9be3798db0a|6b0c2b5685ad43bbe02dc8f9",
+      "t": "2026-11-29 21:40:38",
+      "u": "Jjy",
+      "st": "Pass",
+      "a": 4188.7,
+      "s": 73.41,
       "n": 5
      }
     ],
@@ -6341,6 +6350,15 @@
       "a": 4806.0,
       "s": 67.14,
       "n": 5
+     },
+     {
+      "k": "6b0024a585ad43bbe0791981|6b0c343185ad43bbe048e434",
+      "t": "2026-11-29 22:18:25",
+      "u": "LSY",
+      "st": "Pass",
+      "a": 5542.0,
+      "s": 65.2,
+      "n": 5
      }
     ],
     "team": [
@@ -8824,7 +8842,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 307,
+   "rank": 306,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.77,
@@ -10919,6 +10937,15 @@
       "st": "Pass",
       "a": 4820.0,
       "s": 55.3,
+      "n": 5
+     },
+     {
+      "k": "6ae8942c1dac5d235b83a2fb|6b0c361f85ad43bbe04ef4f2",
+      "t": "2026-11-29 22:26:39",
+      "u": "C.",
+      "st": "Pass",
+      "a": 4856.7,
+      "s": 55.33,
       "n": 5
      }
     ],
@@ -13386,7 +13413,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter/ranking",
    "submitted": true,
-   "rank": 82,
+   "rank": 81,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 65.33,
@@ -15211,7 +15238,7 @@
    "rank": 296,
    "submitter": "everclover",
    "status": "Pass",
-   "score": 37.34,
+   "score": 37.33,
    "submit_time": "2026-11-29 22:13:11",
    "submission_id": "6b0c32f785ad43bbe0451fc9",
    "testcases": [
@@ -17033,6 +17060,15 @@
       "st": "Pass",
       "a": 4012.0,
       "s": 77.15,
+      "n": 5
+     },
+     {
+      "k": "6ae88e711dac5d235b778a20|6b0c362b85ad43bbe04f1e6c",
+      "t": "2026-11-29 22:26:51",
+      "u": "一家Dumb Rock_四宫宁月",
+      "st": "Pass",
+      "a": 4028.0,
+      "s": 76.22,
       "n": 5
      }
     ],
