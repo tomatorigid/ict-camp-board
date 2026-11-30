@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 10:29:43",
-  "generated_at_utc": "2026-11-30T02:29:43Z",
+  "generated_at": "2026-11-30 10:35:14",
+  "generated_at_utc": "2026-11-30T02:35:14Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -29,8 +29,8 @@
   "note": "数据来自 CANNJudge 公开接口 /api/problems/<id>/ranking；history.mine 来自登录接口（本队登录账号的全量提交），history.team 是本队排行榜行的增量快照（含其他队友账号），history.rivals 是公开排行榜前 N 名的增量快照。分数与状态以测试界面为准。"
  },
  "summary": {
-  "score_sum": 365.1,
-  "weighted_sum": 860.97,
+  "score_sum": 365.01,
+  "weighted_sum": 860.79,
   "submitted": 9,
   "passed": 8,
   "total_problems": 10
@@ -2897,6 +2897,15 @@
       "a": 3869.3,
       "s": 79.13,
       "n": 5
+     },
+     {
+      "k": "6a504260eb903bac17ae5d9b|6b0cdf8e85ad43bbe006d685",
+      "t": "2026-11-30 10:29:34",
+      "u": "wxy1234444",
+      "st": "Pass",
+      "a": 3767.3,
+      "s": 76.02,
+      "n": 5
      }
     ],
     "team": [
@@ -2928,7 +2937,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/ctclossv2",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/ctclossv2/ranking",
    "submitted": true,
-   "rank": 566,
+   "rank": 565,
    "submitter": "everclover",
    "status": "Compile Error",
    "score": 0.0,
@@ -4893,10 +4902,10 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 187,
+   "rank": 189,
    "submitter": "everclover",
    "status": "Pass",
-   "score": 42.58,
+   "score": 42.49,
    "submit_time": "2026-11-10 00:21:43",
    "submission_id": "6af1f3176bd0f9be37e9f499",
    "testcases": [
@@ -6655,6 +6664,24 @@
       "st": "Pass",
       "a": 4814.7,
       "s": 79.57,
+      "n": 5
+     },
+     {
+      "k": "6b0024a585ad43bbe0791981|6b0cde8785ad43bbe003d0cf",
+      "t": "2026-11-30 10:25:11",
+      "u": "LSY",
+      "st": "Pass",
+      "a": 5381.3,
+      "s": 64.62,
+      "n": 5
+     },
+     {
+      "k": "6aa268f92d3dd2c5ae1c39e6|6b0cdf6185ad43bbe006491a",
+      "t": "2026-11-30 10:28:49",
+      "u": "m0_73067747",
+      "st": "Pass",
+      "a": 4848.0,
+      "s": 84.06,
       "n": 5
      }
     ],
@@ -8926,6 +8953,24 @@
       "st": "Pass",
       "a": 4276.0,
       "s": 60.47,
+      "n": 5
+     },
+     {
+      "k": "6aa268f92d3dd2c5ae1c39e6|6b0cde4785ad43bbe0032000",
+      "t": "2026-11-30 10:24:07",
+      "u": "m0_73067747",
+      "st": "Pass",
+      "a": 4340.0,
+      "s": 59.74,
+      "n": 5
+     },
+     {
+      "k": "6ae757fd1dac5d235b69d212|6b0cdfb785ad43bbe007509b",
+      "t": "2026-11-30 10:30:15",
+      "u": "UESTC队-琛",
+      "st": "Pass",
+      "a": 4750.0,
+      "s": 50.21,
       "n": 5
      }
     ],
@@ -11550,6 +11595,15 @@
       "a": 4275.3,
       "s": 55.41,
       "n": 5
+     },
+     {
+      "k": "6ae81c651dac5d235b885814|6b0cdf8185ad43bbe006b078",
+      "t": "2026-11-30 10:29:21",
+      "u": "seethith",
+      "st": "Pass",
+      "a": 3956.7,
+      "s": 59.36,
+      "n": 5
      }
     ],
     "team": [
@@ -11951,7 +12005,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 289,
+   "rank": 290,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.67,
@@ -13389,6 +13443,24 @@
       "st": "Pass",
       "a": 3865.3,
       "s": 77.81,
+      "n": 5
+     },
+     {
+      "k": "6ab55a77694b590c3c472923|6b0cdfb985ad43bbe0075702",
+      "t": "2026-11-30 10:30:17",
+      "u": "QQQ_QWQ",
+      "st": "Pass",
+      "a": 3892.0,
+      "s": 79.51,
+      "n": 5
+     },
+     {
+      "k": "6aec3c0b1dac5d235b991ede|6b0ce02885ad43bbe00896da",
+      "t": "2026-11-30 10:32:08",
+      "u": "ff66ccff",
+      "st": "Pass",
+      "a": 4030.0,
+      "s": 74.05,
       "n": 5
      }
     ],
@@ -15716,6 +15788,15 @@
       "a": 3802.7,
       "s": 80.3,
       "n": 5
+     },
+     {
+      "k": "6aeb147c1dac5d235b66b7db|6b0cdf7f85ad43bbe006aa47",
+      "t": "2026-11-30 10:29:19",
+      "u": "ZhaiTong650478",
+      "st": "Pass",
+      "a": 3834.0,
+      "s": 83.9,
+      "n": 5
      }
     ],
     "team": [
@@ -17960,6 +18041,24 @@
       "st": "Pass",
       "a": 4171.3,
       "s": 69.29,
+      "n": 5
+     },
+     {
+      "k": "6ae87fdf1dac5d235b591dea|6b0cdfba85ad43bbe0075bdf",
+      "t": "2026-11-30 10:30:18",
+      "u": "Vina",
+      "st": "Pass",
+      "a": 4256.0,
+      "s": 66.31,
+      "n": 5
+     },
+     {
+      "k": "6b0c07b385ad43bbe0c2a440|6b0cdfe585ad43bbe007d4d7",
+      "t": "2026-11-30 10:31:01",
+      "u": "Estara Atopos",
+      "st": "Pass",
+      "a": 4048.7,
+      "s": 66.21,
       "n": 5
      }
     ],
