@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 19:49:49",
-  "generated_at_utc": "2026-11-30T11:49:49Z",
+  "generated_at": "2026-11-30 19:55:30",
+  "generated_at_utc": "2026-11-30T11:55:30Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -1638,7 +1638,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 473,
+   "rank": 474,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.23,
@@ -5154,7 +5154,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 193,
+   "rank": 195,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.45,
@@ -6975,7 +6975,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 242,
+   "rank": 244,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.08,
@@ -9313,6 +9313,15 @@
       "st": "Pass",
       "a": 4598.0,
       "s": 54.14,
+      "n": 5
+     },
+     {
+      "k": "6ae762991dac5d235b78a290|6b0d630e85ad43bbe0a47422",
+      "t": "2026-11-30 19:50:39",
+      "u": "xielizhi",
+      "st": "Pass",
+      "a": 4539.0,
+      "s": 55.34,
       "n": 5
      }
     ],
