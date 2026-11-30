@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 23:11:23",
-  "generated_at_utc": "2026-11-30T15:11:23Z",
+  "generated_at": "2026-11-30 23:16:52",
+  "generated_at_utc": "2026-11-30T15:16:52Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -29,8 +29,8 @@
   "note": "数据来自 CANNJudge 公开接口 /api/problems/<id>/ranking；history.mine 来自登录接口（本队登录账号的全量提交），history.team 是本队排行榜行的增量快照（含其他队友账号），history.rivals 是公开排行榜前 N 名的增量快照。分数与状态以测试界面为准。"
  },
  "summary": {
-  "score_sum": 372.19,
-  "weighted_sum": 882.68,
+  "score_sum": 374.26,
+  "weighted_sum": 888.89,
   "submitted": 9,
   "passed": 8,
   "total_problems": 10
@@ -1665,7 +1665,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 478,
+   "rank": 477,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.23,
@@ -3072,7 +3072,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/ctclossv2",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/ctclossv2/ranking",
    "submitted": true,
-   "rank": 572,
+   "rank": 571,
    "submitter": "everclover",
    "status": "Compile Error",
    "score": 0.0,
@@ -5235,7 +5235,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 196,
+   "rank": 197,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.45,
@@ -9913,7 +9913,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 323,
+   "rank": 324,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.67,
@@ -12234,6 +12234,15 @@
       "a": 4268.0,
       "s": 63.04,
       "n": 5
+     },
+     {
+      "k": "6aa7fdcf2d3dd2c5aef6d406|6b0d920085ad43bbe03c515f",
+      "t": "2026-11-30 23:10:56",
+      "u": "BLBK5",
+      "st": "Pass",
+      "a": 4061.3,
+      "s": 64.03,
+      "n": 5
      }
     ],
     "team": [
@@ -12635,7 +12644,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 301,
+   "rank": 302,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.57,
@@ -14272,6 +14281,15 @@
       "a": 4102.0,
       "s": 74.88,
       "n": 5
+     },
+     {
+      "k": "6ac790c9694b590c3ce44d2e|6b0d91fc85ad43bbe03c3f96",
+      "t": "2026-11-30 23:10:52",
+      "u": "Ray汐",
+      "st": "Pass",
+      "a": 3818.7,
+      "s": 76.65,
+      "n": 5
      }
     ],
     "team": [
@@ -14943,7 +14961,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter/ranking",
    "submitted": true,
-   "rank": 85,
+   "rank": 84,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 65.23,
@@ -16864,45 +16882,45 @@
    "url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad/ranking",
    "submitted": true,
-   "rank": 28,
+   "rank": 22,
    "submitter": "everclover",
    "status": "Pass",
-   "score": 67.06,
-   "submit_time": "2026-11-30 22:09:27",
-   "submission_id": "6b0d839785ad43bbe00f85a3",
+   "score": 69.13,
+   "submit_time": "2026-11-30 23:11:48",
+   "submission_id": "6b0d923485ad43bbe03ceecb",
    "testcases": [
     {
      "i": 1,
      "status": "Pass",
-     "time": 4783.3,
+     "time": 4640.0,
      "precision": 1,
      "best": 3723.3
     },
     {
      "i": 2,
      "status": "Pass",
-     "time": 4270.0,
+     "time": 4136.7,
      "precision": 1,
      "best": 3546.7
     },
     {
      "i": 3,
      "status": "Pass",
-     "time": 3976.7,
+     "time": 3703.3,
      "precision": 1,
      "best": 3446.7
     },
     {
      "i": 4,
      "status": "Pass",
-     "time": 4236.7,
+     "time": 4053.3,
      "precision": 1,
      "best": 3543.3
     },
     {
      "i": 5,
      "status": "Pass",
-     "time": 4116.7,
+     "time": 3816.7,
      "precision": 1,
      "best": 3640.0
     },
@@ -19014,6 +19032,24 @@
       "a": 4073.5,
       "s": 72.11,
       "n": 5
+     },
+     {
+      "k": "6ae5e9dd1dac5d235bf2178b|6b0d922985ad43bbe03cd1e4",
+      "t": "2026-11-30 23:11:37",
+      "u": "axuan",
+      "st": "Pass",
+      "a": 4054.1,
+      "s": 69.36,
+      "n": 5
+     },
+     {
+      "k": "6aedf0ef6bd0f9be3729493b|6b0d923485ad43bbe03ceecb",
+      "t": "2026-11-30 23:11:48",
+      "u": "everclover",
+      "st": "Pass",
+      "a": 4070.0,
+      "s": 69.13,
+      "n": 5
      }
     ],
     "team": [
@@ -19150,6 +19186,15 @@
       "st": "Pass",
       "a": 4276.7,
       "s": 67.06,
+      "n": 5
+     },
+     {
+      "k": "6b0d923485ad43bbe03ceecb",
+      "t": "2026-11-30 23:11:48",
+      "u": "everclover",
+      "st": "Pass",
+      "a": 4070.0,
+      "s": 69.13,
       "n": 5
      }
     ],
