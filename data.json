@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 10:13:06",
-  "generated_at_utc": "2026-11-30T02:13:06Z",
+  "generated_at": "2026-11-30 10:18:38",
+  "generated_at_utc": "2026-11-30T02:18:38Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -51,7 +51,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/concatd",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/concatd/ranking",
    "submitted": true,
-   "rank": 234,
+   "rank": 233,
    "submitter": "everclover",
    "status": "Pass",
    "score": 59.91,
@@ -4826,6 +4826,15 @@
       "a": 4962.7,
       "s": 59.91,
       "n": 5
+     },
+     {
+      "k": "6ae73f541dac5d235b4a6dca|6b0cdafb85ad43bbe0f99ddc",
+      "t": "2026-11-30 10:10:03",
+      "u": "HHHzy",
+      "st": "Pass",
+      "a": 4868.7,
+      "s": 62.49,
+      "n": 5
      }
     ],
     "team": [
@@ -8882,6 +8891,15 @@
       "a": 4348.0,
       "s": 60.25,
       "n": 5
+     },
+     {
+      "k": "6aa268f92d3dd2c5ae1c39e6|6b0cdab285ad43bbe0f8c192",
+      "t": "2026-11-30 10:08:50",
+      "u": "m0_73067747",
+      "st": "Pass",
+      "a": 4276.0,
+      "s": 60.47,
+      "n": 5
      }
     ],
     "team": [
@@ -11496,6 +11514,15 @@
       "a": 4198.7,
       "s": 57.14,
       "n": 5
+     },
+     {
+      "k": "6aec3c0b1dac5d235b991ede|6b0cdb8185ad43bbe0fb18cc",
+      "t": "2026-11-30 10:12:17",
+      "u": "ff66ccff",
+      "st": "Pass",
+      "a": 4275.3,
+      "s": 55.41,
+      "n": 5
      }
     ],
     "team": [
@@ -11897,7 +11924,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 290,
+   "rank": 289,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.67,
@@ -13309,6 +13336,15 @@
       "a": 3828.0,
       "s": 77.61,
       "n": 5
+     },
+     {
+      "k": "6ab55a77694b590c3c472923|6b0cdabc85ad43bbe0f8dcda",
+      "t": "2026-11-30 10:09:00",
+      "u": "QQQ_QWQ",
+      "st": "Pass",
+      "a": 3868.0,
+      "s": 82.08,
+      "n": 5
      }
     ],
     "team": [
@@ -13980,7 +14016,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter/ranking",
    "submitted": true,
-   "rank": 80,
+   "rank": 81,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 65.33,
@@ -15616,6 +15652,15 @@
       "st": "Pass",
       "a": 4067.3,
       "s": 84.81,
+      "n": 5
+     },
+     {
+      "k": "6aeb147c1dac5d235b66b7db|6b0cdafb85ad43bbe0f99eb0",
+      "t": "2026-11-30 10:10:03",
+      "u": "ZhaiTong650478",
+      "st": "Pass",
+      "a": 3863.3,
+      "s": 87.79,
       "n": 5
      }
     ],
@@ -17852,6 +17897,15 @@
       "st": "Pass",
       "a": 4152.7,
       "s": 69.12,
+      "n": 5
+     },
+     {
+      "k": "6af44f826bd0f9be370d8e5d|6b0cdb6985ad43bbe0facd39",
+      "t": "2026-11-30 10:11:53",
+      "u": "danta",
+      "st": "Pass",
+      "a": 4171.3,
+      "s": 69.29,
       "n": 5
      }
     ],
