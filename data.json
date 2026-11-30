@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 10:46:16",
-  "generated_at_utc": "2026-11-30T02:46:16Z",
+  "generated_at": "2026-11-30 10:51:47",
+  "generated_at_utc": "2026-11-30T02:51:47Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -4938,7 +4938,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 189,
+   "rank": 188,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.49,
@@ -9008,6 +9008,24 @@
       "a": 4750.0,
       "s": 50.21,
       "n": 5
+     },
+     {
+      "k": "6aa268f92d3dd2c5ae1c39e6|6b0ce2e385ad43bbe0109c5b",
+      "t": "2026-11-30 10:43:47",
+      "u": "m0_73067747",
+      "st": "Pass",
+      "a": 4450.7,
+      "s": 58.48,
+      "n": 5
+     },
+     {
+      "k": "6ae757fd1dac5d235b69d212|6b0ce37685ad43bbe0124c1d",
+      "t": "2026-11-30 10:46:14",
+      "u": "UESTC队-琛",
+      "st": "Pass",
+      "a": 4746.7,
+      "s": 51.23,
+      "n": 5
      }
     ],
     "team": [
@@ -12041,7 +12059,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 290,
+   "rank": 291,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.67,
@@ -13516,6 +13534,15 @@
       "a": 3784.7,
       "s": 82.34,
       "n": 5
+     },
+     {
+      "k": "6ab55a77694b590c3c472923|6b0ce22785ad43bbe00e59ef",
+      "t": "2026-11-30 10:40:39",
+      "u": "QQQ_QWQ",
+      "st": "Pass",
+      "a": 3865.3,
+      "s": 83.24,
+      "n": 5
      }
     ],
     "team": [
@@ -14187,7 +14214,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter/ranking",
    "submitted": true,
-   "rank": 81,
+   "rank": 82,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 65.31,
