@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 22:38:21",
-  "generated_at_utc": "2026-11-30T14:38:21Z",
+  "generated_at": "2026-11-30 22:43:51",
+  "generated_at_utc": "2026-11-30T14:43:51Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -3072,7 +3072,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/ctclossv2",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/ctclossv2/ranking",
    "submitted": true,
-   "rank": 572,
+   "rank": 573,
    "submitter": "everclover",
    "status": "Compile Error",
    "score": 0.0,
@@ -5235,7 +5235,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 196,
+   "rank": 198,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.45,
@@ -7083,7 +7083,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 247,
+   "rank": 245,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.07,
@@ -9913,7 +9913,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 324,
+   "rank": 325,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.67,
@@ -12197,6 +12197,15 @@
       "st": "Pass",
       "a": 4105.3,
       "s": 66.23,
+      "n": 5
+     },
+     {
+      "k": "6aa7fdcf2d3dd2c5aef6d406|6b0d89d685ad43bbe0229217",
+      "t": "2026-11-30 22:36:06",
+      "u": "BLBK5",
+      "st": "Pass",
+      "a": 4147.3,
+      "s": 65.05,
       "n": 5
      }
     ],
@@ -21176,6 +21185,15 @@
       "st": "Pass",
       "a": 4117.3,
       "s": 76.06,
+      "n": 5
+     },
+     {
+      "k": "6ae8830b1dac5d235b5fe441|6b0d89fd85ad43bbe0231683",
+      "t": "2026-11-30 22:36:45",
+      "u": "magictower",
+      "st": "Pass",
+      "a": 4062.0,
+      "s": 73.37,
       "n": 5
      }
     ],
