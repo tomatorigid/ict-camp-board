@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-01 11:08:09",
-  "generated_at_utc": "2026-12-01T03:08:09Z",
+  "generated_at": "2026-12-01 11:13:48",
+  "generated_at_utc": "2026-12-01T03:13:48Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -29,8 +29,8 @@
   "note": "数据来自 CANNJudge 公开接口 /api/problems/<id>/ranking；history.mine 来自登录接口（本队登录账号的全量提交），history.team 是本队排行榜行的增量快照（含其他队友账号），history.rivals 是公开排行榜前 N 名的增量快照。分数与状态以测试界面为准。"
  },
  "summary": {
-  "score_sum": 479.08,
-  "weighted_sum": 1099.69,
+  "score_sum": 479.07,
+  "weighted_sum": 1099.66,
   "submitted": 10,
   "passed": 10,
   "total_problems": 10
@@ -54,7 +54,7 @@
    "rank": 239,
    "submitter": "everclover",
    "status": "Pass",
-   "score": 59.91,
+   "score": 59.9,
    "submit_time": "2026-11-11 15:56:45",
    "submission_id": "6af41fbc6bd0f9be37accb87",
    "testcases": [
@@ -1710,7 +1710,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 478,
+   "rank": 479,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.23,
@@ -5334,7 +5334,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 194,
+   "rank": 193,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.44,
@@ -7398,7 +7398,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 248,
+   "rank": 246,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.06,
@@ -7758,15 +7758,6 @@
    ],
    "history": {
     "rivals": [
-     {
-      "k": "6aec50d61dac5d235bc9946a|6af2b7bd6bd0f9be371ca7a3",
-      "t": "2026-11-10 14:20:45",
-      "u": "azsiyou",
-      "st": "Pass",
-      "a": 4944.7,
-      "s": 54.34,
-      "n": 5
-     },
      {
       "k": "6ae7d45b1dac5d235b12bdfe|6af2bcbf6bd0f9be3726af79",
       "t": "2026-11-10 14:42:07",
@@ -9907,6 +9898,15 @@
       "st": "Pass",
       "a": 4594.8,
       "s": 56.12,
+      "n": 5
+     },
+     {
+      "k": "6aa680d92d3dd2c5ae77b2c8|6b0e380885ad43bbe0d32013",
+      "t": "2026-12-01 10:59:20",
+      "u": "hundredlove",
+      "st": "Pass",
+      "a": 4706.9,
+      "s": 56.21,
       "n": 5
      },
      {
