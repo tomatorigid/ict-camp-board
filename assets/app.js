@@ -174,7 +174,92 @@
 
     renderLatest();
     renderBatches();
+    renderBoard();
     if (m.source) $("#src-link").href = m.source;
+  }
+
+  /* ---------- 赛事排名：总名次 + 常驻前十 + 队名搜索 ----------
+   * 数据来自 data.json 的 board 段（fetch_data.py 抓 /api/submissions/contest/<id>/stats）：
+   *   board.me    = {rank,name,score,pass,attempts,submissions}
+   *   board.top   = 前十行，board.teams = 全部队伍行
+   *   一行 = [名次, 队名, 总分, 通过题数, 尝试题数, 提交次数]
+   * 搜索在浏览器里本地过滤（不联网），所以任何队名都能立刻查到名次。
+   */
+  function boardData() {
+    return (state.data && state.data.board) || {};
+  }
+
+  function boardRow(t, meName) {
+    const isMe = meName && t[1] === meName;
+    return (
+      `<div class="bk-row${isMe ? " me" : ""}">` +
+      `<span class="bk-r">${t[0]}</span>` +
+      `<span class="bk-n" title="${esc(t[1])}">${esc(t[1])}${isMe ? '<span class="bk-tag">本队</span>' : ""}</span>` +
+      `<span class="bk-s">${fmt(t[2], 2)}</span>` +
+      `<span class="bk-p" title="通过 ${t[3]} / 尝试 ${t[4]} 题">${t[3]}/${t[4]}</span>` +
+      `</div>`
+    );
+  }
+
+  function renderBoard() {
+    const b = boardData();
+    const teams = b.teams || [];
+    const me = b.me || null;
+    const total = b.total || teams.length;
+
+    const rk = $("#n-rank");
+    if (rk) rk.textContent = me ? `#${me.rank}` : "—";
+    const rks = $("#n-rank-sub");
+    if (rks) rks.textContent = total ? `/ ${total} 支` : "/ — 支";
+
+    const note = $("#board-note");
+    if (note) {
+      note.textContent = total
+        ? `共 ${total} 支 · 抓取 ${b.fetched_at ? cstLabel(b.fetched_at) : "—"}`
+        : "";
+    }
+    const cnt = $("#board-count");
+    if (cnt) cnt.textContent = total ? `${total} 支` : "";
+
+    const top = b.top && b.top.length ? b.top : teams.slice(0, 10);
+    const box = $("#top10");
+    if (box) {
+      box.innerHTML = top.length
+        ? top.map((t) => boardRow(t, me && me.name)).join("")
+        : '<p class="dim">榜单暂不可用（抓取失败时沿用上一次的数据）</p>';
+    }
+    renderSearch();
+  }
+
+  const searchEl = $("#team-search");
+
+  function renderSearch() {
+    const out = $("#team-result");
+    if (!out || !searchEl) return;
+    const b = boardData();
+    const teams = b.teams || [];
+    const meName = (b.me || {}).name;
+    const q = String(searchEl.value || "").trim().toLowerCase();
+
+    if (!q) {
+      out.innerHTML = teams.length
+        ? `<p class="dim">共 ${teams.length} 支队伍 · 输入队名可查任意一队的名次与总分</p>`
+        : '<p class="dim">榜单暂不可用</p>';
+      return;
+    }
+    const hits = teams.filter((t) => String(t[1]).toLowerCase().includes(q)).slice(0, 30);
+    out.innerHTML = hits.length
+      ? hits.map((t) => boardRow(t, meName)).join("")
+      : `<p class="dim">没有队名包含「${esc(q)}」的队伍</p>`;
+  }
+
+  if (searchEl) {
+    let qTimer = null;
+    searchEl.addEventListener("input", () => {
+      clearTimeout(qTimer);
+      qTimer = setTimeout(renderSearch, 120);
+    });
+    searchEl.addEventListener("search", renderSearch);
   }
 
   /* 「最近一次提交」= 全队所有题目里提交时间最晚的那一行。

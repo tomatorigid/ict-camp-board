@@ -83,12 +83,12 @@ h1{
 .batch.on b,.batch.on .cd{color:var(--accent-on)}
 .batch .cd{color:var(--secondary)}
 
-.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-4);margin-top:var(--sp-9)}
+.numbers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--sp-4);margin-top:var(--sp-9)}
 .num-box{background:var(--paper-2);padding:var(--sp-6)}
 .num-k{color:var(--muted);text-transform:uppercase}
 .num-v{
   font-family:var(--font-mono);
-  font-size:clamp(30px,3.4vw,46px);
+  font-size:clamp(26px,2.5vw,38px);
   font-weight:700;line-height:1.05;color:var(--ink);
   margin-top:var(--sp-3);
 }
@@ -96,6 +96,54 @@ h1{
 .num-box.accent{background:var(--accent);color:var(--accent-on)}
 .num-box.accent .num-k,.num-box.accent .num-sub{color:rgba(255,255,255,.72)}
 .num-box.accent .num-v{color:#fff}
+.num-box.rank{background:var(--ink);color:#fff}
+.num-box.rank .num-k,.num-box.rank .num-sub{color:rgba(255,255,255,.62)}
+.num-box.rank .num-v{color:#fff}
+
+/* ---------- 赛事排名：前十 + 队伍搜索 ---------- */
+.board{
+  display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
+  gap:var(--sp-4);margin-bottom:var(--sp-9);
+}
+.board-col{background:var(--paper-2);padding:var(--sp-6)}
+.board-head{
+  display:flex;align-items:baseline;justify-content:space-between;
+  gap:var(--sp-4);margin-bottom:var(--sp-4);
+}
+.board-head .eyebrow{margin:0}
+.board-note{color:var(--faint);margin:0;font-size:11px;text-align:right}
+.bk{display:flex;flex-direction:column}
+.bk-row{
+  display:grid;grid-template-columns:38px minmax(0,1fr) auto auto;
+  align-items:center;gap:var(--sp-4);
+  padding:7px 0;border-top:1px solid var(--line-subtle);
+  font-family:var(--font-mono);font-size:13px;
+}
+.bk-row:first-child{border-top:0}
+.bk-r{color:var(--faint);text-align:right;font-variant-numeric:tabular-nums}
+.bk-n{
+  color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-family:var(--font-sans);
+}
+.bk-s{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+.bk-p{color:var(--faint);min-width:46px;text-align:right;font-variant-numeric:tabular-nums}
+.bk-row.me{background:var(--accent-soft);margin:0 -8px;padding:7px 8px}
+.bk-row.me .bk-n{font-weight:700}
+.bk-tag{
+  font-family:var(--font-mono);font-size:10px;font-weight:700;
+  background:var(--accent);color:#fff;padding:1px 5px;margin-left:6px;
+  vertical-align:1px;
+}
+.bk .dim{color:var(--faint);font-family:var(--font-sans);font-size:12px;margin:0}
+.search{
+  width:100%;box-sizing:border-box;display:block;
+  background:var(--paper);border:1px solid var(--line);
+  padding:9px 12px;font-family:var(--font-mono);font-size:13px;color:var(--ink);
+  border-radius:0;-webkit-appearance:none;appearance:none;
+}
+.search::placeholder{color:var(--faint)}
+.search:focus{outline:none;border-color:var(--ink)}
+.search-out{margin-top:var(--sp-4);max-height:320px;overflow-y:auto;overflow-x:hidden}
 
 .meta{margin:var(--sp-6) 0 0;color:var(--faint)}
 .meta.stale{color:var(--accent);font-weight:700}
@@ -281,6 +329,7 @@ tbody tr:hover{background:var(--paper-3)}
 @media (max-width:1024px){
   .grid{grid-template-columns:repeat(2,1fr)}
   .numbers{grid-template-columns:repeat(2,1fr)}
+  .board{grid-template-columns:1fr}
   .wrap{padding:0 24px}
 }
 @media (max-width:640px){

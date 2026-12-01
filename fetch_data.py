@@ -357,6 +357,68 @@ def team_snapshot(item):
     }
 
 
+def fetch_board(contest_id):
+    """队伍总榜（赛事排名）：GET /api/submissions/contest/<cid>/stats
+
+    这个接口匿名可用，一次返回**全部有提交的队伍**（实测 859 支），每行形如
+        {"team": {"team_name": ...}, "score": 1113.22, "passCount": 10,
+         "attemptCount": 10, "submissionCount": 431}
+    官方页面「赛事排名」就是按 score 降序展示它。为了压体积，这里压缩成
+        [名次, 队名, 总分, 通过题数, 尝试题数, 提交次数]
+    名次并列时用「通过题数多 → 提交次数少 → 队名字典序」兜底，保证每次抓取顺序稳定
+    （否则每次 key 抖动，页面上的名次会莫名其妙跳）。
+    """
+    try:
+        rows = get(f"/api/submissions/contest/{contest_id}/stats", timeout=90)
+    except SystemExit as e:
+        print(f"⚠ 队伍总榜抓取失败，沿用旧数据：{e}")
+        return None
+    if not isinstance(rows, list):
+        return None
+
+    rows = [r for r in rows if isinstance(r, dict) and (r.get("team") or {}).get("team_name")]
+    rows.sort(
+        key=lambda r: (
+            -float(r.get("score") or 0),
+            -int(r.get("passCount") or 0),
+            int(r.get("submissionCount") or 0),
+            r["team"]["team_name"],
+        )
+    )
+    teams = [
+        [
+            i,
+            r["team"]["team_name"],
+            round(float(r.get("score") or 0), 2),
+            int(r.get("passCount") or 0),
+            int(r.get("attemptCount") or 0),
+            int(r.get("submissionCount") or 0),
+        ]
+        for i, r in enumerate(rows, 1)
+    ]
+    me = next((t for t in teams if t[1] == TEAM), None)
+    top = teams[:10]
+    print(
+        f"🏅 队伍总榜 {len(teams)} 支 · 本队 "
+        + (f"第 {me[0]} 名（总分 {me[2]:.2f}，通过 {me[3]} 题）" if me else "未上榜")
+    )
+    return {
+        "contest_id": contest_id,
+        "fetched_at": datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S"),
+        "total": len(teams),
+        "me": (
+            {"rank": me[0], "name": me[1], "score": me[2], "pass": me[3], "attempts": me[4], "submissions": me[5]}
+            if me
+            else None
+        ),
+        "top": top,
+        # 完整榜单（压缩成数组）→ 页面可以在本地按队名搜索任意队伍，不需要请求后端
+        "teams": teams,
+        "note": "来自 /api/submissions/contest/<contest_id>/stats，按总分降序；"
+                "并列时以通过题数多、提交次数少兜底。",
+    }
+
+
 def merge_history(old_hist, mine_by_pid, rival_by_pid, refresh_mine, team_by_pid=None):
     """与旧 data.json 里的 history 合并（按 k 去重，点数封顶），返回 {problem_id: history}。
     没出现在本轮新数据里的旧点也原样保留（CI 匿名跑时 mine 不刷新但不会丢）。"""
@@ -392,6 +454,32 @@ def merge_history(old_hist, mine_by_pid, rival_by_pid, refresh_mine, team_by_pid
     return merged
 
 
+def write_data_json(data, path):
+    """写 data.json：整体 indent=1（便于 git diff），但 board.teams 每队压成一行。
+
+    859 支队伍如果按 indent=1 展开是 6~8 行/队，文件会白白胖一倍；压成一行后
+    每队约 50 字节，既省体积又保持「一行一队」的 diff 友好性。
+    """
+    board = data.get("board") or {}
+    teams = board.get("teams")
+    if not teams:
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(data, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+        return
+
+    slim = dict(data)
+    slim["board"] = {k: v for k, v in board.items() if k != "teams"}
+    slim["board"]["teams"] = "@@TEAMS@@"
+    text = json.dumps(slim, ensure_ascii=False, indent=1)
+    rows = ",\n".join(
+        "    " + json.dumps(t, ensure_ascii=False, separators=(",", ":")) for t in teams
+    )
+    text = text.replace('"@@TEAMS@@"', "[\n" + rows + "\n   ]")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text + "\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="只打印不写文件")
@@ -401,10 +489,12 @@ def main():
 
     # 旧 data.json 里的 history 先读出来，合并后写回（CI 匿名跑时也不会丢）
     old_hist = {}
+    old_board = None
     if not args.no_history and os.path.exists(args.out):
         try:
             with open(args.out, encoding="utf-8") as f:
                 old = json.load(f)
+            old_board = old.get("board")
             for p in old.get("problems") or []:
                 if p.get("pid") and p.get("history"):
                     old_hist[p["pid"]] = p["history"]
@@ -452,6 +542,10 @@ def main():
               {i["slug"]: f'{len(i["history"]["mine"])}+{len(i["history"]["team"])}+{len(i["history"]["rivals"])}' for i in items})
 
     contest = contest or {}
+    board = None
+    first_cid = next((b.get("contest_id") for b in BATCHES if b.get("contest_id")), None)
+    if first_cid:
+        board = fetch_board(first_cid) or old_board
     total_score = sum(i["score"] for i in items)
     weighted = sum(i["score"] * i["difficulty"] for i in items)
     data = {
@@ -477,13 +571,13 @@ def main():
         },
         "problems": items,
     }
+    if board:
+        data["board"] = board
 
     if args.check:
         print(json.dumps(data["summary"], ensure_ascii=False))
         return
-    with open(args.out, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
-        f.write("\n")
+    write_data_json(data, args.out)
     print(f"\n已写入 {args.out}  (总分 {total_score:.2f}，加权 {weighted:.2f})")
 
 
