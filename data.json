@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-01 01:54:12",
-  "generated_at_utc": "2026-11-30T17:54:12Z",
+  "generated_at": "2026-12-01 08:25:48",
+  "generated_at_utc": "2026-12-01T00:25:48Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -29,10 +29,10 @@
   "note": "数据来自 CANNJudge 公开接口 /api/problems/<id>/ranking；history.mine 来自登录接口（本队登录账号的全量提交），history.team 是本队排行榜行的增量快照（含其他队友账号），history.rivals 是公开排行榜前 N 名的增量快照。分数与状态以测试界面为准。"
  },
  "summary": {
-  "score_sum": 375.51,
-  "weighted_sum": 892.67,
-  "submitted": 9,
-  "passed": 8,
+  "score_sum": 479.1,
+  "weighted_sum": 1099.75,
+  "submitted": 10,
+  "passed": 10,
   "total_problems": 10
  },
  "problems": [
@@ -3113,6 +3113,15 @@
       "a": 3631.4,
       "s": 78.28,
       "n": 5
+     },
+     {
+      "k": "6b0446e585ad43bbe0020751|6b0dbab485ad43bbe0b6f32d",
+      "t": "2026-12-01 02:04:36",
+      "u": "xiaoyihan",
+      "st": "Pass",
+      "a": 3786.1,
+      "s": 80.16,
+      "n": 5
      }
     ],
     "team": [
@@ -3144,46 +3153,46 @@
    "url": "https://cannjudge.cn/public/ictcompetition/ctclossv2",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/ctclossv2/ranking",
    "submitted": true,
-   "rank": 572,
+   "rank": 82,
    "submitter": "everclover",
-   "status": "Compile Error",
-   "score": 0.0,
-   "submit_time": "2026-11-27 19:27:29",
-   "submission_id": "6b09692185ad43bbe06df4ff",
+   "status": "Pass",
+   "score": 49.67,
+   "submit_time": "2026-12-01 03:21:11",
+   "submission_id": "6b0dcca785ad43bbe0e32192",
    "testcases": [
     {
      "i": 1,
-     "status": "Compile Error",
-     "time": null,
-     "precision": 0,
+     "status": "Pass",
+     "time": 7090.2,
+     "precision": 1,
      "best": 4056.7
     },
     {
      "i": 2,
-     "status": "Skipped",
-     "time": null,
-     "precision": 0,
+     "status": "Pass",
+     "time": 4943.5,
+     "precision": 1,
      "best": 3730.0
     },
     {
      "i": 3,
-     "status": "Skipped",
-     "time": null,
-     "precision": 0,
+     "status": "Pass",
+     "time": 4930.2,
+     "precision": 1,
      "best": 3700.0
     },
     {
      "i": 4,
-     "status": "Skipped",
-     "time": null,
-     "precision": 0,
+     "status": "Pass",
+     "time": 6263.3,
+     "precision": 1,
      "best": 4033.3
     },
     {
      "i": 5,
-     "status": "Skipped",
-     "time": null,
-     "precision": 0,
+     "status": "Pass",
+     "time": 6370.0,
+     "precision": 1,
      "best": 3953.3
     },
     {
@@ -5296,6 +5305,15 @@
       "a": null,
       "s": 0.0,
       "n": 0
+     },
+     {
+      "k": "6b0dcca785ad43bbe0e32192",
+      "t": "2026-12-01 03:21:11",
+      "u": "everclover",
+      "st": "Pass",
+      "a": 5919.4,
+      "s": 49.67,
+      "n": 5
      }
     ],
     "mine": []
@@ -5319,7 +5337,7 @@
    "rank": 196,
    "submitter": "everclover",
    "status": "Pass",
-   "score": 42.45,
+   "score": 42.44,
    "submit_time": "2026-11-10 00:21:43",
    "submission_id": "6af1f3176bd0f9be37e9f499",
    "testcases": [
@@ -7304,6 +7322,15 @@
       "a": 4931.3,
       "s": 76.15,
       "n": 5
+     },
+     {
+      "k": "6aa268f92d3dd2c5ae1c39e6|6b0dfa7985ad43bbe0427430",
+      "t": "2026-12-01 06:36:41",
+      "u": "m0_73067747",
+      "st": "Pass",
+      "a": 4714.7,
+      "s": 84.6,
+      "n": 5
      }
     ],
     "team": [
@@ -7335,7 +7362,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/multilabelmarginloss/ranking",
    "submitted": true,
-   "rank": 246,
+   "rank": 247,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 33.06,
@@ -9800,6 +9827,33 @@
       "a": 5472.7,
       "s": 50.27,
       "n": 5
+     },
+     {
+      "k": "6af01c126bd0f9be3798db0a|6b0dc5b385ad43bbe0d312cf",
+      "t": "2026-12-01 02:51:31",
+      "u": "Jjy",
+      "st": "Pass",
+      "a": 4819.4,
+      "s": 52.01,
+      "n": 5
+     },
+     {
+      "k": "6af987496bd0f9be37206ddd|6b0e0ff185ad43bbe06d9cb2",
+      "t": "2026-12-01 08:08:18",
+      "u": "aB0418",
+      "st": "Pass",
+      "a": 5381.3,
+      "s": 52.05,
+      "n": 5
+     },
+     {
+      "k": "6aa680d92d3dd2c5ae77b2c8|6b0e108485ad43bbe06ed1dd",
+      "t": "2026-12-01 08:10:44",
+      "u": "hundredlove",
+      "st": "Pass",
+      "a": 4436.0,
+      "s": 60.99,
+      "n": 5
      }
     ],
     "team": [
@@ -10219,7 +10273,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/padv3grad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/padv3grad/ranking",
    "submitted": true,
-   "rank": 327,
+   "rank": 325,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 23.67,
@@ -13022,7 +13076,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/prelugradupdate/ranking",
    "submitted": true,
-   "rank": 303,
+   "rank": 305,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 46.56,
@@ -15357,7 +15411,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/quantupdatescatter/ranking",
    "submitted": true,
-   "rank": 86,
+   "rank": 87,
    "submitter": "tomatorigid",
    "status": "Pass",
    "score": 65.23,
@@ -17093,6 +17147,15 @@
       "a": 4186.0,
       "s": 79.28,
       "n": 5
+     },
+     {
+      "k": "6ae82d491dac5d235ba97c80|6b0e11b085ad43bbe0717170",
+      "t": "2026-12-01 08:15:44",
+      "u": "Forza_Jerry",
+      "st": "Pass",
+      "a": 4231.3,
+      "s": 80.77,
+      "n": 5
      }
     ],
     "team": [
@@ -17305,10 +17368,10 @@
    "url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/stridedslicegrad/ranking",
    "submitted": true,
-   "rank": 19,
+   "rank": 18,
    "submitter": "everclover",
    "status": "Pass",
-   "score": 70.4,
+   "score": 70.3,
    "submit_time": "2026-12-01 01:09:29",
    "submission_id": "6b0dadc985ad43bbe09263a8",
    "testcases": [
@@ -19527,6 +19590,24 @@
       "a": 3996.7,
       "s": 74.58,
       "n": 5
+     },
+     {
+      "k": "6aca745d694b590c3c95acec|6b0dc71685ad43bbe0d657cd",
+      "t": "2026-12-01 02:57:26",
+      "u": "Hank",
+      "st": "Pass",
+      "a": 4204.7,
+      "s": 69.85,
+      "n": 5
+     },
+     {
+      "k": "6ae6e3481dac5d235bebad9a|6b0e129f85ad43bbe073a469",
+      "t": "2026-12-01 08:19:43",
+      "u": "AnoyoS",
+      "st": "Pass",
+      "a": 4006.0,
+      "s": 75.24,
+      "n": 5
      }
     ],
     "team": [
@@ -20419,16 +20500,368 @@
    "start_time": "2026-11-02 00:00:00",
    "end_time": "2026-12-28 23:59:00",
    "testcase_total": 50,
-   "team_total_teams": 0,
+   "team_total_teams": 1,
    "url": "https://cannjudge.cn/public/ictcompetition/syncbatchnormgatherstats",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/syncbatchnormgatherstats/ranking",
-   "submitted": false,
-   "rank": null,
-   "submitter": null,
-   "status": "未提交",
-   "score": 0.0,
-   "submit_time": null,
-   "testcases": [],
+   "submitted": true,
+   "rank": 125,
+   "submitter": "everclover",
+   "status": "Pass",
+   "score": 54.03,
+   "submit_time": "2026-12-01 03:47:23",
+   "submission_id": "6b0dd2cb85ad43bbe0f073db",
+   "testcases": [
+    {
+     "i": 1,
+     "status": "Pass",
+     "time": 5356.7,
+     "precision": 1,
+     "best": 3733.3
+    },
+    {
+     "i": 2,
+     "status": "Pass",
+     "time": 5300.2,
+     "precision": 1,
+     "best": 3706.7
+    },
+    {
+     "i": 3,
+     "status": "Pass",
+     "time": 5200.3,
+     "precision": 1,
+     "best": 3686.7
+    },
+    {
+     "i": 4,
+     "status": "Pass",
+     "time": 4900.2,
+     "precision": 1,
+     "best": 3660.0
+    },
+    {
+     "i": 5,
+     "status": "Pass",
+     "time": 5010.0,
+     "precision": 1,
+     "best": 3726.7
+    },
+    {
+     "i": 6,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 7,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 8,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 9,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 10,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 11,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 12,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 13,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 14,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 15,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 16,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 17,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 18,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 19,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 20,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 21,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 22,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 23,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 24,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 25,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 26,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 27,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 28,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 29,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 30,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 31,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 32,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 33,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 34,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 35,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 36,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 37,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 38,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 39,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 40,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 41,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 42,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 43,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 44,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 45,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 46,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 47,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 48,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 49,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    },
+    {
+     "i": 50,
+     "status": "Hidden",
+     "time": null,
+     "precision": null,
+     "best": null
+    }
+   ],
    "history": {
     "rivals": [
      {
@@ -21816,9 +22249,37 @@
       "a": 4140.0,
       "s": 73.01,
       "n": 5
+     },
+     {
+      "k": "6aed9097a5348dcef59394ce|6b0dc32785ad43bbe0ccb18b",
+      "t": "2026-12-01 02:40:39",
+      "u": "YixuAn",
+      "st": "Pass",
+      "a": 4146.2,
+      "s": 75.22,
+      "n": 5
+     },
+     {
+      "k": "6a83f5a8a52e0f540abcd826|6b0dcb5485ad43bbe0e02e92",
+      "t": "2026-12-01 03:15:32",
+      "u": "xdz997",
+      "st": "Pass",
+      "a": 4214.7,
+      "s": 74.45,
+      "n": 5
      }
     ],
-    "team": [],
+    "team": [
+     {
+      "k": "6b0dd2cb85ad43bbe0f073db",
+      "t": "2026-12-01 03:47:23",
+      "u": "everclover",
+      "st": "Pass",
+      "a": 5153.5,
+      "s": 54.03,
+      "n": 5
+     }
+    ],
     "mine": []
    }
   }
