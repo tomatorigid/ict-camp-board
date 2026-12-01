@@ -127,7 +127,7 @@ h1{
 }
 .bk-s{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
 .bk-p{color:var(--faint);min-width:46px;text-align:right;font-variant-numeric:tabular-nums}
-.bk-row.me{background:var(--accent-soft);margin:0 -8px;padding:7px 8px}
+.bk-row.me{background:var(--accent-soft);box-shadow:-9px 0 0 var(--accent-soft),9px 0 0 var(--accent-soft)}
 .bk-row.me .bk-n{font-weight:700}
 .bk-tag{
   font-family:var(--font-mono);font-size:10px;font-weight:700;
