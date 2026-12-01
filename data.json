@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-01 08:59:09",
-  "generated_at_utc": "2026-12-01T00:59:09Z",
+  "generated_at": "2026-12-01 09:04:42",
+  "generated_at_utc": "2026-12-01T01:04:42Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -1710,7 +1710,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/confusiontransposed/ranking",
    "submitted": true,
-   "rank": 480,
+   "rank": 479,
    "submitter": "everclover",
    "status": "Pass",
    "score": 34.23,
@@ -5334,7 +5334,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 195,
+   "rank": 196,
    "submitter": "everclover",
    "status": "Pass",
    "score": 42.44,
@@ -7723,15 +7723,6 @@
    "history": {
     "rivals": [
      {
-      "k": "6ad9dc813ff2fef7e828684f|6aea43f31dac5d235bd9a853",
-      "t": "2026-11-04 04:28:35",
-      "u": "哲啊zhe",
-      "st": "Pass",
-      "a": 4854.0,
-      "s": 58.38,
-      "n": 5
-     },
-     {
       "k": "6ae821cc1dac5d235b930f50|6aec5baf1dac5d235be14fbc",
       "t": "2026-11-05 18:34:23",
       "u": "Player_xz",
@@ -9880,6 +9871,15 @@
       "st": "Pass",
       "a": 4540.0,
       "s": 58.04,
+      "n": 5
+     },
+     {
+      "k": "6ae762991dac5d235b78a290|6b0e1b6a85ad43bbe0885180",
+      "t": "2026-12-01 08:57:14",
+      "u": "xielizhi",
+      "st": "Pass",
+      "a": 4750.7,
+      "s": 53.72,
       "n": 5
      }
     ],
@@ -19706,6 +19706,15 @@
       "st": "Pass",
       "a": 3848.0,
       "s": 79.64,
+      "n": 5
+     },
+     {
+      "k": "6ae84a931dac5d235be88217|6b0e1c7285ad43bbe08b0eac",
+      "t": "2026-12-01 09:01:38",
+      "u": "18215908644",
+      "st": "Pass",
+      "a": 3950.0,
+      "s": 75,
       "n": 5
      }
     ],
