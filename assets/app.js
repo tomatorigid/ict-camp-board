@@ -36,6 +36,8 @@
     filter: "all",
     sort: "id",
     selected: null,
+    team: null, // 被点开逐题对比的队名
+    attackSort: "recover", // recover=可回收加权分 eff=性价比 gap=单题差距 rank=名次
     loadedAt: Date.now(),
     trendMetric: "a", // a=平均用时(μs) s=分数
   };
@@ -44,10 +46,10 @@
   const btnFetch = $("#btn-fetch");
   const statusEl = $("#refresh-status");
 
-  // 按需抓取：判题机接口没有 Access-Control-Allow-Origin，静态页面无法直接连，
-  // 页面也没有后端，所以「抓取」只能交给 GitHub Actions 跑 fetch_data.py。
-  const ACTIONS_URL = "https://github.com/tomatorigid/ict-camp-board/actions/workflows/refresh.yml";
-  const LOCAL_CMD = "powershell -ExecutionPolicy Bypass -File site\\publish.ps1 -Fetch";
+  // 按需抓取：静态页在同源下调用 VPS 上的本地 API，由 systemd 跑 fetch_data.py。
+  const REFRESH_API = "api/refresh";
+  // 机器入口：同一份口径的纯文本摘要（页面是给人看的，智能体读这个）
+  const AI_DOC = "ai.md";
 
   /* ---------- 小工具 ---------- */
   const num = (v) => (v === null || v === undefined || v === "" ? null : Number(v));
@@ -117,8 +119,8 @@
     return t === "不到 1 分钟" ? "刚刚" : `${t}前`;
   }
 
-  // 数据滞后多久算「不可信」：CI 抓取延迟常达数小时，超过 45 分钟就提示
-  const STALE_MIN = 45;
+  // 数据滞后多久算「不可信」：VPS 每分钟抓一次，超过 10 分钟说明定时任务卡住了
+  const STALE_MIN = 10;
 
   function dataAgeMin() {
     const t = cstMs((state.data.meta || {}).generated_at);
@@ -146,6 +148,53 @@
     if (!p.submitted) return false;
     const r = num(p.rank);
     return r === null || r > 100;
+  }
+
+  /* ---------- 差距口径（与 fetch_data.py 的 vs_top1_of / build_attack 完全一致） ----------
+   *   gap          = 本队分 − 本题第一名分（负数=落后）
+   *   gap_weighted = gap × 得分倍率（换算成总榜分口径）
+   *   recover      = |gap| × 倍率 + 第一名加分（追平第一名可回收的加权分）
+   *   eff          = recover ÷ 需要超越的队伍数
+   */
+  function gapModel() {
+    return (state.data && state.data.gap_model) || {};
+  }
+
+  function vs(p) {
+    return (p && p.vs_top1) || null;
+  }
+
+  // 带符号的分数：负数用排版减号 −
+  function sgn(v, d = 2) {
+    const n = num(v);
+    if (n === null) return "—";
+    if (Math.abs(n) < Math.pow(10, -d) / 2) return (0).toFixed(d);
+    return (n < 0 ? "−" : "+") + Math.abs(n).toFixed(d);
+  }
+
+  function attackList() {
+    const rows = ((state.data && state.data.attack) || []).slice();
+    const k = state.attackSort;
+    return rows.sort((a, b) => {
+      if (k === "eff") return (num(b.eff) || 0) - (num(a.eff) || 0);
+      if (k === "gap") return (num(a.gap) || 0) - (num(b.gap) || 0); // 差距最负（落后最多）在前
+      if (k === "rank") {
+        const ra = num(a.mine_rank);
+        const rb = num(b.mine_rank);
+        if (ra === null && rb === null) return (a.id || 0) - (b.id || 0);
+        if (ra === null) return 1;
+        if (rb === null) return -1;
+        return ra - rb;
+      }
+      return (num(b.recover) || 0) - (num(a.recover) || 0);
+    });
+  }
+
+  function topDetails() {
+    const list = ((state.data && state.data.board) || {}).top_detail || [];
+    const map = new Map();
+    for (const t of list) map.set(t.name, t);
+    return map;
   }
 
   /* ---------- 头部 ---------- */
@@ -189,16 +238,43 @@
     return (state.data && state.data.board) || {};
   }
 
+  function meWeighted() {
+    return num(((state.data || {}).summary || {}).weighted_sum);
+  }
+
   function boardRow(t, meName) {
     const isMe = meName && t[1] === meName;
+    const clickable = topDetails().has(t[1]);
+    const mine = meWeighted();
+    const gap = mine === null ? null : num(t[2]) - mine;
+    const open = state.team === t[1] ? " open" : "";
     return (
-      `<div class="bk-row${isMe ? " me" : ""}">` +
+      `<div class="bk-row${isMe ? " me" : ""}${clickable ? " clickable" : ""}${open}"` +
+      (clickable
+        ? ` data-team="${esc(t[1])}" role="button" tabindex="0" title="点击查看「${esc(t[1])}」的逐题得分与我们的差距"`
+        : "") +
+      `>` +
       `<span class="bk-r">${t[0]}</span>` +
       `<span class="bk-n" title="${esc(t[1])}">${esc(t[1])}${isMe ? '<span class="bk-tag">本队</span>' : ""}</span>` +
       `<span class="bk-s">${fmt(t[2], 2)}</span>` +
+      `<span class="bk-g" title="与我们的总分差（正数=他们领先我们）">${gap === null ? "—" : sgn(gap, 2)}</span>` +
       `<span class="bk-p" title="通过 ${t[3]} / 尝试 ${t[4]} 题">${t[3]}/${t[4]}</span>` +
       `</div>`
     );
+  }
+
+  function bindTeamRows(root) {
+    if (!root) return;
+    root.querySelectorAll("[data-team]").forEach((el) => {
+      const go = () => selectTeam(el.dataset.team);
+      el.addEventListener("click", go);
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          go();
+        }
+      });
+    });
   }
 
   function renderBoard() {
@@ -227,7 +303,10 @@
       box.innerHTML = top.length
         ? top.map((t) => boardRow(t, me && me.name)).join("")
         : '<p class="dim">榜单暂不可用（抓取失败时沿用上一次的数据）</p>';
+      bindTeamRows(box);
     }
+    renderTeamDetail();
+    renderAttack();
     renderSearch();
   }
 
@@ -251,6 +330,7 @@
     out.innerHTML = hits.length
       ? hits.map((t) => boardRow(t, meName)).join("")
       : `<p class="dim">没有队名包含「${esc(q)}」的队伍</p>`;
+    bindTeamRows(out);
   }
 
   if (searchEl) {
@@ -260,6 +340,133 @@
       qTimer = setTimeout(renderSearch, 120);
     });
     searchEl.addEventListener("search", renderSearch);
+  }
+
+  /* ---------- 赛事前十 · 逐题对比 ----------
+   * 点前十（或搜索命中的前十）任意一行 → 展开该队 10 道题的得分，并与我们逐题对齐算差
+   * （正数=他们领先）。数据取自 data.json 的 board.top_detail，由 fetch_data.py 生成。
+   */
+  function selectTeam(name) {
+    state.team = state.team === name ? null : name;
+    renderBoard();
+    const box = $("#team-detail");
+    if (box && !box.hidden) box.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function renderTeamDetail() {
+    const box = $("#team-detail");
+    if (!box) return;
+    const t = state.team ? topDetails().get(state.team) : null;
+    const body = $("#td-body");
+    if (!t) {
+      box.hidden = true;
+      if (body) body.innerHTML = "";
+      return;
+    }
+    $("#td-eyebrow").textContent = `赛事第 ${t.rank} 名 · 逐题得分与我们的差距`;
+    $("#td-title").textContent = t.name;
+
+    const rows = (t.problems || [])
+      .map((p, i) => {
+        const d = DIFF[p.difficulty] || { label: `×${p.difficulty}`, cls: "" };
+        const g = num(p.gap);
+        const cls = g === null ? "" : g > 0 ? " lose" : g < 0 ? " win" : "";
+        const gw = num(p.gap_weighted);
+        return `<tr data-id="${p.id}" title="点击查看该题测试点明细">
+          <td>${String(i + 1).padStart(2, "0")}</td>
+          <td class="ttl">${esc(p.title)}</td>
+          <td class="num"><span class="badge ${d.cls}">${esc(d.label)}</span></td>
+          <td class="num">${p.score === null ? "—" : fmt(p.score, 2)}</td>
+          <td class="num">${num(p.rank) === null ? "—" : "#" + num(p.rank)}</td>
+          <td class="num">${fmt(p.mine, 2)}</td>
+          <td class="num">${num(p.mine_rank) === null ? "—" : "#" + num(p.mine_rank)}</td>
+          <td class="num gap${cls}">${g === null ? "—" : sgn(g, 2)}</td>
+          <td class="num gap${cls}">${gw === null ? "—" : sgn(gw, 2)}</td>
+        </tr>`;
+      })
+      .join("");
+
+    const vsMe = num(t.vs_me);
+    body.innerHTML = `
+      <div class="kv">
+        <span>总分 <b>${fmt(t.score, 2)}</b></span>
+        <span>Σ单题×倍率 <b>${fmt(t.calc, 2)}</b></span>
+        <span>第一名加分 <b>+${fmt(t.bonus, 0)}</b></span>
+        <span>与我们的总分差 <b class="gap ${vsMe > 0 ? "lose" : "win"}">${vsMe === null ? "—" : sgn(vsMe, 2)}</b></span>
+        <span>对账 <b>${fmt(t.calc, 2)} + ${fmt(t.bonus, 0)} = ${fmt(t.check, 2)}</b>${Math.abs(num(t.check) - num(t.score)) < 0.51 ? " ✓" : " ≠ 榜单 " + fmt(t.score, 2)}</span>
+      </div>
+      <p class="hint mono">「差距」= 该题他们 − 我们（负数是他们落后）；「加权差距」已乘得分倍率（难 ×3 / 中 ×2 / 易 ×1），与总榜分同一口径。</p>
+      <table>
+        <thead><tr>
+          <th>题</th><th>题目</th><th class="num">倍率</th>
+          <th class="num">他们</th><th class="num">名次</th>
+          <th class="num">我们</th><th class="num">名次</th>
+          <th class="num">差距</th><th class="num">加权差距</th>
+        </tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+      <p class="hint mono">点任意一行跳到该题测试点明细。</p>`;
+    box.hidden = false;
+    body.querySelectorAll("tr[data-id]").forEach((tr) =>
+      tr.addEventListener("click", () => {
+        select(Number(tr.dataset.id));
+        const detail = $("#detail");
+        if (detail && !detail.hidden) detail.scrollIntoView({ behavior: "smooth", block: "start" });
+      })
+    );
+  }
+
+  /* ---------- 攻坚性价比排行 ----------
+   * 排序键 = recover = |与本题第一名的分差| × 得分倍率 + 第一名加分
+   *        = 「把这题冲到第一，总榜上能拿回多少分」。
+   * 性价比 = recover ÷ 需要超越的队伍数（同分段里对手少的题更好啃）。
+   * 注意：每题的第一名是不同队伍，各题 recover 不能相加去比第 1 队的总分 —— 页面已注明。
+   */
+  function renderAttack() {
+    const body = $("#attack-body");
+    if (!body) return;
+    const list = attackList();
+    const gm = gapModel();
+
+    body.innerHTML = list.length
+      ? list
+          .map((a, i) => {
+            const rank = num(a.mine_rank);
+            const gap = num(a.gap);
+            const cls = gap === null ? "" : gap < 0 ? " lose" : " win";
+            const breakTip = gap === null
+              ? ""
+              : `= |${fmt(gap, 2)}| × ${a.difficulty} + ${fmt(a.bonus, 0)} 第一名加分 = ${fmt(a.recover, 2)}`;
+            return `<tr data-id="${a.id}" title="${esc(a.top1_name || "")}｜点击看该题测试点明细">
+          <td class="n">${i + 1}</td>
+          <td class="ttl">${esc(a.title)}<span class="sub mono">${esc(a.slug || "")}</span></td>
+          <td class="num">×${a.difficulty}</td>
+          <td class="num">${fmt(a.mine, 2)}</td>
+          <td class="num top1" title="本题第一名：${esc(a.top1_name || "—")}">${fmt(a.top1, 2)}</td>
+          <td class="num gap${cls}">${gap === null ? "—" : sgn(gap, 2)}</td>
+          <td class="num gap${cls}">${num(a.gap_weighted) === null ? "—" : sgn(a.gap_weighted, 2)}</td>
+          <td class="num strong${cls}" title="${esc(breakTip)}">${fmt(a.recover, 2)}</td>
+          <td class="num">${rank === null ? "—" : "#" + rank}</td>
+          <td class="num">${a.teams_between}</td>
+          <td class="num eff">${fmt(a.eff, 2)}</td>
+        </tr>`;
+          })
+          .join("")
+      : '<tr><td colspan="11" class="dim">暂无差距数据（等一次抓取完成后出现）</td></tr>';
+
+    const sum = list.reduce((acc, a) => acc + (num(a.recover) || 0), 0);
+    const note = $("#attack-note");
+    if (note) {
+      note.textContent = list.length
+        ? `合计可回收 ${fmt(sum, 2)} 加权分（每题的第一名是不同队伍，此合计不等于追平第 1 队总分；与第 1 队的总分差见榜单「与我们的差」）`
+        : "";
+    }
+    const ul = $("#attack-formula");
+    if (ul) {
+      const lines = (gm.formula || []).slice();
+      if (gm.weighted_sum !== undefined) lines.push(`本队总榜分 = Σ单题分 × 倍率 = ${fmt(gm.weighted_sum, 2)}（与赛事排名榜对齐）`);
+      ul.innerHTML = lines.map((s) => `<li>${esc(s)}</li>`).join("");
+    }
   }
 
   /* 「最近一次提交」= 全队所有题目里提交时间最晚的那一行。
@@ -347,13 +554,19 @@
         if (rb === null) return -1;
         return ra - rb;
       }
+      if (key === "recover") {
+        const ra = num((a.vs_top1 || {}).recover) || 0;
+        const rb = num((b.vs_top1 || {}).recover) || 0;
+        return rb - ra;
+      }
       if (key === "gap") {
-        const ga = gapOf(a);
-        const gb = gapOf(b);
+        // 与本题第一名的差距：最落后的（gap 最负）排前面
+        const ga = a.vs_top1 ? num(a.vs_top1.gap) : null;
+        const gb = b.vs_top1 ? num(b.vs_top1.gap) : null;
         if (ga === null && gb === null) return a.id - b.id;
         if (ga === null) return 1;
         if (gb === null) return -1;
-        return gb - ga;
+        return ga - gb;
       }
       if (key === "time") return String(b.submit_time || "").localeCompare(String(a.submit_time || ""));
       return a.id - b.id;
@@ -401,6 +614,23 @@
 
     const rows = (p.testcases || []).slice(0, 5).map(barRow).join("");
 
+    // 与「本题第一名」的差距：一眼看出这题还差多少、换算成加权分是多少
+    const v = vs(p);
+    let gapHtml = "";
+    if (!v) {
+      gapHtml = `<div class="gap-line"><span class="gl-k">距①</span><span class="gl-name dim">暂无数据</span></div>`;
+    } else if (num(v.gap) === 0) {
+      gapHtml = `<div class="gap-line lead"><span class="gl-k">本题第 1</span><span class="gl-name">${esc(v.name)}</span><span class="gl-v">加分 +${fmt(v.bonus, 0)}</span></div>`;
+    } else {
+      const g = num(v.gap);
+      gapHtml = `<div class="gap-line">
+        <span class="gl-k">距①</span>
+        <span class="gl-name" title="本题第一名：${esc(v.name)}">${esc(v.name)}</span>
+        <span class="gl-v">${sgn(g, 2)}</span>
+        <span class="gl-w" title="差距 × 得分倍率 ${v.mult}">×${v.mult} → ${sgn(v.gap_weighted, 2)}</span>
+      </div>`;
+    }
+
     return `<article class="card${sel}${empty}" data-id="${p.id}">
       <div class="card-top">
         <span class="card-idx">${String(ord).padStart(2, "0")}</span>
@@ -414,6 +644,7 @@
         ${scoreHtml}
         ${rankHtml}
       </div>
+      ${gapHtml}
       <div class="kv">
         <span>倍数 <b>${gap === null ? "—" : gap.toFixed(2) + "×"}</b></span>
         <span>通过 <b>${passedCount(p)}</b>/${p.testcase_total || 50}</span>
@@ -682,6 +913,45 @@
     renderDetail();
   });
 
+  /* 攻坚榜：切换排序键（可回收加权分 / 性价比 / 单题差距 / 名次） */
+  const attackSortEl = $("#attack-sort");
+  if (attackSortEl) {
+    attackSortEl.addEventListener("change", (e) => {
+      state.attackSort = e.target.value;
+      renderAttack();
+    });
+  }
+
+  /* 攻坚榜行 → 跳到该题的测试点明细 */
+  const attackBody = $("#attack-body");
+  if (attackBody) {
+    attackBody.addEventListener("click", (e) => {
+      const tr = e.target.closest("tr[data-id]");
+      if (!tr) return;
+      select(Number(tr.dataset.id));
+      const detail = $("#detail");
+      if (detail && !detail.hidden) detail.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  const tdClose = $("#td-close");
+  if (tdClose) tdClose.addEventListener("click", () => selectTeam(state.team));
+
+  /* 「复制地址」：给智能体入口 ai.md 的绝对地址 */
+  const btnCopy = $("#btn-copy-ai");
+  if (btnCopy) {
+    btnCopy.addEventListener("click", async () => {
+      const url = new URL(AI_DOC, location.href).href;
+      try {
+        await navigator.clipboard.writeText(url);
+        btnCopy.textContent = "已复制";
+      } catch (err) {
+        window.prompt("复制这个地址给智能体：", url);
+      }
+      setTimeout(() => (btnCopy.textContent = "复制地址"), 1600);
+    });
+  }
+
   function setStatus(text) {
     if (statusEl) statusEl.innerHTML = text;
   }
@@ -706,7 +976,7 @@
       const fresh = gen
         ? `　·　数据抓取于 ${cstLabel(gen)}（${ago(cstMs(gen))}）${age !== null && age > STALE_MIN ? " ⚠ 偏旧" : ""}`
         : "";
-      setStatus(`页面于 ${p(t.getHours())}:${p(t.getMinutes())}:${p(t.getSeconds())} 重读 data.json${fresh}　·　每 5 分钟自动重读`);
+      setStatus(`页面于 ${p(t.getHours())}:${p(t.getMinutes())}:${p(t.getSeconds())} 重读 data.json${fresh}　·　每分钟自动重读`);
     } catch (err) {
       setStatus(`拉取失败：${esc(err.message)}（保留上次数据）`);
     } finally {
@@ -716,11 +986,10 @@
 
   btnRefresh.addEventListener("click", () => loadData(true));
 
-  /* ---------- 按需抓取（点按钮 → GitHub Actions 跑一次 → 本页自动换新数据） ----------
-   * 浏览器直连判题机是**做不到**的：接口没有 Access-Control-Allow-Origin，
-   * 页面又是 GitHub Pages 纯静态、没有后端，所以「抓取」必须由 Actions 执行。
-   * 这个按钮能做的是：打开 Actions 页（点一下 Run workflow），同时本页开始轮询
-   * data.json，一旦 generated_at 变新就自动重渲染——不用再手动点「重读」。
+  /* ---------- 按需抓取（点按钮 → VPS 本地 systemd 跑一次 → 本页自动换新数据） ----------
+   * 页面是纯静态，但同源下可以 POST /ict-dashboard/api/refresh；
+   * 后端只负责触发固定的 systemd 服务，不接收任意命令。
+   * 触发后本页轮询 data.json，一旦 generated_at 变新就自动重渲染。
    */
   const POLL_MS = 8000;
   const POLL_BUDGET_MS = 4 * 60 * 1000;
@@ -743,8 +1012,9 @@
     pollTimer = setInterval(async () => {
       if (Date.now() > deadline) {
         stopPolling();
+        if (btnFetch) btnFetch.disabled = false;
         setStatus(
-          `没等到新数据（Actions 可能还在排队）。过一会儿点「重读」即可，或在本地跑：<code>${esc(LOCAL_CMD)}</code>`
+          `没等到新数据（抓取可能还在跑）。过一会儿点「重读」即可，或在 VPS 上执行 <code>systemctl start ict-dashboard-fetch.service</code>`
         );
         return;
       }
@@ -760,6 +1030,7 @@
           renderHeader();
           renderGrid();
           renderDetail();
+          if (btnFetch) btnFetch.disabled = false;
           setStatus(`✅ 已更新：数据抓取于 ${cstLabel(g)}（${ago(cstMs(g))}）`);
         }
       } catch (err) {
@@ -768,18 +1039,19 @@
     }, POLL_MS);
   }
 
-  function triggerFetch() {
+  async function triggerFetch() {
     const prev = genAt();
-    window.open(ACTIONS_URL, "_blank", "noopener");
-    if (btnFetch) {
-      btnFetch.disabled = true;
-      setTimeout(() => (btnFetch.disabled = false), 6000);
+    if (btnFetch) btnFetch.disabled = true;
+    setStatus("已通知 VPS 抓取，等待新数据…");
+    try {
+      const res = await fetch(REFRESH_API, { method: "POST", cache: "no-store" });
+      const j = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(j.error || `HTTP ${res.status}`);
+      pollForUpdate(prev);
+    } catch (err) {
+      if (btnFetch) btnFetch.disabled = false;
+      setStatus(`触发失败：${esc(err.message)}`);
     }
-    setStatus(
-      `已打开 GitHub Actions — 点右上角 <b>Run workflow</b>，本页会在数据更新后自动刷新` +
-        `（判题机没开跨域，网页不能直接抓，抓取只能由 Actions 跑）`
-    );
-    pollForUpdate(prev);
   }
 
   if (btnFetch) btnFetch.addEventListener("click", triggerFetch);
@@ -794,13 +1066,14 @@
     el.textContent = `${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`;
   }
 
-  /* 自动刷新：每 5 分钟，页面隐藏时跳过，回前台补拉 */
+  /* 自动刷新：每分钟（与 VPS 抓取节奏一致），页面隐藏时跳过，回前台补拉 */
+  const RELOAD_MS = 60 * 1000;
   setInterval(() => {
     if (!document.hidden) loadData(false);
-  }, 5 * 60 * 1000);
+  }, RELOAD_MS);
 
   document.addEventListener("visibilitychange", () => {
-    if (!document.hidden && Date.now() - state.loadedAt > 5 * 60 * 1000) loadData(false);
+    if (!document.hidden && Date.now() - state.loadedAt > RELOAD_MS) loadData(false);
   });
 
   tick();

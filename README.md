@@ -2,9 +2,41 @@
 
 第十一届华为 ICT 大赛 · 昇腾 AI 算子开发赛道（决赛）参赛队 **哦不对一一哦对的对的** 的提交看板。
 
-静态页，纯前端渲染，无后端、无登录、无第三方依赖。
+静态页，纯前端渲染，无第三方依赖。人看页面，机器读 `ai.md`。
 
-## 看板显示什么
+- 线上：<https://www.fuling.dns.army/ict-dashboard/>
+- 机器入口：<https://www.fuling.dns.army/ict-dashboard/ai.md>（Markdown，给智能体直接读）
+- 全量数据：<https://www.fuling.dns.army/ict-dashboard/data.json>
+
+## 两份产物：给人看 vs 给机器读
+
+| 产物 | 给谁 | 内容 |
+|------|------|------|
+| `index.html` + `assets/` | 人 | 卡片、攻坚榜、前十逐题对比、测试点明细、提交趋势 |
+| `ai.md` | 智能体 | 口径公式、本队状态、攻坚优先级、每题明细、前十逐题三张矩阵、操作指引 |
+| `data.json` | 两者 | 全量原始数据（页面渲染 + 程序解析） |
+
+`ai.md` 由 `fetch_data.py` 每次抓取覆盖，和页面**同一份口径**（同一批 `fetch_data.py` 计算），
+不会出现「页面一套数、文档另一套数」。页面右下角「给智能体 / AI」条给出入口和一句话说明。
+
+## 得分口径（页面与 ai.md 共用）
+
+决赛单题基础分 100，按难度加权，单题第一名另有加分：
+
+```
+总榜分        = Σ(单题分 × 得分倍率) + 单题第一名加分
+得分倍率       = 难 ×3 / 中 ×2 / 易 ×1
+第一名加分     = 难 +30 / 中 +20 / 易 +10   （只有该题第 1 名拿得到）
+单题差距 gap   = 本队分 − 本题第一名分      （负数 = 落后）
+加权差距       = gap × 倍率
+可回收加权分    = |gap| × 倍率 + 第一名加分   （把这题做到第 1 才拿得到）
+性价比         = 可回收加权分 ÷ 需要超越的队伍数
+```
+
+这些系数不是猜的：`fetch_data.py` 会把赛事前十每队的 `Σ(单题分 × 倍率) + 加分` 与官方总榜分
+逐队对账，结果一致（页面「对账」一行显示 `calc + bonus = 总榜分 ✓`）。2026-12-09 实测 10 队全部 +0.00。
+
+## 页面显示什么
 
 每道题一行卡片，取自 CANNJudge 公开排名接口里本队的记录：
 
@@ -14,6 +46,7 @@
 | 提交时间 | `create_time`，接口返回 UTC，页面统一换算成北京时间（UTC+8） |
 | 分数 | `score`（单题 0–100 分） |
 | 状态 | `status`（如 `Pass`），未提交的题显示"未提交" |
+| **与本题第一名差距** | 本题 ranking 第 1 行（`rows[0]`）与本队行相减，同时给出 ×倍率 后的加权差距 |
 | 单个测试点用时 | `result[].time`（微秒），与 `testcases[].tbest`（全场最佳）对照 |
 | 排名 | `rank` |
 
@@ -21,28 +54,62 @@
 
 分数、状态、用时**一律以 CANNJudge 测试界面为准**；本页面只是同一份公开数据的可视化，若与界面不一致，以界面为准并在仓库提 issue。
 
+## 攻坚性价比排行
+
+首屏下方的墨色区块。**排序键 = 可回收加权分**（`|与本题第一名的差距| × 得分倍率 + 第一名加分`），
+即「把这题做到第一，总榜上能拿回多少分」；并列时看原始差距。
+
+可切换排序：
+
+| 排序 | 含义 |
+|------|------|
+| 可回收加权分 ↓（默认） | 收益最大优先 |
+| 性价比 ↓ | 收益 ÷ 需要超越的队伍数，对手少的题优先 |
+| 单题差距 ↓ | 分差最大（落后最多）优先 |
+| 我方名次 ↑ | 只要名次靠前、容易守住/反超的优先 |
+
+列含义：`我队`/`第①名` 是双方该题得分，`单题差距` 负数是落后，`加权差距` 已乘倍率，
+`可回收分` 含第一名加分，`我方名次` 来自该题排行榜，`需超越` = 我方名次 − 1。
+点任意一行跳到该题的测试点明细。
+
+> 各题的第一名是**不同队伍**，所以「合计可回收」不等于追平总榜第 1 队的分数——
+> 与第 1 队的总分差单独显示在榜单里。两者别混用。
+
+## 赛事前十 · 逐题对比
+
+点榜单里前十的任意一行（或搜索命中的前十），展开该队 10 道题的得分：
+
+- 左边 `他们 / 名次`，右边 `我们 / 名次`，再给 `差距`（他们 − 我们）与 `加权差距`；
+- 表头一行是对账：`总分 = Σ单题×倍率 + 第一名加分`，并标 ✓ 或 ≠；
+- 点表格任意一行跳到该题测试点明细。
+
+数据取自 `data.json` 的 `board.top_detail`。只有赛事前十有逐题明细（每题只抓前 100 名，
+前十队必然在内；若某队掉出某题前 100，该题显示 `—` 并回退到按队名检索）。
+
 ## 队伍总排名 · 赛事前十 · 搜队名
 
-页头第一个数字块是**本队总排名**（如 `#128 / 859 支`），下面常驻两块：
+页头第一个数字块是**本队总排名**（如 `#27 / 928 支`），下面常驻两块：
 
-- **赛事排名 · 前十**：官方「赛事排名」的第 1–10 名，显示名次、队名、总分、通过/尝试题数；
+- **赛事排名 · 前十**：官方「赛事排名」的第 1–10 名，显示名次、队名、总分、**与我们的总分差**、通过/尝试题数；
 - **查找其他队伍**：输入队名关键字即列出所有匹配队伍的名次与总分（本队一行高亮并标「本队」）。
 
-数据来自 `GET https://cannjudge.cn/api/submissions/contest/<contest_id>/stats`。这个接口匿名可用，一次返回**全部有提交的队伍**（目前 859 支），每行是
-`{team.team_name, score(总分), passCount(通过题数), attemptCount(尝试题数), submissionCount(提交次数)}`。
+数据来自 `GET https://cannjudge.cn/api/submissions/contest/<contest_id>/stats`。这个接口匿名可用，一次返回**全部有提交的队伍**（目前 928 支），每行是
+`{team.team_name, score(总分), passCount, attemptCount, submissionCount}`。
 接口本身不排序，`fetch_data.py` 按 **总分降序** 排序后写入 `data.json` 的 `board` 段；总分并列时依次比通过题数多、提交次数少、队名字典序，保证每次抓取的顺序稳定（否则名次会莫名跳动）。
 
-`board` 段结构：
+## data.json 结构
 
-| 字段 | 说明 |
-|------|------|
-| `me` | 本队 `{rank, name, score, pass, attempts, submissions}` |
-| `top` | 前十行，格式同上数组 |
-| `teams` | 全部队伍，每行 `[名次, 队名, 总分, 通过题数, 尝试题数, 提交次数]` |
-| `total` / `fetched_at` / `contest_id` / `note` | 队伍总数、抓取时间（北京）、赛事 id |
-
-搜索在浏览器本地过滤 `board.teams`，**不联网**，所以任何队名都能立刻查到。
-榜单抓取失败时沿用上一次的 `board`（与历史快照同样的策略），页头排名会停留在旧值，别当成实时名次。
+| 段 | 说明 |
+|----|------|
+| `meta` | 抓取时间、队伍、赛事、批次、来源 |
+| `summary` | 单题分合计、加权合计、通过数 |
+| `gap_model` | 差距口径的倍数/加分表与公式文本（页面直接展示这份） |
+| `attack` | 攻坚性价比榜（已按可回收分排序，含 `recover` / `eff` / `teams_between`） |
+| `problems[]` | 每题一行：分数、名次、测试点、`vs_top1`（与本题第一名的差距）、`history` |
+| `board.me` | 本队 `{rank, name, score, pass, attempts, submissions}` |
+| `board.top` | 前十行，格式 `[名次, 队名, 总分, 通过题数, 尝试题数, 提交次数]` |
+| `board.teams` | 全部队伍，同上前十行格式 |
+| `board.top_detail` | 前十各队的逐题得分：`{rank, name, score, calc, bonus, check, vs_me, problems[]}` |
 
 ## 提交趋势折线图
 
@@ -61,97 +128,71 @@
 
 > 单位统一为 **μs**：排行榜接口返回的 `time`/`tbest` 是 ms，`fetch_data.py` 里的 `us_of()` 会乘 1000 转成 μs，历史快照（`history.*.a`）同样存 μs，所以图上只有一条纵轴。
 
-## 数据怎么刷新
+## 数据怎么刷新（每 1 分钟）
 
-三条路，效果相同，都是让 `fetch_data.py` 跑一次然后提交 `data.json`：
+线上由 HK VPS 的 systemd 定时任务驱动，**每分钟**跑一次 `fetch_data.py`：
 
-1. **页面上点「立即抓取」**（最快，见下节）；
-2. **自动**：`.github/workflows/refresh.yml` 由 GitHub 的 schedule 触发，一次 run 里连续抓 8 轮（每 5 分钟一轮），`data.json` 有变化就提交；任何推送到 `main` 也会顺带触发一次；
-3. **本地手动**：
+```bash
+systemctl list-timers ict-dashboard-fetch.timer   # 看上次/下次
+systemctl start ict-dashboard-fetch.service       # 立刻跑一次（页面「立即抓取」也是这个）
+journalctl -u ict-dashboard-fetch.service -n 30   # 看日志
+```
 
-   ```bash
-   python fetch_data.py        # 覆盖 data.json
-   git add data.json && git commit -m "chore: refresh" && git push
-   ```
+一次完整抓取约 20 秒（10 题各 2 个请求 + 总榜 + 登录态历史），
+`flock -n` 保证上轮没跑完就跳过这轮，不会堆积。
 
-### 按需抓取（「立即抓取」按钮）
+页面侧每分钟重读一次 `data.json`；`data.json`/`ai.md` 在 nginx 里设了 `no-store`，
+抓取完刷新即见新数。数据超过 10 分钟没更新，页头会标「数据已滞后」。
 
-点它会发生三件事：
+- **按需抓取**：页面「立即抓取」按钮 → `POST /ict-dashboard/api/refresh` → 触发同一个 systemd 服务（20 秒冷却），页面轮询到 `generated_at` 变新会自动换数据。
 
-1. 新标签打开 `<仓库>/actions/workflows/refresh.yml`——在那里点 **Run workflow**，GitHub 立刻跑一次 `fetch_data.py`；
-2. 本页每 8 秒重读一次 `data.json`，一旦 `meta.generated_at` 变新，整页自动换成新数据并显示「✅ 已更新」；
-3. 4 分钟没等到就提示你稍后点「重读」，并给出本地命令。
+本地手动跑（会覆盖 `data.json` 与 `ai.md`）：
 
-**为什么不能一键直接抓？** 判题机接口 `cannjudge.cn/api/...` 响应里没有 `Access-Control-Allow-Origin`，
-浏览器按同源策略不许页面读它的响应；页面又是 GitHub Pages 的纯静态文件，没有后端可以代抓。
-所以「抓取」只能交给 GitHub Actions 执行——按钮做的是**把这条链路缩短到两个点击**，并把结果自动接回来。
-
-> 想变成真正的一键（页面直接拿到实时数据），需要一个带 CORS 的中转：例如免费部署一个 Cloudflare Worker
-> 转发 `cannjudge.cn/api/...`（顺带也能替你触发 Actions，token 存在 Worker 里）。
-> 公开 CORS 代理（allorigins / codetabs / r.jina.ai 等）实测在境内网络基本不通，不建议依赖。
-
-### 数据为什么会滞后（重要）
-
-GitHub 的 `schedule` 是**尽力而为**的：实测这个仓库 15 天累计只跑了 40 多次（名义上每 10 分钟一次应该有 2000+ 次），
-定时任务经常被顺延几个小时。所以 `data.json` 的 `meta.generated_at` 可能比真实时间旧很多，
-页面上的"提交于"就可能是几小时前的快照——**不是页面算错时间**。
-
-为此工作流改成「一次 run 连续抓 8 轮 × 5 分钟 ≈ 40 分钟」：即使 cron 被跳过几次，数据也不会停在几小时前。
-另外 `push` 触发加了 `paths-ignore: data.json`，避免机器人自己的数据提交反复触发新一轮。
-
-页面这一侧也不再悄悄显示旧数据：
-
-- 页头多一行 **"最近一次提交"**，取全队所有题目里最晚的那次提交（与单张卡片的"提交于"区分开）；
-- 每次加载都显示 **"数据抓取 11/26 11:47（N 分钟前）"**，滞后超过 45 分钟整条变蓝并提示"数据已滞后 N 小时"。
-
-发现滞后想立刻更新：点页面上的「立即抓取」，或在本地跑一条命令（会顺带抓取并发布）：
-
-```powershell
-powershell -ExecutionPolicy Bypass -File site\publish.ps1 -Fetch
+```bash
+cd site && python fetch_data.py              # 需要能连 cannjudge.cn
+python fetch_data.py --check                 # 只打印摘要，不写文件
+python fetch_data.py --no-history            # 跳过历史采集（更快）
 ```
 
 `fetch_data.py` 默认只访问公开接口，不需要 token：
 
 ```
 GET https://cannjudge.cn/api/problems/contest/<contest_id>
-GET https://cannjudge.cn/api/problems/<problem_id>/ranking?page=1&size=50&q=<队伍名>
+GET https://cannjudge.cn/api/problems/<problem_id>/ranking?page=1&size=100   # 每题前 100 名
+GET https://cannjudge.cn/api/submissions/contest/<contest_id>/stats          # 全部队伍总榜
 ```
 
-队伍名、赛事 ID 写在脚本顶部的 `TEAM` / `CONTEST_ID` 常量里。
+队伍名、赛事 ID 写在脚本顶部的 `TEAM` / `BATCHES` 常量里。
 
-### 让 CI 也刷新本队历史（可选）
+### 本队历史需要登录态
 
-上面两个方向（本队历史 / 对手快照）里，对手快照匿名就能抓，**本队历史需要登录态**。在仓库 `Settings → Secrets and variables → Actions` 配任意一种即可：
+对手快照匿名就能抓，**本队历史需要登录态**。任选一种提供：
 
-| Secret | 说明 |
-|--------|------|
-| `CANNJUDGE_COOKIE` | 直接一条 `name=value; name2=value2` 的会话 Cookie |
+| 方式 | 说明 |
+|------|------|
+| 环境变量 `CANNJUDGE_COOKIE` | 一条 `name=value; name2=value2` 的会话 Cookie |
+| 同目录 `.cannjudge_cookie` 文件 | 同上，一行（VPS 上就是这个方式，文件不入库） |
 | `CANNJUDGE_ACCOUNT` + `CANNJUDGE_PASSWORD` | 邮箱 + 密码，脚本会用验证码（内联 SVG，明文可解）自动登录 |
 
-不配也能正常跑：`history.mine` 保留旧数据，`history.rivals` 照常增量更新。Cookie 过期后 CI 会打日志提示，重配一条新的即可。
-
-## 本地预览
-
-```bash
-cd ict-camp-board
-python -m http.server 8000
-# 打开 http://127.0.0.1:8000/
-```
-
-`index.html` 用 `fetch('data.json')` 读数据，直接用 `file://` 打不开，必须起静态服务器。
+拿不到登录态时保留旧历史，不影响其余数据。
 
 ## 目录
 
 ```
 index.html              页面骨架
 assets/style.css        样式
-assets/app.js           渲染逻辑（卡片 / 筛选 / 排序 / 测试点明细）
+assets/app.js           渲染逻辑（卡片 / 攻坚榜 / 前十对比 / 测试点明细 / 趋势）
 data.json               数据快照，由 fetch_data.py 生成
-fetch_data.py           抓取脚本
+ai.md                   给智能体的 Markdown 摘要，由 fetch_data.py 生成
+fetch_data.py           抓取脚本（生成上面两个文件）
+publish.ps1             把本目录发布到镜像仓库
+ci/refresh.yml          GitHub Actions 兜底抓取（VPS 故障时的备用链路）
 ```
 
 ## 维护提示
 
-- 题目难度与名称取自题目接口；难度系数用于页头的"难度加权合计"（难题 ×3、中题 ×2、易题 ×1）。
-- 若赛事题号或 `contest_id` 变化，改 `fetch_data.py` 顶部常量即可。
+- 题目难度与名称取自题目接口；难度系数用于得分倍率（难题 ×3、中题 ×2、易题 ×1）。
+- 若赛事题号或 `contest_id` 变化，改 `fetch_data.py` 顶部 `BATCHES` 即可，页面不用动。
+- 改口径（倍率/加分）只改 `fetch_data.py` 的 `FIRST_BONUS` 与 `vs_top1_of()`，
+  页面与 `ai.md` 都从 `data.json` 的 `gap_model` 读，不会各算各的。
 - 页面不写入任何账号信息，抓取的是公开数据。

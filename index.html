@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ICT 算子开发 · 队伍题目面板</title>
+<link rel="alternate" type="text/markdown" href="ai.md" title="给智能体的纯文本摘要">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261201b">
+<link rel="stylesheet" href="assets/style.css?v=20261209a">
 </head>
 <body>
 
@@ -67,7 +68,7 @@
   <section class="board" id="board-section">
     <div class="board-col">
       <div class="board-head">
-        <p class="eyebrow mono">赛事排名 · 前十</p>
+        <p class="eyebrow mono">赛事排名 · 前十（点击看逐题得分）</p>
         <p class="board-note mono" id="board-note"></p>
       </div>
       <div class="bk" id="top10"></div>
@@ -82,6 +83,67 @@
     </div>
   </section>
 
+  <section class="detail team-detail" id="team-detail" hidden>
+    <div class="detail-head">
+      <div>
+        <p class="eyebrow mono" id="td-eyebrow">队伍逐题对比</p>
+        <h2 id="td-title"></h2>
+      </div>
+      <button class="close" id="td-close" aria-label="关闭">关闭</button>
+    </div>
+    <div id="td-body"></div>
+  </section>
+
+  <section class="agent" id="agent-strip">
+    <div class="agent-l">
+      <p class="eyebrow mono">给智能体 / AI</p>
+      <p class="agent-line mono">页面是给人看的；机器请直接读 <a id="ai-link" href="ai.md" target="_blank" rel="noreferrer">/ict-dashboard/ai.md</a>
+        <span class="agent-what">纯 Markdown：口径公式 + 本队每题差距 + 攻坚性价比排行 + 前十逐题矩阵</span></p>
+    </div>
+    <button class="chip" id="btn-copy-ai" title="复制给智能体的入口地址">复制地址</button>
+  </section>
+
+  <section class="attack" id="attack-section">
+    <div class="attack-head">
+      <div class="attack-title">
+        <p class="eyebrow mono">攻坚性价比排行</p>
+        <h2>先啃哪道题</h2>
+      </div>
+      <div class="attack-tools">
+        <label class="sort mono">排序
+          <select id="attack-sort">
+            <option value="recover">可回收加权分 ↓</option>
+            <option value="eff">性价比 ↓</option>
+            <option value="gap">单题差距 ↓</option>
+            <option value="rank">我方名次 ↑</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="attack-scroll">
+      <table class="attack-table" id="attack-table">
+        <thead>
+          <tr>
+            <th class="n">#</th>
+            <th>题目</th>
+            <th class="n">倍率</th>
+            <th class="n">我队</th>
+            <th class="n">第①名</th>
+            <th class="n">单题差距</th>
+            <th class="n">加权差距</th>
+            <th class="n">可回收分</th>
+            <th class="n">我方名次</th>
+            <th class="n">需超越</th>
+            <th class="n">性价比</th>
+          </tr>
+        </thead>
+        <tbody id="attack-body"></tbody>
+      </table>
+    </div>
+    <p class="attack-note mono" id="attack-note"></p>
+    <ul class="attack-formula mono" id="attack-formula"></ul>
+  </section>
+
   <section class="toolbar">
     <div class="chips" id="filters">
       <button class="chip on" data-filter="all">全部</button>
@@ -93,13 +155,14 @@
       <label class="sort mono">排序
         <select id="sort">
           <option value="id">题目顺序</option>
+          <option value="recover">可回收加权分 ↓</option>
+          <option value="gap">与第①差距 ↑</option>
           <option value="score">分数 ↓</option>
           <option value="rank">名次 ↑</option>
-          <option value="gap">差距 ↓</option>
           <option value="time">提交时间 ↓</option>
         </select>
       </label>
-      <button class="chip refresh primary" id="btn-fetch" title="让 GitHub Actions 立刻抓一次判题机数据（判题机没开跨域，网页自己连不上）">立即抓取</button>
+      <button class="chip refresh primary" id="btn-fetch" title="让 VPS 立刻抓一次判题机数据（本机服务执行，结果写入 data.json）">立即抓取</button>
       <button class="chip refresh" id="btn-refresh" title="重新读取 data.json（不会重新抓取）">重读</button>
     </div>
     <span class="refresh-status mono" id="refresh-status"></span>
@@ -123,11 +186,11 @@
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <p class="mono">查分：<a id="board-link" href="https://www.fuling.dns.army/ict-dashboard/" target="_blank" rel="noreferrer">ICT Dashboard</a> · 数据：<a id="src-link" href="https://cannjudge.cn/public/ictcompetition" target="_blank" rel="noreferrer">CANNJudge 公开接口</a> · 排名与前十取自官方「赛事排名」 · 页面每 5 分钟重读 data.json · 抓取由 VPS 本地定时任务执行：每 5 分钟自动跑，或点「立即抓取」（判题机未开跨域，网页不能直接连，以「数据抓取」时间为准）</p>
-    <p class="mono dim">得分模型 score ≈ 100 × ( Σbest / Σours )²　·　同码复测噪声约 ±7.5%</p>
+    <p class="mono">查分：<a id="board-link" href="https://www.fuling.dns.army/ict-dashboard/" target="_blank" rel="noreferrer">ICT Dashboard</a> · 数据：<a id="src-link" href="https://cannjudge.cn/public/ictcompetition" target="_blank" rel="noreferrer">CANNJudge 公开接口</a> · 排名与前十取自官方「赛事排名」 · 页面每分钟重读 data.json · 抓取由 VPS 本地定时任务执行：每分钟自动跑，或点「立即抓取」（以「数据抓取」时间为准）</p>
+    <p class="mono dim">得分模型 score ≈ 100 × ( Σbest / Σours )²　·　同码复测噪声约 ±7.5%　·　机器入口 <a href="ai.md">ai.md</a></p>
   </div>
 </footer>
 
-<script src="assets/app.js?v=20261201b"></script>
+<script src="assets/app.js?v=20261209a"></script>
 </body>
 </html>
