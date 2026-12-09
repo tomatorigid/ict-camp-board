@@ -53,10 +53,10 @@ jobs:
             echo "=== 第 $i/$LOOPS 轮 · $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="
             python fetch_data.py || echo "⚠ 本轮抓取失败，下一轮重试"
 
-            if git diff --quiet -- data.json; then
+            if git diff --quiet -- data.json ai.md; then
               echo "数据无变化"
             else
-              git add data.json
+              git add data.json ai.md
               git commit -q -m "chore: 刷新 data.json ($(date -u +%Y-%m-%dT%H:%MZ))"
               git pull -q --rebase --autostash || true
               git push || echo "⚠ 推送失败，下一轮重试"
