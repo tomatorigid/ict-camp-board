@@ -38,6 +38,7 @@
     selected: null,
     team: null, // 被点开逐题对比的队名
     attackSort: "recover", // recover=可回收加权分 eff=性价比 gap=单题差距 rank=名次
+    triggering: false, // 「立即抓取」进行中：别让每分钟的自动重读把状态文案盖掉
     loadedAt: Date.now(),
     trendMetric: "a", // a=平均用时(μs) s=分数
   };
@@ -976,7 +977,10 @@
       const fresh = gen
         ? `　·　数据抓取于 ${cstLabel(gen)}（${ago(cstMs(gen))}）${age !== null && age > STALE_MIN ? " ⚠ 偏旧" : ""}`
         : "";
-      setStatus(`页面于 ${p(t.getHours())}:${p(t.getMinutes())}:${p(t.getSeconds())} 重读 data.json${fresh}　·　每分钟自动重读`);
+      // 抓取进行中不覆盖「已通知 VPS…」这类提示
+      if (manual || !state.triggering) {
+        setStatus(`页面于 ${p(t.getHours())}:${p(t.getMinutes())}:${p(t.getSeconds())} 重读 data.json${fresh}　·　每分钟自动重读`);
+      }
     } catch (err) {
       setStatus(`拉取失败：${esc(err.message)}（保留上次数据）`);
     } finally {
@@ -1012,6 +1016,7 @@
     pollTimer = setInterval(async () => {
       if (Date.now() > deadline) {
         stopPolling();
+        state.triggering = false;
         if (btnFetch) btnFetch.disabled = false;
         setStatus(
           `没等到新数据（抓取可能还在跑）。过一会儿点「重读」即可，或在 VPS 上执行 <code>systemctl start ict-dashboard-fetch.service</code>`
@@ -1031,6 +1036,7 @@
           renderGrid();
           renderDetail();
           if (btnFetch) btnFetch.disabled = false;
+          state.triggering = false;
           setStatus(`✅ 已更新：数据抓取于 ${cstLabel(g)}（${ago(cstMs(g))}）`);
         }
       } catch (err) {
@@ -1041,6 +1047,7 @@
 
   async function triggerFetch() {
     const prev = genAt();
+    state.triggering = true;
     if (btnFetch) btnFetch.disabled = true;
     setStatus("已通知 VPS 抓取，等待新数据…");
     try {
@@ -1049,6 +1056,7 @@
       if (!res.ok) throw new Error(j.error || `HTTP ${res.status}`);
       pollForUpdate(prev);
     } catch (err) {
+      state.triggering = false;
       if (btnFetch) btnFetch.disabled = false;
       setStatus(`触发失败：${esc(err.message)}`);
     }
