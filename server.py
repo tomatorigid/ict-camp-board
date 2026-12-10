@@ -103,15 +103,19 @@ def build_dist(pid):
     """
     rows, total = _fetch_all_rows(pid)
     scores, times = [], []
+    no_time = 0
     best_sum = None
     for r in rows:
         res = r.get("result") or []
         ts = [float(t["time"]) for t in res if t.get("time") is not None]
-        if ts:
-            times.append(round(sum(ts), 3))
         sc = r.get("score")
         if sc is not None:
             scores.append(round(float(sc), 2))
+        # 没跑出可见测试点、或用时全为 0 的提交不进时间分布（它们没有可比的时间）
+        if ts and sum(ts) > 0:
+            times.append(round(sum(ts), 3))
+        else:
+            no_time += 1
     # tbest 是每个测试点的参考用时（baseline），拿它当「满分线」的参考
     try:
         meta = _get(f"/api/problems/{pid}/ranking?page=1&size={PAGE_SIZE}")
@@ -128,6 +132,7 @@ def build_dist(pid):
         "total": total,
         "count_score": len(scores),
         "count_time": len(times),
+        "count_no_time": no_time,
         "scores": scores,
         "times": times,
         "tbest_sum": best_sum,

@@ -784,28 +784,28 @@
   const DIST_CACHE = new Map();
   const DIST_BINS = 20;
 
-  function binize(values, lo, hi, n) {
-    const span = hi - lo || 1;
-    const bins = new Array(n).fill(0);
-    values.forEach((v) => {
-      let i = Math.floor(((v - lo) / span) * n);
-      if (i < 0) i = 0;
-      if (i >= n) i = n - 1;
-      bins[i] += 1;
-    });
-    return bins;
-  }
-
   function medianOf(sorted) {
     if (!sorted.length) return null;
     const m = sorted.length >> 1;
     return sorted.length % 2 ? sorted[m] : (sorted[m - 1] + sorted[m]) / 2;
   }
 
-  /* 直方图：柱高归一化，我队所在柱高亮，中位数画虚线 */
+  /* 直方图：柱高归一化，我队所在柱高亮，中位数画虚线。
+   * log=true 时按 log10 分档 —— 用时的分布是重尾的（中位 22s、最大 10538s），
+   * 线性分档会把 95% 的队伍挤进第一格，什么也看不出来。 */
   function histMarkup(values, me, opts) {
-    const { lo, hi, unit, decimals = 2, better = "high" } = opts;
-    const bins = binize(values, lo, hi, DIST_BINS);
+    const { lo, hi, unit, decimals = 2, better = "high", log = false } = opts;
+    const tf = (v) => (log ? Math.log10(Math.max(v, 1e-9)) : v);
+    const tlo = tf(lo);
+    const thi = tf(hi);
+    const span = thi - tlo || 1;
+    const bins = new Array(DIST_BINS).fill(0);
+    values.forEach((v) => {
+      let i = Math.floor(((tf(v) - tlo) / span) * DIST_BINS);
+      if (i < 0) i = 0;
+      if (i >= DIST_BINS) i = DIST_BINS - 1;
+      bins[i] += 1;
+    });
     const max = Math.max(1, ...bins);
     const mid = medianOf(values);
     const W = 560;
@@ -817,15 +817,14 @@
     const innerW = W - padL - padR;
     const innerH = H - padT - padB;
     const bw = innerW / DIST_BINS;
-    const cx = (v) => padL + ((v - lo) / (hi - lo || 1)) * innerW;
-    const meIdx = me === null ? -1 : Math.min(DIST_BINS - 1, Math.max(0, Math.floor(((me - lo) / (hi - lo || 1)) * DIST_BINS)));
+    const cx = (v) => padL + ((tf(v) - tlo) / span) * innerW;
+    const meIdx = me === null ? -1 : Math.min(DIST_BINS - 1, Math.max(0, Math.floor(((tf(me) - tlo) / span) * DIST_BINS)));
+    const edge = (i) => (log ? 10 ** (tlo + (i / DIST_BINS) * span) : lo + (i / DIST_BINS) * (hi - lo));
     const bars = bins
       .map((n, i) => {
         const bh = (n / max) * innerH;
         const x = padL + i * bw;
-        const bLo = lo + (i / DIST_BINS) * (hi - lo);
-        const bHi = lo + ((i + 1) / DIST_BINS) * (hi - lo);
-        const tip = `${bLo.toFixed(decimals)}${unit} – ${bHi.toFixed(decimals)}${unit}：${n} 队`;
+        const tip = `${fmt(edge(i), decimals)}${unit} – ${fmt(edge(i + 1), decimals)}${unit}：${n} 队`;
         return `<rect class="bar${i === meIdx ? " me" : ""}" x="${x.toFixed(2)}" y="${(padT + innerH - bh).toFixed(2)}"
           width="${Math.max(1, bw - 1.5).toFixed(2)}" height="${Math.max(bh, n ? 1.5 : 0).toFixed(2)}"><title>${esc(tip)}</title></rect>`;
       })
@@ -875,7 +874,7 @@
 
     const tLo = Math.min(...times);
     const tHi = Math.max(...times);
-    const tHist = histMarkup(times, myTime, { lo: tLo, hi: tHi, unit: "s", decimals: 1, better: "low" });
+    const tHist = histMarkup(times, myTime, { lo: tLo, hi: tHi, unit: "s", decimals: 1, better: "low", log: true });
 
     const rankStr = num(p.rank) === null ? "—" : `#${num(p.rank)}`;
     const pctStr = sHist.pct === null ? "—" : sHist.pct.toFixed(1) + "%";
@@ -886,7 +885,7 @@
     box.innerHTML = `
       <div class="dist-head">
         <p class="eyebrow mono">全量分布 · ${total} 队</p>
-        <p class="dist-note mono">分数与用时同源：用时 = 5 个可见测试点之和（官方计分公式的分母）</p>
+        <p class="dist-note mono">分数与用时同源：用时 = 5 个可见测试点之和（其余测试点 Hidden）</p>
       </div>
       <div class="dist-grid">
         <figure class="hist">
@@ -898,11 +897,11 @@
         </figure>
         <figure class="hist">
           <figcaption>
-            <span class="hist-title">时间分布</span>
+            <span class="hist-title">时间分布<span class="hist-kv mono">（对数轴）</span></span>
             <span class="hist-kv mono">我 <b>${myTime === null ? "—" : fmt(myTime, 1) + "s"}</b> · 中位 ${fmt(tHist.mid, 1)}s · 比 <b>${tPctStr}</b> 的队伍快</span>
           </figcaption>
           ${tHist.svg}
-          <p class="hist-foot mono">满分参考线 ${bestTime === null ? "—" : fmt(bestTime, 1) + "s"}${ratio ? ` · 我们 ${ratio.toFixed(2)}×` : ""}</p>
+          <p class="hist-foot mono">参考基准 ${bestTime === null ? "—" : fmt(bestTime, 1) + "s（各测试点 tbest 之和）"}${ratio ? ` · 我们 ${ratio.toFixed(2)}×` : ""}${data.count_no_time ? ` · 另有 ${data.count_no_time} 队无有效用时` : ""}</p>
         </figure>
       </div>`;
   }
