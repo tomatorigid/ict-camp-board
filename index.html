@@ -3,59 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ICT 绠楀瓙寮€鍙?路 闃熶紞棰樼洰闈㈡澘</title>
-<link rel="alternate" type="text/markdown" href="ai.md" title="缁欐櫤鑳戒綋鐨勭函鏂囨湰鎽樿">
+<title>ICT 算子开发 · 队伍题目面板</title>
+<link rel="alternate" type="text/markdown" href="ai.md" title="给智能体的纯文本摘要">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261209a">
+<link rel="stylesheet" href="assets/style.css?v=20261210b">
 </head>
 <body>
 
 <div class="chrome">
   <div class="wrap chrome-in">
-    <span class="mono">ICT 路 ASCEND C 绠楀瓙寮€鍙?/span>
-    <span class="mono dim">绗崄涓€灞婂崕涓?ICT 澶ц禌 路 鍐宠禌</span>
-    <span class="mono dim" id="chrome-clock">鈥?/span>
+    <span class="mono">ICT · ASCEND C 算子开发</span>
+    <span class="mono dim">第十一届华为 ICT 大赛 · 决赛</span>
+    <span class="mono dim" id="chrome-clock">—</span>
   </div>
 </div>
 
 <header class="hero">
   <div class="wrap">
-    <p class="eyebrow mono">TEAM BOARD 路 绗竴鎵?2026/11/02 鈫?2026/12/28</p>
+    <p class="eyebrow mono">TEAM BOARD · 第一批 2026/11/02 → 2026/12/28</p>
     <div class="hero-line">
       <span class="hero-idx">01</span>
-      <h1 id="team-line">闃熶紞棰樼洰闈㈡澘</h1>
+      <h1 id="team-line">队伍题目面板</h1>
     </div>
-    <p class="lede" id="contest-line">绗崄涓€灞婂崕涓篒C澶ц禌锝滄槆鑵続I绠楀瓙寮€鍙戣禌閬擄紙鍐宠禌锛?/p>
+    <p class="lede" id="contest-line">第十一届华为IC大赛｜昇腾AI算子开发赛道（决赛）</p>
 
     <div class="batches" id="batch-line"></div>
 
     <div class="numbers">
       <div class="num-box rank">
-        <div class="num-k mono">鎬绘帓鍚?/div>
-        <div class="num-v" id="n-rank">鈥?/div>
-        <div class="num-sub mono" id="n-rank-sub">/ 鈥?鏀?/div>
+        <div class="num-k mono">总排名</div>
+        <div class="num-v" id="n-rank">—</div>
+        <div class="num-sub mono" id="n-rank-sub">/ — 支</div>
       </div>
       <div class="num-box">
-        <div class="num-k mono">宸叉彁浜?/div>
-        <div class="num-v" id="n-submitted">鈥?/div>
-        <div class="num-sub mono" id="n-submitted-sub">/ 10 棰?/div>
+        <div class="num-k mono">已提交</div>
+        <div class="num-v" id="n-submitted">—</div>
+        <div class="num-sub mono" id="n-submitted-sub">/ 10 题</div>
       </div>
       <div class="num-box">
-        <div class="num-k mono">宸查€氳繃</div>
-        <div class="num-v" id="n-passed">鈥?/div>
-        <div class="num-sub mono" id="n-passed-sub">/ 10 棰?/div>
+        <div class="num-k mono">已通过</div>
+        <div class="num-v" id="n-passed">—</div>
+        <div class="num-sub mono" id="n-passed-sub">/ 10 题</div>
       </div>
       <div class="num-box">
-        <div class="num-k mono">鍗曢鍚堣</div>
-        <div class="num-v" id="n-score">鈥?/div>
-        <div class="num-sub mono">鍩虹鍒嗕箣鍜?/div>
+        <div class="num-k mono">单题合计</div>
+        <div class="num-v" id="n-score">—</div>
+        <div class="num-sub mono">基础分之和</div>
       </div>
       <div class="num-box accent">
-        <div class="num-k mono">闅惧害鍔犳潈</div>
-        <div class="num-v" id="n-weighted">鈥?/div>
-        <div class="num-sub mono">闅?脳3 路 涓?脳2 路 鏄?脳1</div>
+        <div class="num-k mono">难度加权</div>
+        <div class="num-v" id="n-weighted">—</div>
+        <div class="num-sub mono">难 ×3 · 中 ×2 · 易 ×1</div>
       </div>
     </div>
     <p class="meta mono" id="meta-line"></p>
@@ -68,17 +68,17 @@
   <section class="board" id="board-section">
     <div class="board-col">
       <div class="board-head">
-        <p class="eyebrow mono">璧涗簨鎺掑悕 路 鍓嶅崄锛堢偣鍑荤湅閫愰寰楀垎锛?/p>
+        <p class="eyebrow mono">赛事排名 · 前十（点击看逐题得分）</p>
         <p class="board-note mono" id="board-note"></p>
       </div>
       <div class="bk" id="top10"></div>
     </div>
     <div class="board-col">
       <div class="board-head">
-        <p class="eyebrow mono">鏌ユ壘鍏朵粬闃熶紞</p>
+        <p class="eyebrow mono">查找其他队伍</p>
         <p class="board-note mono" id="board-count"></p>
       </div>
-      <input class="search mono" id="team-search" type="search" placeholder="闃熷悕鍏抽敭瀛楋紝濡?閾剁嫾 / 鑺辫姳" autocomplete="off" spellcheck="false" aria-label="鎸夐槦鍚嶆悳绱?>
+      <input class="search mono" id="team-search" type="search" placeholder="队名关键字，如 银狼 / 花花" autocomplete="off" spellcheck="false" aria-label="按队名搜索">
       <div class="bk search-out" id="team-result"></div>
     </div>
   </section>
@@ -86,36 +86,36 @@
   <section class="detail team-detail" id="team-detail" hidden>
     <div class="detail-head">
       <div>
-        <p class="eyebrow mono" id="td-eyebrow">闃熶紞閫愰瀵规瘮</p>
+        <p class="eyebrow mono" id="td-eyebrow">队伍逐题对比</p>
         <h2 id="td-title"></h2>
       </div>
-      <button class="close" id="td-close" aria-label="鍏抽棴">鍏抽棴</button>
+      <button class="close" id="td-close" aria-label="关闭">关闭</button>
     </div>
     <div id="td-body"></div>
   </section>
 
   <section class="agent" id="agent-strip">
     <div class="agent-l">
-      <p class="eyebrow mono">缁欐櫤鑳戒綋 / AI</p>
-      <p class="agent-line mono">椤甸潰鏄粰浜虹湅鐨勶紱鏈哄櫒璇风洿鎺ヨ <a id="ai-link" href="ai.md" target="_blank" rel="noreferrer">/ict-dashboard/ai.md</a>
-        <span class="agent-what">绾?Markdown锛氬彛寰勫叕寮?+ 鏈槦姣忛宸窛 + 鏀诲潥鎬т环姣旀帓琛?+ 鍓嶅崄閫愰鐭╅樀</span></p>
+      <p class="eyebrow mono">给智能体 / AI</p>
+      <p class="agent-line mono">页面是给人看的；机器请直接读 <a id="ai-link" href="ai.md" target="_blank" rel="noreferrer">/ict-dashboard/ai.md</a>
+        <span class="agent-what">纯 Markdown：口径公式 + 本队每题差距 + 攻坚性价比排行 + 前十逐题矩阵</span></p>
     </div>
-    <button class="chip" id="btn-copy-ai" title="澶嶅埗缁欐櫤鑳戒綋鐨勫叆鍙ｅ湴鍧€">澶嶅埗鍦板潃</button>
+    <button class="chip" id="btn-copy-ai" title="复制给智能体的入口地址">复制地址</button>
   </section>
 
   <section class="attack" id="attack-section">
     <div class="attack-head">
       <div class="attack-title">
-        <p class="eyebrow mono">鏀诲潥鎬т环姣旀帓琛?/p>
-        <h2>鍏堝晝鍝亾棰?/h2>
+        <p class="eyebrow mono">攻坚性价比排行</p>
+        <h2>先啃哪道题</h2>
       </div>
       <div class="attack-tools">
-        <label class="sort mono">鎺掑簭
+        <label class="sort mono">排序
           <select id="attack-sort">
-            <option value="recover">杩藉洖鍒?鈫?/option>
-            <option value="eff">鎬т环姣?鈫?/option>
-            <option value="gap">鍗曢宸窛 鈫?/option>
-            <option value="rank">鎴戞柟鍚嶆 鈫?/option>
+            <option value="recover">可回收加权分 ↓</option>
+            <option value="eff">性价比 ↓</option>
+            <option value="gap">单题差距 ↓</option>
+            <option value="rank">我方名次 ↑</option>
           </select>
         </label>
       </div>
@@ -125,16 +125,16 @@
         <thead>
           <tr>
             <th class="n">#</th>
-            <th>棰樼洰</th>
-            <th class="n">鍊嶇巼</th>
-            <th class="n">鎴戦槦</th>
-            <th class="n">绗憼鍚?/th>
-            <th class="n">鍗曢宸窛</th>
-            <th class="n">鍔犳潈宸窛</th>
-            <th class="n">杩藉洖鍒?span class="th-sub mono">|鍔犳潈宸窛|+鈶犲姞鍒?/span></th>
-            <th class="n">鎴戞柟鍚嶆</th>
-            <th class="n">闇€瓒呰秺</th>
-            <th class="n">鎬т环姣?/th>
+            <th>题目</th>
+            <th class="n">倍率</th>
+            <th class="n">我队</th>
+            <th class="n">第①名</th>
+            <th class="n">单题差距</th>
+            <th class="n">加权差距</th>
+            <th class="n">可回收分</th>
+            <th class="n">我方名次</th>
+            <th class="n">需超越</th>
+            <th class="n">性价比</th>
           </tr>
         </thead>
         <tbody id="attack-body"></tbody>
@@ -146,24 +146,24 @@
 
   <section class="toolbar">
     <div class="chips" id="filters">
-      <button class="chip on" data-filter="all">鍏ㄩ儴</button>
-      <button class="chip" data-filter="pass">宸查€氳繃</button>
-      <button class="chip" data-filter="pending">鏈彁浜?/button>
-      <button class="chip" data-filter="behind">鏈繘鍓?100</button>
+      <button class="chip on" data-filter="all">全部</button>
+      <button class="chip" data-filter="pass">已通过</button>
+      <button class="chip" data-filter="pending">未提交</button>
+      <button class="chip" data-filter="behind">未进前 100</button>
     </div>
     <div class="toolbar-right">
-      <label class="sort mono">鎺掑簭
+      <label class="sort mono">排序
         <select id="sort">
-          <option value="id">棰樼洰椤哄簭</option>
-          <option value="recover">杩藉洖鍒?鈫?/option>
-          <option value="gap">涓庣鈶犲樊璺?鈫?/option>
-          <option value="score">鍒嗘暟 鈫?/option>
-          <option value="rank">鍚嶆 鈫?/option>
-          <option value="time">鎻愪氦鏃堕棿 鈫?/option>
+          <option value="id">题目顺序</option>
+          <option value="recover">可回收加权分 ↓</option>
+          <option value="gap">与第①差距 ↑</option>
+          <option value="score">分数 ↓</option>
+          <option value="rank">名次 ↑</option>
+          <option value="time">提交时间 ↓</option>
         </select>
       </label>
-      <button class="chip refresh primary" id="btn-fetch" title="璁?VPS 绔嬪埢鎶撲竴娆″垽棰樻満鏁版嵁锛堟湰鏈烘湇鍔℃墽琛岋紝缁撴灉鍐欏叆 data.json锛?>绔嬪嵆鎶撳彇</button>
-      <button class="chip refresh" id="btn-refresh" title="閲嶆柊璇诲彇 data.json锛堜笉浼氶噸鏂版姄鍙栵級">閲嶈</button>
+      <button class="chip refresh primary" id="btn-fetch" title="让 VPS 立刻抓一次判题机数据（本机服务执行，结果写入 data.json）">立即抓取</button>
+      <button class="chip refresh" id="btn-refresh" title="重新读取 data.json（不会重新抓取）">重读</button>
     </div>
     <span class="refresh-status mono" id="refresh-status"></span>
   </section>
@@ -175,10 +175,10 @@
   <section class="detail" id="detail" hidden>
     <div class="detail-head">
       <div>
-        <p class="eyebrow mono" id="detail-eyebrow">娴嬭瘯鐐规槑缁?/p>
+        <p class="eyebrow mono" id="detail-eyebrow">测试点明细</p>
         <h2 id="detail-title"></h2>
       </div>
-      <button class="close" id="detail-close" aria-label="鍏抽棴">鍏抽棴</button>
+      <button class="close" id="detail-close" aria-label="关闭">关闭</button>
     </div>
     <div id="detail-body"></div>
   </section>
@@ -186,8 +186,8 @@
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <p class="mono">鏌ュ垎锛?a id="board-link" href="https://www.fuling.dns.army/ict-dashboard/" target="_blank" rel="noreferrer">ICT Dashboard</a> 路 鏁版嵁锛?a id="src-link" href="https://cannjudge.cn/public/ictcompetition" target="_blank" rel="noreferrer">CANNJudge 鍏紑鎺ュ彛</a> 路 鎺掑悕涓庡墠鍗佸彇鑷畼鏂广€岃禌浜嬫帓鍚嶃€?路 椤甸潰姣忓垎閽熼噸璇?data.json 路 鎶撳彇鐢?VPS 鏈湴瀹氭椂浠诲姟鎵ц锛氭瘡鍒嗛挓鑷姩璺戯紝鎴栫偣銆岀珛鍗虫姄鍙栥€嶏紙浠ャ€屾暟鎹姄鍙栥€嶆椂闂翠负鍑嗭級</p>
-    <p class="mono dim">寰楀垎妯″瀷 score 鈮?100 脳 ( 危best / 危ours )虏銆€路銆€鍚岀爜澶嶆祴鍣０绾?卤7.5%銆€路銆€鏈哄櫒鍏ュ彛 <a href="ai.md">ai.md</a></p>
+    <p class="mono">查分：<a id="board-link" href="https://www.fuling.dns.army/ict-dashboard/" target="_blank" rel="noreferrer">ICT Dashboard</a> · 数据：<a id="src-link" href="https://cannjudge.cn/public/ictcompetition" target="_blank" rel="noreferrer">CANNJudge 公开接口</a> · 排名与前十取自官方「赛事排名」 · 页面每分钟重读 data.json · 抓取由 VPS 本地定时任务执行：每分钟自动跑，或点「立即抓取」（以「数据抓取」时间为准）</p>
+    <p class="mono dim">得分模型 score ≈ 100 × ( Σbest / Σours )²　·　同码复测噪声约 ±7.5%　·　机器入口 <a href="ai.md">ai.md</a></p>
   </div>
 </footer>
 
