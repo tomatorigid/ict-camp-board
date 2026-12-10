@@ -870,8 +870,8 @@
     }
     const myScore = num(p.score);
     const myTimes = (p.testcases || []).map((t) => num(t.time)).filter((v) => v !== null);
-    // data.json 里测试点用时是微秒，/api/dist 返回的是秒 —— 统一换成秒再比
-    const myTime = myTimes.length ? myTimes.reduce((a, b) => a + b, 0) / 1e6 : null;
+    // data.json 里测试点用时是微秒，/api/dist 返回的是毫秒 —— 统一换成毫秒再比
+    const myTime = myTimes.length ? myTimes.reduce((a, b) => a + b, 0) / 1000 : null;
     const total = data.total || scores.length;
 
     const sLo = 0;
@@ -880,7 +880,7 @@
 
     const tLo = Math.min(...times);
     const tHi = Math.max(...times);
-    const tHist = histMarkup(times, myTime, { lo: tLo, hi: tHi, unit: "s", decimals: 1, better: "low", log: true });
+    const tHist = histMarkup(times, myTime, { lo: tLo, hi: tHi, unit: "ms", decimals: 1, better: "low", log: true });
 
     const rankStr = num(p.rank) === null ? "—" : `#${num(p.rank)}`;
     const pctStr = sHist.pct === null ? "—" : sHist.pct.toFixed(1) + "%";
@@ -904,10 +904,10 @@
         <figure class="hist">
           <figcaption>
             <span class="hist-title">时间分布<span class="hist-kv mono">（对数轴）</span></span>
-            <span class="hist-kv mono">我 <b>${myTime === null ? "—" : fmt(myTime, 1) + "s"}</b> · 中位 ${fmt(tHist.mid, 1)}s · 比 <b>${tPctStr}</b> 的队伍快</span>
+            <span class="hist-kv mono">我 <b>${myTime === null ? "—" : fmt(myTime, 1) + "ms"}</b> · 中位 ${fmt(tHist.mid, 1)}ms · 比 <b>${tPctStr}</b> 的队伍快</span>
           </figcaption>
           ${tHist.svg}
-          <p class="hist-foot mono">参考基准 ${bestTime === null ? "—" : fmt(bestTime, 1) + "s（各测试点 tbest 之和）"}${ratio ? ` · 我们 ${ratio.toFixed(2)}×` : ""}${data.count_no_time ? ` · 另有 ${data.count_no_time} 队无有效用时` : ""}</p>
+          <p class="hist-foot mono">参考基准 ${bestTime === null ? "—" : fmt(bestTime, 1) + "ms（各测试点 tbest 之和）"}${ratio ? ` · 我们 ${ratio.toFixed(2)}×` : ""}${data.count_no_time ? ` · 另有 ${data.count_no_time} 队无有效用时` : ""}</p>
         </figure>
       </div>`;
   }
