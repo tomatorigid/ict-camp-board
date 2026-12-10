@@ -118,6 +118,21 @@
 | `board.teams` | 全部队伍，同上前十行格式 |
 | `board.top_detail` | 前十各队的逐题得分：`{rank, name, score, calc, bonus, check, vs_me, problems[]}` |
 
+## 每题的分数分布 / 时间分布
+
+点开任意题目卡片，明细区上方是**全量分布**（该题所有提交过的队伍，864 队左右）：
+
+- **分数分布**：0–100 线性 20 档，蓝柱是我队所在档，虚线是全体中位数；右侧给出
+  「我 70.35 #96 · 中位 53.63 · 超过 89.1%」。
+- **时间分布**：**对数轴**（用时是重尾的，线性分档会把 95% 挤进第一格）。口径是
+  「5 个可见测试点用时之和」——其余 45 个测试点 `Hidden` 不返回时间，这 5 个正是
+  计分公式的分母，所以时间分布和分数分布同源、可互相印证。
+- 未跑出可见测试点（或用时全为 0）的提交不进时间分布，单独计数标注。
+
+数据不在 `data.json` 里：每题全量要 9 页（864 队 × 583KB ≈ 5MB），塞进每分钟的抓取会拖垮判题机。
+所以走按需接口 `GET /ict-dashboard/api/dist?pid=<题目id>`，**服务端缓存 10 分钟**（内存 + 磁盘兜底），
+只有真的点开某题才拉。返回排序后的原始数组 + `tbest_sum`，分箱和百分位在前端算。
+
 ## 提交趋势折线图
 
 点开任意题目卡片，明细块下方有一条折线图：
@@ -188,10 +203,11 @@ GET https://cannjudge.cn/api/submissions/contest/<contest_id>/stats          # �
 ```
 index.html              页面骨架
 assets/style.css        样式
-assets/app.js           渲染逻辑（卡片 / 攻坚榜 / 前十对比 / 测试点明细 / 趋势）
+assets/app.js           渲染逻辑（卡片 / 攻坚榜 / 前十对比 / 测试点明细 / 分布 / 趋势）
 data.json               数据快照，由 fetch_data.py 生成
 ai.md                   给智能体的 Markdown 摘要，由 fetch_data.py 生成
 fetch_data.py           抓取脚本（生成上面两个文件）
+server.py               VPS 上的本地 API（POST /api/refresh 加急抓取、GET /api/dist 全量分布）
 publish.ps1             把本目录发布到镜像仓库
 ci/refresh.yml          GitHub Actions 兜底抓取（VPS 故障时的备用链路）
 ```

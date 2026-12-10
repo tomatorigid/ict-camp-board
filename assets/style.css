@@ -320,7 +320,10 @@ tbody tr:hover{background:var(--paper-3)}
 .hist-svg .bar.me{fill:var(--accent)}
 .hist-svg .med-line{stroke:var(--faint);stroke-width:1;stroke-dasharray:3 3}
 .hist-svg .me-line{stroke:var(--accent);stroke-width:1.5}
-.hist-svg .me-lab{fill:var(--accent);font-size:10px;font-family:var(--font-mono)}
+.hist-svg .me-lab{
+  fill:var(--accent);font-size:10px;font-family:var(--font-mono);
+  paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round;
+}
 .hist-svg .axis{stroke:var(--line);stroke-width:1}
 .hist-svg .ax-lab{fill:var(--faint);font-size:10px;font-family:var(--font-mono)}
 .hist-foot{color:var(--faint);font-size:11px;margin:2px 0 0}
