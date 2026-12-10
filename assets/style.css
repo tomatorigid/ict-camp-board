@@ -302,6 +302,29 @@ tbody td:last-child,tbody th:last-child{text-align:right;width:150px}
 thead th.num,thead th:last-child{text-align:right}
 tbody tr:hover{background:var(--paper-3)}
 
+/* ---------- 分数分布 / 时间分布 ---------- */
+.dist{margin-top:var(--sp-6);border-top:1px solid var(--line);padding-top:var(--sp-5)}
+.dist-head{display:flex;align-items:baseline;gap:var(--sp-4);flex-wrap:wrap}
+.dist-head .eyebrow{margin:0}
+.dist-note{color:var(--faint);font-size:11px;margin:0}
+.dist-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-6);margin-top:var(--sp-4)}
+@media (max-width:760px){.dist-grid{grid-template-columns:1fr}}
+.hist{margin:0}
+.hist figcaption{display:flex;align-items:baseline;gap:var(--sp-3);flex-wrap:wrap;margin-bottom:2px}
+.hist-title{font-size:13px;font-weight:600;color:var(--ink)}
+.hist-kv{color:var(--muted);font-size:11px}
+.hist-kv b{color:var(--ink);font-weight:600}
+.hist-svg{width:100%;height:auto;display:block}
+.hist-svg .bar{fill:var(--paper-3);transition:fill .15s var(--ease)}
+.hist-svg .bar:hover{fill:var(--accent-soft)}
+.hist-svg .bar.me{fill:var(--accent)}
+.hist-svg .med-line{stroke:var(--faint);stroke-width:1;stroke-dasharray:3 3}
+.hist-svg .me-line{stroke:var(--accent);stroke-width:1.5}
+.hist-svg .me-lab{fill:var(--accent);font-size:10px;font-family:var(--font-mono)}
+.hist-svg .axis{stroke:var(--line);stroke-width:1}
+.hist-svg .ax-lab{fill:var(--faint);font-size:10px;font-family:var(--font-mono)}
+.hist-foot{color:var(--faint);font-size:11px;margin:2px 0 0}
+
 /* ---------- 提交趋势折线图 ---------- */
 .trend{margin-top:var(--sp-7);border-top:1px solid var(--line)}
 .tr-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:var(--sp-5) 0 6px;font-size:13px}
@@ -390,6 +413,11 @@ tbody tr:hover{background:var(--paper-3)}
 .attack-table thead th{
   background:rgba(255,255,255,.1);color:rgba(255,255,255,.7);
   font-size:10px;letter-spacing:.05em;
+}
+/* 表头第二行小字：把「追回分」的算法直接写在列名里，省得猜 */
+.attack-table thead th .th-sub{
+  display:block;margin-top:2px;font-size:9px;font-weight:400;
+  letter-spacing:0;color:rgba(255,255,255,.4);white-space:nowrap;
 }
 .attack-table tbody tr{background:transparent;cursor:pointer;transition:background .15s var(--ease)}
 .attack-table tbody tr:nth-child(odd){background:rgba(255,255,255,.04)}

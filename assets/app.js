@@ -418,10 +418,13 @@
   }
 
   /* ---------- 攻坚性价比排行 ----------
-   * 排序键 = recover = |与本题第一名的分差| × 得分倍率 + 第一名加分
-   *        = 「把这题冲到第一，总榜上能拿回多少分」。
-   * 性价比 = recover ÷ 需要超越的队伍数（同分段里对手少的题更好啃）。
-   * 注意：每题的第一名是不同队伍，各题 recover 不能相加去比第 1 队的总分 —— 页面已注明。
+   * 三个数的关系（同一个差距的三种口径，别混）：
+   *   单题差距 gap  = 我们 − 本题第一名            （原始分，负数=落后）
+   *   加权差距      = gap × 得分倍率               （现在差多少，总榜口径）
+   *   追回分        = |加权差距| + 第一名加分       （这题做到第①能补回多少）
+   * 追回分是**上界**：前提是这题真做到第 1 名，拿到原本属于别人的 +30/+20/+10。
+   * 排序键默认用追回分；性价比 = 追回分 ÷ 需要超越的队伍数。
+   * 注意：每题的第一名是不同队伍，各题追回分不能相加去比第 1 队的总分 —— 页面已注明。
    */
   function renderAttack() {
     const body = $("#attack-body");
@@ -437,7 +440,8 @@
             const cls = gap === null ? "" : gap < 0 ? " lose" : " win";
             const breakTip = gap === null
               ? ""
-              : `= |${fmt(gap, 2)}| × ${a.difficulty} + ${fmt(a.bonus, 0)} 第一名加分 = ${fmt(a.recover, 2)}`;
+              : `分数段 |${fmt(gap, 2)}| × ${a.difficulty} = ${fmt(Math.abs(num(a.gap_weighted) || 0), 2)}`
+                + ` + ①加分 ${fmt(a.bonus, 0)} = ${fmt(a.recover, 2)}`;
             return `<tr data-id="${a.id}" title="${esc(a.top1_name || "")}｜点击看该题测试点明细">
           <td class="n">${i + 1}</td>
           <td class="ttl">${esc(a.title)}<span class="sub mono">${esc(a.slug || "")}</span></td>
@@ -459,13 +463,22 @@
     const note = $("#attack-note");
     if (note) {
       note.textContent = list.length
-        ? `合计可回收 ${fmt(sum, 2)} 加权分（每题的第一名是不同队伍，此合计不等于追平第 1 队总分；与第 1 队的总分差见榜单「与我们的差」）`
+        ? `合计追回 ${fmt(sum, 2)} 分是各题上界之和（每题第一名是不同队伍，此合计不等于追平第 1 队总分；与第 1 队的总分差见榜单「与我们的差」）`
         : "";
     }
     const ul = $("#attack-formula");
     if (ul) {
       const lines = (gm.formula || []).slice();
       if (gm.weighted_sum !== undefined) lines.push(`本队总榜分 = Σ单题分 × 倍率 = ${fmt(gm.weighted_sum, 2)}（与赛事排名榜对齐）`);
+      // 用真实一行做算术示范：公式谁都会写，代入数字才看得懂
+      const ex = list[0];
+      if (ex && num(ex.gap) !== null) {
+        lines.push(
+          `例（${ex.title}）：我们 ${fmt(ex.mine, 2)} 分，第①名 ${fmt(ex.top1, 2)} 分 → 差 ${sgn(ex.gap, 2)}`
+            + ` ×${ex.difficulty} = 加权 ${sgn(ex.gap_weighted, 2)}；做到第①再拿加分 +${fmt(ex.bonus, 0)}`
+            + ` → 追回 ${fmt(ex.recover, 2)} 分`
+        );
+      }
       ul.innerHTML = lines.map((s) => `<li>${esc(s)}</li>`).join("");
     }
   }
@@ -739,6 +752,7 @@
         <span>提交人 <b>${esc(p.submitter || "—")}</b></span>
         <span>提交于 <b>${p.submit_time ? esc(hhmmss(p.submit_time)) : "—"}</b></span>
       </div>
+      <div id="dist-box" class="dist"><p class="hint mono">正在拉取全量分布…</p></div>
       <div class="legend">
         <span class="p">通过</span><span class="f">失败</span><span>隐藏 / 未执行</span>
       </div>
@@ -757,7 +771,162 @@
         ${p.ranking_url ? `　·　<a href="${esc(p.ranking_url)}" target="_blank" rel="noreferrer">提交排名</a>` : ""}
       </p>`;
     box.hidden = false;
+    loadDist(p);
     renderTrend(p);
+  }
+
+  /* ---------- 分数分布 / 时间分布 ----------
+   * 数据：/api/dist?pid=… 全量返回（每题 864 队左右），10 分钟缓存。
+   * 时间口径：每个提交只有 5 个测试点带时间（其余 Hidden），这 5 个用时之和
+   * 正是官方计分公式的分母，所以「总用时」和「分数」同源，两个分布能互相印证。
+   */
+  const DIST_API = "api/dist";
+  const DIST_CACHE = new Map();
+  const DIST_BINS = 20;
+
+  function binize(values, lo, hi, n) {
+    const span = hi - lo || 1;
+    const bins = new Array(n).fill(0);
+    values.forEach((v) => {
+      let i = Math.floor(((v - lo) / span) * n);
+      if (i < 0) i = 0;
+      if (i >= n) i = n - 1;
+      bins[i] += 1;
+    });
+    return bins;
+  }
+
+  function medianOf(sorted) {
+    if (!sorted.length) return null;
+    const m = sorted.length >> 1;
+    return sorted.length % 2 ? sorted[m] : (sorted[m - 1] + sorted[m]) / 2;
+  }
+
+  /* 直方图：柱高归一化，我队所在柱高亮，中位数画虚线 */
+  function histMarkup(values, me, opts) {
+    const { lo, hi, unit, decimals = 2, better = "high" } = opts;
+    const bins = binize(values, lo, hi, DIST_BINS);
+    const max = Math.max(1, ...bins);
+    const mid = medianOf(values);
+    const W = 560;
+    const H = 132;
+    const padL = 6;
+    const padR = 6;
+    const padT = 8;
+    const padB = 22;
+    const innerW = W - padL - padR;
+    const innerH = H - padT - padB;
+    const bw = innerW / DIST_BINS;
+    const cx = (v) => padL + ((v - lo) / (hi - lo || 1)) * innerW;
+    const meIdx = me === null ? -1 : Math.min(DIST_BINS - 1, Math.max(0, Math.floor(((me - lo) / (hi - lo || 1)) * DIST_BINS)));
+    const bars = bins
+      .map((n, i) => {
+        const bh = (n / max) * innerH;
+        const x = padL + i * bw;
+        const bLo = lo + (i / DIST_BINS) * (hi - lo);
+        const bHi = lo + ((i + 1) / DIST_BINS) * (hi - lo);
+        const tip = `${bLo.toFixed(decimals)}${unit} – ${bHi.toFixed(decimals)}${unit}：${n} 队`;
+        return `<rect class="bar${i === meIdx ? " me" : ""}" x="${x.toFixed(2)}" y="${(padT + innerH - bh).toFixed(2)}"
+          width="${Math.max(1, bw - 1.5).toFixed(2)}" height="${Math.max(bh, n ? 1.5 : 0).toFixed(2)}"><title>${esc(tip)}</title></rect>`;
+      })
+      .join("");
+    const meLine =
+      me === null
+        ? ""
+        : `<line class="me-line" x1="${cx(me).toFixed(1)}" y1="${padT}" x2="${cx(me).toFixed(1)}" y2="${padT + innerH}"/>
+           <text class="me-lab" x="${Math.min(cx(me) + 4, W - 60).toFixed(1)}" y="${padT + 9}">我 ${fmt(me, decimals)}${unit}</text>`;
+    const medLine =
+      mid === null
+        ? ""
+        : `<line class="med-line" x1="${cx(mid).toFixed(1)}" y1="${padT}" x2="${cx(mid).toFixed(1)}" y2="${padT + innerH}"/>`;
+    const axis = `
+      <line class="axis" x1="${padL}" y1="${padT + innerH}" x2="${W - padR}" y2="${padT + innerH}"/>
+      <text class="ax-lab" x="${padL}" y="${H - 6}">${fmt(lo, decimals)}${unit}</text>
+      <text class="ax-lab" x="${W - padR}" y="${H - 6}" text-anchor="end">${fmt(hi, decimals)}${unit}</text>
+      <text class="ax-lab mid" x="${cx(mid === null ? lo : mid).toFixed(1)}" y="${H - 6}" text-anchor="middle">中位 ${mid === null ? "—" : fmt(mid, decimals) + unit}</text>`;
+
+    // 分位：分数越高越好；用时越低越好
+    const passed = values.filter((v) => (better === "high" ? v <= me : v >= me)).length;
+    const pct = values.length ? (passed / values.length) * 100 : null;
+    return {
+      svg: `<svg class="hist-svg" viewBox="0 0 ${W} ${H}" role="img">${bars}${medLine}${meLine}${axis}</svg>`,
+      pct,
+      mid,
+      bins,
+      meIdx,
+    };
+  }
+
+  function renderDist(box, p, data) {
+    const scores = data.scores || [];
+    const times = data.times || [];
+    if (!scores.length) {
+      box.innerHTML = `<p class="hint mono">该题暂无分布数据。</p>`;
+      return;
+    }
+    const myScore = num(p.score);
+    const myTimes = (p.testcases || []).map((t) => num(t.time)).filter((v) => v !== null);
+    const myTime = myTimes.length ? myTimes.reduce((a, b) => a + b, 0) : null;
+    const total = data.total || scores.length;
+
+    const sLo = 0;
+    const sHi = 100;
+    const sHist = histMarkup(scores, myScore, { lo: sLo, hi: sHi, unit: "分", decimals: 0, better: "high" });
+
+    const tLo = Math.min(...times);
+    const tHi = Math.max(...times);
+    const tHist = histMarkup(times, myTime, { lo: tLo, hi: tHi, unit: "s", decimals: 1, better: "low" });
+
+    const rankStr = num(p.rank) === null ? "—" : `#${num(p.rank)}`;
+    const pctStr = sHist.pct === null ? "—" : sHist.pct.toFixed(1) + "%";
+    const tPctStr = tHist.pct === null ? "—" : tHist.pct.toFixed(1) + "%";
+    const bestTime = data.tbest_sum;
+    const ratio = myTime && bestTime ? myTime / bestTime : null;
+
+    box.innerHTML = `
+      <div class="dist-head">
+        <p class="eyebrow mono">全量分布 · ${total} 队</p>
+        <p class="dist-note mono">分数与用时同源：用时 = 5 个可见测试点之和（官方计分公式的分母）</p>
+      </div>
+      <div class="dist-grid">
+        <figure class="hist">
+          <figcaption>
+            <span class="hist-title">分数分布</span>
+            <span class="hist-kv mono">我 <b>${fmt(myScore)}</b> ${rankStr} · 中位 ${fmt(sHist.mid)} · 超过 <b>${pctStr}</b></span>
+          </figcaption>
+          ${sHist.svg}
+        </figure>
+        <figure class="hist">
+          <figcaption>
+            <span class="hist-title">时间分布</span>
+            <span class="hist-kv mono">我 <b>${myTime === null ? "—" : fmt(myTime, 1) + "s"}</b> · 中位 ${fmt(tHist.mid, 1)}s · 比 <b>${tPctStr}</b> 的队伍快</span>
+          </figcaption>
+          ${tHist.svg}
+          <p class="hist-foot mono">满分参考线 ${bestTime === null ? "—" : fmt(bestTime, 1) + "s"}${ratio ? ` · 我们 ${ratio.toFixed(2)}×` : ""}</p>
+        </figure>
+      </div>`;
+  }
+
+  async function loadDist(p) {
+    const box = $("#dist-box");
+    if (!box) return;
+    const pid = p.pid || p.id;
+    let data = DIST_CACHE.get(pid);
+    if (!data) {
+      box.innerHTML = `<p class="hint mono">正在拉取全量分布（约 9 页 / 5MB，首次 10 秒左右）…</p>`;
+      try {
+        const res = await fetch(`${DIST_API}?pid=${encodeURIComponent(pid)}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        data = await res.json();
+        DIST_CACHE.set(pid, data);
+      } catch (err) {
+        box.innerHTML = `<p class="hint mono">分布数据不可用（${esc(err.message)}）——分布接口只在线上主站提供。</p>`;
+        return;
+      }
+    }
+    if (state.selected !== p.id) return; // 等待期间用户已切走
+    const host = $("#dist-box");
+    if (host) renderDist(host, p, data);
   }
 
   /* ---------- 提交历史折线图（SVG） ---------- */
