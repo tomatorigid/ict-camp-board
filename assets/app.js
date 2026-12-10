@@ -832,8 +832,13 @@
     const meLine =
       me === null
         ? ""
-        : `<line class="me-line" x1="${cx(me).toFixed(1)}" y1="${padT}" x2="${cx(me).toFixed(1)}" y2="${padT + innerH}"/>
-           <text class="me-lab" x="${Math.min(cx(me) + 4, W - 60).toFixed(1)}" y="${padT + 9}">我 ${fmt(me, decimals)}${unit}</text>`;
+        : (() => {
+            // 我和中位数挨得近时把标签错开一行，否则两串字叠在一起
+            const near = mid !== null && Math.abs(cx(me) - cx(mid)) < 60;
+            const y = near ? padT + 20 : padT + 9;
+            return `<line class="me-line" x1="${cx(me).toFixed(1)}" y1="${padT}" x2="${cx(me).toFixed(1)}" y2="${padT + innerH}"/>
+           <text class="me-lab" x="${Math.min(cx(me) + 4, W - 60).toFixed(1)}" y="${y}">我 ${fmt(me, decimals)}${unit}</text>`;
+          })();
     const medLine =
       mid === null
         ? ""
@@ -865,7 +870,8 @@
     }
     const myScore = num(p.score);
     const myTimes = (p.testcases || []).map((t) => num(t.time)).filter((v) => v !== null);
-    const myTime = myTimes.length ? myTimes.reduce((a, b) => a + b, 0) : null;
+    // data.json 里测试点用时是微秒，/api/dist 返回的是秒 —— 统一换成秒再比
+    const myTime = myTimes.length ? myTimes.reduce((a, b) => a + b, 0) / 1e6 : null;
     const total = data.total || scores.length;
 
     const sLo = 0;
