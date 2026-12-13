@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-14 06:05:28  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-14 06:10:59  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -46,7 +46,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 6 | CTCLossV2 | ×2 | 59.92 | pipi | 80.73 | -20.81 | -41.62 | 61.62 | 76 | 75 | 0.82 |
 | 7 | LayerNormV3 | ×2 | 66.56 | 咸粥联盟 | 84.32 | -17.76 | -35.52 | 55.52 | 42 | 41 | 1.35 |
 | 8 | SyncBatchNormGatherStats | ×2 | 72.57 | 银狼小姐的狗 | 88.78 | -16.21 | -32.42 | 52.42 | 52 | 51 | 1.03 |
-| 9 | QuantUpdateScatter | ×2 | 80.14 | 猛抽豆包 | 94.97 | -14.83 | -29.66 | 49.66 | 37 | 36 | 1.38 |
+| 9 | QuantUpdateScatter | ×2 | 80.14 | 猛抽豆包 | 94.97 | -14.83 | -29.66 | 49.66 | 38 | 37 | 1.34 |
 | 10 | PReluGradUpdate | ×1 | 76.76 | Lizzop | 88.45 | -11.69 | -11.69 | 21.69 | 40 | 39 | 0.56 |
 
 合计追回 673.27 分是各题上界之和（每题第一名是不同队伍，此合计 ≠ 追平第 1 队总分）。
@@ -62,7 +62,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 47.45 | 84 | 师大光电go | 75.46 | -28.01 | -56.02 | 76.02 | 1.16 |
 | 2328 | PadV3Grad | padv3grad | ×3 | Pass | 53.84 | 83 | bakubaku | 89.12 | -35.28 | -105.84 | 135.84 | 1.26 |
 | 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 76.76 | 40 | Lizzop | 88.45 | -11.69 | -11.69 | 21.69 | 1.12 |
-| 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 80.14 | 37 | 猛抽豆包 | 94.97 | -14.83 | -29.66 | 49.66 | 1.14 |
+| 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 80.14 | 38 | 猛抽豆包 | 94.97 | -14.83 | -29.66 | 49.66 | 1.14 |
 | 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 72.74 | 27 | 昇华为国 | 84.43 | -11.69 | -35.07 | 65.07 | 1.11 |
 | 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 72.57 | 52 | 银狼小姐的狗 | 88.78 | -16.21 | -32.42 | 52.42 | 1.14 |
 
