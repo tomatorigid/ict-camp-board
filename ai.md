@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-19 07:29:40  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-19 07:35:25  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -56,7 +56,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 题号 | 题目 | slug | 倍率 | 状态 | 我队分 | 我方名次 | 第①名 | 第①分 | 单题差距 | 加权差距 | 追回分 | 用时倍数 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2322 | ConcatD | concatd | ×3 | Pass | 61.14 | 138 | 米饭仙人2 | 98.40 | -37.26 | -111.78 | 141.78 | 1.26 |
-| 2323 | ConfusionTransposeD | confusiontransposed | ×3 | Pass | 67.68 | 114 | 米饭仙人2 | 91.79 | -24.11 | -72.33 | 102.33 | 1.20 |
+| 2323 | ConfusionTransposeD | confusiontransposed | ×3 | Pass | 67.68 | 115 | 米饭仙人2 | 91.79 | -24.11 | -72.33 | 102.33 | 1.20 |
 | 2325 | CTCLossV2 | ctclossv2 | ×2 | Pass | 52.92 | 66 | 米饭仙人2 | 99.33 | -46.41 | -92.82 | 112.82 | 1.30 |
 | 2326 | LayerNormV3 | layernormv3 | ×2 | Pass | 57.56 | 66 | 米饭仙人2 | 95.19 | -37.63 | -75.26 | 95.26 | 1.40 |
 | 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 42.74 | 134 | 米饭仙人2 | 92.79 | -50.05 | -100.10 | 120.10 | 1.27 |
