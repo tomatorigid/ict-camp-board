@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-19 03:56:47  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-19 04:02:27  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -26,7 +26,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 
 | 项 | 值 |
 |---|---|
-| 赛事名次 | #73 / 980 支 |
+| 赛事名次 | #72 / 980 支 |
 | 总榜分（加权） | 1384.20 |
 | 单题分合计 | 602.83 |
 | 通过 | 10/10 题 |
