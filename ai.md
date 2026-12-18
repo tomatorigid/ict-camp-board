@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-19 04:25:11  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-19 04:30:54  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -26,7 +26,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 
 | 项 | 值 |
 |---|---|
-| 赛事名次 | #70 / 980 支 |
+| 赛事名次 | #71 / 980 支 |
 | 总榜分（加权） | 1384.20 |
 | 单题分合计 | 602.83 |
 | 通过 | 10/10 题 |
@@ -45,7 +45,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 5 | CTCLossV2 | ×2 | 52.92 | 米饭仙人2 | 99.33 | -46.41 | -92.82 | 112.82 | 67 | 66 | 1.71 |
 | 6 | ConfusionTransposeD | ×3 | 67.68 | 米饭仙人2 | 91.79 | -24.11 | -72.33 | 102.33 | None | 0 | 102.33 |
 | 7 | LayerNormV3 | ×2 | 57.56 | 米饭仙人2 | 95.19 | -37.63 | -75.26 | 95.26 | 65 | 64 | 1.49 |
-| 8 | SyncBatchNormGatherStats | ×2 | 68.23 | 米饭仙人2 | 92.68 | -24.45 | -48.90 | 68.90 | 51 | 50 | 1.38 |
+| 8 | SyncBatchNormGatherStats | ×2 | 68.23 | 米饭仙人2 | 92.68 | -24.45 | -48.90 | 68.90 | 50 | 49 | 1.41 |
 | 9 | QuantUpdateScatter | ×2 | 73.16 | 米饭仙人2 | 97.51 | -24.35 | -48.70 | 68.70 | 48 | 47 | 1.46 |
 | 10 | PReluGradUpdate | ×1 | 64.84 | 米饭仙人2 | 97.68 | -32.84 | -32.84 | 42.84 | None | 0 | 42.84 |
 
@@ -64,7 +64,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 64.84 | 115 | 米饭仙人2 | 97.68 | -32.84 | -32.84 | 42.84 | 1.17 |
 | 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 73.16 | 48 | 米饭仙人2 | 97.51 | -24.35 | -48.70 | 68.70 | 1.18 |
 | 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 63.00 | 76 | 米饭仙人2 | 94.95 | -31.95 | -95.85 | 125.85 | 1.23 |
-| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 68.23 | 51 | 米饭仙人2 | 92.68 | -24.45 | -48.90 | 68.90 | 1.19 |
+| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 68.23 | 50 | 米饭仙人2 | 92.68 | -24.45 | -48.90 | 68.90 | 1.19 |
 
 ## 5. 赛事前十逐题得分矩阵
 
