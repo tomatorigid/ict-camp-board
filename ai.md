@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-19 04:19:32  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-19 04:25:11  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -26,7 +26,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 
 | 项 | 值 |
 |---|---|
-| 赛事名次 | #72 / 980 支 |
+| 赛事名次 | #70 / 980 支 |
 | 总榜分（加权） | 1384.20 |
 | 单题分合计 | 602.83 |
 | 通过 | 10/10 题 |
@@ -55,11 +55,11 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 
 | 题号 | 题目 | slug | 倍率 | 状态 | 我队分 | 我方名次 | 第①名 | 第①分 | 单题差距 | 加权差距 | 追回分 | 用时倍数 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2322 | ConcatD | concatd | ×3 | Pass | 61.14 | 136 | 米饭仙人2 | 98.40 | -37.26 | -111.78 | 141.78 | 1.26 |
-| 2323 | ConfusionTransposeD | confusiontransposed | ×3 | Pass | 67.68 | 116 | 米饭仙人2 | 91.79 | -24.11 | -72.33 | 102.33 | 1.20 |
+| 2322 | ConcatD | concatd | ×3 | Pass | 61.14 | 137 | 米饭仙人2 | 98.40 | -37.26 | -111.78 | 141.78 | 1.26 |
+| 2323 | ConfusionTransposeD | confusiontransposed | ×3 | Pass | 67.68 | 115 | 米饭仙人2 | 91.79 | -24.11 | -72.33 | 102.33 | 1.20 |
 | 2325 | CTCLossV2 | ctclossv2 | ×2 | Pass | 52.92 | 67 | 米饭仙人2 | 99.33 | -46.41 | -92.82 | 112.82 | 1.30 |
 | 2326 | LayerNormV3 | layernormv3 | ×2 | Pass | 57.56 | 65 | 米饭仙人2 | 95.19 | -37.63 | -75.26 | 95.26 | 1.40 |
-| 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 42.74 | 135 | 米饭仙人2 | 92.79 | -50.05 | -100.10 | 120.10 | 1.27 |
+| 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 42.74 | 134 | 米饭仙人2 | 92.79 | -50.05 | -100.10 | 120.10 | 1.27 |
 | 2328 | PadV3Grad | padv3grad | ×3 | Pass | 51.56 | 110 | 米饭仙人2 | 92.08 | -40.52 | -121.56 | 151.56 | 1.30 |
 | 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 64.84 | 115 | 米饭仙人2 | 97.68 | -32.84 | -32.84 | 42.84 | 1.17 |
 | 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 73.16 | 48 | 米饭仙人2 | 97.51 | -24.35 | -48.70 | 68.70 | 1.18 |
