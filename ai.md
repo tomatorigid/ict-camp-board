@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-20 05:55:52  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-20 06:01:18  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -41,7 +41,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 1 | PadV3Grad | ×3 | 48.28 | 米饭仙人2 | 98.51 | -50.23 | -150.69 | 180.69 | None | 0 | 180.69 |
 | 2 | ConcatD | ×3 | 61.12 | 米饭仙人2 | 98.36 | -37.24 | -111.72 | 141.72 | None | 0 | 141.72 |
 | 3 | MultilabelMarginLoss | ×2 | 36.86 | 米饭仙人2 | 92.29 | -55.43 | -110.86 | 130.86 | None | 0 | 130.86 |
-| 4 | StridedSliceGrad | ×3 | 62.97 | 米饭仙人2 | 94.90 | -31.93 | -95.79 | 125.79 | 89 | 88 | 1.43 |
+| 4 | StridedSliceGrad | ×3 | 62.97 | 米饭仙人2 | 94.90 | -31.93 | -95.79 | 125.79 | 87 | 86 | 1.46 |
 | 5 | ConfusionTransposeD | ×3 | 65.63 | 米饭仙人2 | 95.11 | -29.48 | -88.44 | 118.44 | None | 0 | 118.44 |
 | 6 | CTCLossV2 | ×2 | 52.88 | 米饭仙人2 | 99.26 | -46.38 | -92.76 | 112.76 | 73 | 72 | 1.57 |
 | 7 | LayerNormV3 | ×2 | 57.52 | 米饭仙人2 | 95.13 | -37.61 | -75.22 | 95.22 | 78 | 77 | 1.24 |
@@ -59,11 +59,11 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 2323 | ConfusionTransposeD | confusiontransposed | ×3 | Pass | 65.63 | 114 | 米饭仙人2 | 95.11 | -29.48 | -88.44 | 118.44 | 1.20 |
 | 2325 | CTCLossV2 | ctclossv2 | ×2 | Pass | 52.88 | 73 | 米饭仙人2 | 99.26 | -46.38 | -92.76 | 112.76 | 1.30 |
 | 2326 | LayerNormV3 | layernormv3 | ×2 | Pass | 57.52 | 78 | 米饭仙人2 | 95.13 | -37.61 | -75.22 | 95.22 | 1.40 |
-| 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 36.86 | 142 | 米饭仙人2 | 92.29 | -55.43 | -110.86 | 130.86 | 1.44 |
+| 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 36.86 | 143 | 米饭仙人2 | 92.29 | -55.43 | -110.86 | 130.86 | 1.44 |
 | 2328 | PadV3Grad | padv3grad | ×3 | Pass | 48.28 | 110 | 米饭仙人2 | 98.51 | -50.23 | -150.69 | 180.69 | 1.30 |
 | 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 64.80 | 124 | 米饭仙人2 | 97.62 | -32.82 | -32.82 | 42.82 | 1.17 |
 | 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 72.92 | 56 | 米饭仙人2 | 97.14 | -24.22 | -48.44 | 68.44 | 1.18 |
-| 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 62.97 | 89 | 米饭仙人2 | 94.90 | -31.93 | -95.79 | 125.79 | 1.23 |
+| 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 62.97 | 87 | 米饭仙人2 | 94.90 | -31.93 | -95.79 | 125.79 | 1.23 |
 | 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 68.15 | 55 | 米饭仙人2 | 92.53 | -24.38 | -48.76 | 68.76 | 1.19 |
 
 ## 5. 赛事前十逐题得分矩阵
