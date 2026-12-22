@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-22 08:01:48  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-22 08:07:34  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -47,7 +47,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 7 | MultilabelMarginLoss | ×2 | 37.27 | 争取发ai4s | 66.18 | -28.91 | -57.82 | 77.82 | None | 0 | 77.82 |
 | 8 | QuantUpdateScatter | ×2 | 70.57 | 北京范电 | 87.11 | -16.54 | -33.08 | 53.08 | 92 | 91 | 0.58 |
 | 9 | PReluGradUpdate | ×1 | 63.42 | 米饭仙人2 | 97.62 | -34.20 | -34.20 | 44.20 | None | 0 | 44.20 |
-| 10 | SyncBatchNormGatherStats | ×2 | 69.82 | 北京范电 | 81.81 | -11.99 | -23.98 | 43.98 | 47 | 46 | 0.96 |
+| 10 | SyncBatchNormGatherStats | ×2 | 69.82 | 北京范电 | 81.81 | -11.99 | -23.98 | 43.98 | 46 | 45 | 0.98 |
 
 合计追回 915.97 分是各题上界之和（每题第一名是不同队伍，此合计 ≠ 追平第 1 队总分）。
 
@@ -64,7 +64,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 63.42 | 156 | 米饭仙人2 | 97.62 | -34.20 | -34.20 | 44.20 | 1.18 |
 | 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 70.57 | 92 | 北京范电 | 87.11 | -16.54 | -33.08 | 53.08 | 1.17 |
 | 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 62.86 | 93 | 深圳职业技术大学代表队 | 80.94 | -18.08 | -54.24 | 84.24 | 1.22 |
-| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 69.82 | 47 | 北京范电 | 81.81 | -11.99 | -23.98 | 43.98 | 1.16 |
+| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 69.82 | 46 | 北京范电 | 81.81 | -11.99 | -23.98 | 43.98 | 1.16 |
 
 ## 5. 赛事前十逐题得分矩阵
 
