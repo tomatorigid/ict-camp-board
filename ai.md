@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-23 08:13:59  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-23 08:19:33  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -43,7 +43,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 3 | ConcatD | ×3 | 63.51 | 名字别再重复了对对队 | 90.52 | -27.01 | -81.03 | 111.03 | 97 | 96 | 1.16 |
 | 4 | CTCLossV2 | ×2 | 54.97 | 米饭仙人2 | 99.05 | -44.08 | -88.16 | 108.16 | 54 | 53 | 2.04 |
 | 5 | LayerNormV3 | ×2 | 54.52 | 米饭仙人2 | 95.08 | -40.56 | -81.12 | 101.12 | None | 0 | 101.12 |
-| 6 | StridedSliceGrad | ×3 | 62.93 | 深圳职业技术大学代表队 | 80.94 | -18.01 | -54.03 | 84.03 | 97 | 96 | 0.88 |
+| 6 | StridedSliceGrad | ×3 | 62.93 | 深圳职业技术大学代表队 | 80.94 | -18.01 | -54.03 | 84.03 | 96 | 95 | 0.89 |
 | 7 | MultilabelMarginLoss | ×2 | 37.27 | 争取发ai4s | 66.18 | -28.91 | -57.82 | 77.82 | None | 0 | 77.82 |
 | 8 | QuantUpdateScatter | ×2 | 71.00 | 算子冲冲冲 | 88.36 | -17.36 | -34.72 | 54.72 | 85 | 84 | 0.65 |
 | 9 | SyncBatchNormGatherStats | ×2 | 65.74 | 北京范电 | 81.81 | -16.07 | -32.14 | 52.14 | 95 | 94 | 0.56 |
@@ -63,7 +63,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 2328 | PadV3Grad | padv3grad | ×3 | Pass | 49.39 | 128 | 北京范电 | 83.40 | -34.01 | -102.03 | 132.03 | 1.35 |
 | 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 67.27 | 100 | 米饭仙人2 | 97.54 | -30.27 | -30.27 | 40.27 | 1.16 |
 | 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 71.00 | 85 | 算子冲冲冲 | 88.36 | -17.36 | -34.72 | 54.72 | 1.21 |
-| 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 62.93 | 97 | 深圳职业技术大学代表队 | 80.94 | -18.01 | -54.03 | 84.03 | 1.23 |
+| 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 62.93 | 96 | 深圳职业技术大学代表队 | 80.94 | -18.01 | -54.03 | 84.03 | 1.23 |
 | 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 65.74 | 95 | 北京范电 | 81.81 | -16.07 | -32.14 | 52.14 | 1.26 |
 
 ## 5. 赛事前十逐题得分矩阵
