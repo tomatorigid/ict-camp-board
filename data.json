@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-24 06:40:34",
-  "generated_at_utc": "2026-12-23T22:40:34Z",
+  "generated_at": "2026-12-24 06:46:17",
+  "generated_at_utc": "2026-12-23T22:46:17Z",
   "team": "哦不对一一哦对的对的",
   "contest": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
   "contest_end": "2027-03-04 23:59:00",
@@ -244,7 +244,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/concatd",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/concatd/ranking",
    "submitted": true,
-   "rank": 172,
+   "rank": 173,
    "submitter": "everclover",
    "status": "Pass",
    "score": 60.3,
@@ -8401,7 +8401,7 @@
    "url": "https://cannjudge.cn/public/ictcompetition/layernormv3",
    "ranking_url": "https://cannjudge.cn/public/ictcompetition/layernormv3/ranking",
    "submitted": true,
-   "rank": 131,
+   "rank": 130,
    "submitter": "everclover",
    "status": "Pass",
    "score": 54.39,
@@ -14550,15 +14550,6 @@
    "history": {
     "rivals": [
      {
-      "k": "6ae97d7d1dac5d235b399545|6b22018a85ad43bbe099eebe",
-      "t": "2026-12-16 11:12:10",
-      "u": "grapes",
-      "st": "Pass",
-      "a": 3720.1,
-      "s": 73.29,
-      "n": 5
-     },
-     {
       "k": "6ae97d7d1dac5d235b399545|6b22049085ad43bbe0a421f7",
       "t": "2026-12-16 11:25:04",
       "u": "grapes",
@@ -16707,6 +16698,15 @@
       "st": "Pass",
       "a": 3592.1,
       "s": 69.39,
+      "n": 5
+     },
+     {
+      "k": "6b0a77d585ad43bbe043b5dd|6b2c4dcbcab5116c9fb8f8ba",
+      "t": "2026-12-24 06:40:11",
+      "u": "lipy23",
+      "st": "Pass",
+      "a": 3437.3,
+      "s": 73.72,
       "n": 5
      }
     ],
@@ -23970,15 +23970,6 @@
    "history": {
     "rivals": [
      {
-      "k": "6ae5e9dd1dac5d235bf2178b|6b1eeb1185ad43bbe0e37ee1",
-      "t": "2026-12-14 02:59:29",
-      "u": "axuan",
-      "st": "Pass",
-      "a": 3837.4,
-      "s": 77.58,
-      "n": 5
-     },
-     {
       "k": "6ae97c7c1dac5d235b373a8f|6b1ef29a85ad43bbe0f95b61",
       "t": "2026-12-14 03:31:38",
       "u": "pober",
@@ -26127,6 +26118,15 @@
       "st": "Pass",
       "a": 3701.4,
       "s": 77.01,
+      "n": 5
+     },
+     {
+      "k": "6add71c71dac5d235b3d668b|6b2c4da2cab5116c9fb8b318",
+      "t": "2026-12-24 06:39:30",
+      "u": "gcw_mfDGgAKt",
+      "st": "Pass",
+      "a": 3803.4,
+      "s": 73.3,
       "n": 5
      }
     ],
@@ -29827,7 +29827,7 @@
  ],
  "board": {
   "contest_id": "6a9e2d04bf41025d60f21804",
-  "fetched_at": "2026-12-24 06:40:34",
+  "fetched_at": "2026-12-24 06:46:17",
   "total": 1010,
   "me": {
    "rank": 110,
@@ -29848,14 +29848,6 @@
    ],
    [
     2,
-    "北京范电",
-    1711.25,
-    10,
-    10,
-    1412
-   ],
-   [
-    3,
     "深圳职业技术大学代表队",
     1694.84,
     10,
@@ -29863,7 +29855,7 @@
     4591
    ],
    [
-    4,
+    3,
     "米饭仙人2",
     1688.17,
     10,
@@ -29871,15 +29863,15 @@
     859
    ],
    [
-    5,
+    4,
     "抽陀螺",
-    1668.62,
+    1681.61,
     10,
     10,
     2215
    ],
    [
-    6,
+    5,
     "本质嘉豪",
     1650.11,
     10,
@@ -29887,7 +29879,7 @@
     591
    ],
    [
-    7,
+    6,
     "不要和我们作队",
     1649.48,
     10,
@@ -29895,7 +29887,7 @@
     960
    ],
    [
-    8,
+    7,
     "Ovic",
     1633.73,
     10,
@@ -29903,7 +29895,7 @@
     3567
    ],
    [
-    9,
+    8,
     "天才南梁奥特曼",
     1615.85,
     10,
@@ -29911,12 +29903,20 @@
     3454
    ],
    [
-    10,
+    9,
     "pipi",
     1612.16,
     10,
     10,
     2466
+   ],
+   [
+    10,
+    "昇生不息",
+    1607.23,
+    10,
+    10,
+    1175
    ]
   ],
   "note": "来自 /api/submissions/contest/<contest_id>/stats，按总分降序；并列时以通过题数多、提交次数少兜底。",
@@ -29935,7 +29935,7 @@
       "score": 72.38,
       "rank": 8,
       "mine": 60.3,
-      "mine_rank": 172,
+      "mine_rank": 173,
       "gap": 12.08,
       "gap_weighted": 36.24,
       "recover": 0.0
@@ -29972,9 +29972,9 @@
       "slug": "layernormv3",
       "difficulty": 2,
       "score": 64.52,
-      "rank": 24,
+      "rank": 23,
       "mine": 54.39,
-      "mine_rank": 131,
+      "mine_rank": 130,
       "gap": 10.13,
       "gap_weighted": 20.26,
       "recover": 0.0
@@ -29998,7 +29998,7 @@
       "slug": "padv3grad",
       "difficulty": 3,
       "score": 72.12,
-      "rank": 9,
+      "rank": 10,
       "mine": 49.8,
       "mine_rank": 128,
       "gap": 22.32,
@@ -30066,149 +30066,6 @@
    },
    {
     "rank": 2,
-    "name": "北京范电",
-    "score": 1711.25,
-    "pass": 10,
-    "problems": [
-     {
-      "id": 2322,
-      "title": "ConcatD",
-      "slug": "concatd",
-      "difficulty": 3,
-      "score": 70.26,
-      "rank": 14,
-      "mine": 60.3,
-      "mine_rank": 172,
-      "gap": 9.96,
-      "gap_weighted": 29.88,
-      "recover": 0.0
-     },
-     {
-      "id": 2323,
-      "title": "ConfusionTransposeD",
-      "slug": "confusiontransposed",
-      "difficulty": 3,
-      "score": null,
-      "rank": null,
-      "mine": 62.55,
-      "mine_rank": 210,
-      "gap": null,
-      "gap_weighted": null,
-      "recover": null
-     },
-     {
-      "id": 2325,
-      "title": "CTCLossV2",
-      "slug": "ctclossv2",
-      "difficulty": 2,
-      "score": 60.95,
-      "rank": 10,
-      "mine": 51.54,
-      "mine_rank": 108,
-      "gap": 9.41,
-      "gap_weighted": 18.82,
-      "recover": 0.0
-     },
-     {
-      "id": 2326,
-      "title": "LayerNormV3",
-      "slug": "layernormv3",
-      "difficulty": 2,
-      "score": 68.71,
-      "rank": 6,
-      "mine": 54.39,
-      "mine_rank": 131,
-      "gap": 14.32,
-      "gap_weighted": 28.64,
-      "recover": 0.0
-     },
-     {
-      "id": 2327,
-      "title": "MultilabelMarginLoss",
-      "slug": "multilabelmarginloss",
-      "difficulty": 2,
-      "score": 56.73,
-      "rank": 6,
-      "mine": 33.35,
-      "mine_rank": 246,
-      "gap": 23.38,
-      "gap_weighted": 46.76,
-      "recover": 0.0
-     },
-     {
-      "id": 2328,
-      "title": "PadV3Grad",
-      "slug": "padv3grad",
-      "difficulty": 3,
-      "score": 83.4,
-      "rank": 1,
-      "mine": 49.8,
-      "mine_rank": 128,
-      "gap": 33.6,
-      "gap_weighted": 100.8,
-      "recover": 0.0
-     },
-     {
-      "id": 2329,
-      "title": "PReluGradUpdate",
-      "slug": "prelugradupdate",
-      "difficulty": 1,
-      "score": 72.3,
-      "rank": 35,
-      "mine": 65.4,
-      "mine_rank": 140,
-      "gap": 6.9,
-      "gap_weighted": 6.9,
-      "recover": 0.0
-     },
-     {
-      "id": 2330,
-      "title": "QuantUpdateScatter",
-      "slug": "quantupdatescatter",
-      "difficulty": 2,
-      "score": 86.73,
-      "rank": 4,
-      "mine": 68.96,
-      "mine_rank": 109,
-      "gap": 17.77,
-      "gap_weighted": 35.54,
-      "recover": 0.0
-     },
-     {
-      "id": 2331,
-      "title": "StridedSliceGrad",
-      "slug": "stridedslicegrad",
-      "difficulty": 3,
-      "score": 79.8,
-      "rank": 4,
-      "mine": 65.54,
-      "mine_rank": 75,
-      "gap": 14.26,
-      "gap_weighted": 42.78,
-      "recover": 0.0
-     },
-     {
-      "id": 2332,
-      "title": "SyncBatchNormGatherStats",
-      "slug": "syncbatchnormgatherstats",
-      "difficulty": 2,
-      "score": 81.43,
-      "rank": 2,
-      "mine": 68.81,
-      "mine_rank": 63,
-      "gap": 12.62,
-      "gap_weighted": 25.24,
-      "recover": 0.0
-     }
-    ],
-    "calc": 1481.78,
-    "bonus": 30.0,
-    "check": 1511.78,
-    "problems_seen": 9,
-    "vs_me": 377.18
-   },
-   {
-    "rank": 3,
     "name": "深圳职业技术大学代表队",
     "score": 1694.84,
     "pass": 10,
@@ -30221,7 +30078,7 @@
       "score": 73.83,
       "rank": 6,
       "mine": 60.3,
-      "mine_rank": 172,
+      "mine_rank": 173,
       "gap": 13.53,
       "gap_weighted": 40.59,
       "recover": 0.0
@@ -30258,9 +30115,9 @@
       "slug": "layernormv3",
       "difficulty": 2,
       "score": 67.85,
-      "rank": 8,
+      "rank": 7,
       "mine": 54.39,
-      "mine_rank": 131,
+      "mine_rank": 130,
       "gap": 13.46,
       "gap_weighted": 26.92,
       "recover": 0.0
@@ -30351,7 +30208,7 @@
     "vs_me": 360.77
    },
    {
-    "rank": 4,
+    "rank": 3,
     "name": "米饭仙人2",
     "score": 1688.17,
     "pass": 10,
@@ -30364,7 +30221,7 @@
       "score": null,
       "rank": null,
       "mine": 60.3,
-      "mine_rank": 172,
+      "mine_rank": 173,
       "gap": null,
       "gap_weighted": null,
       "recover": null
@@ -30403,7 +30260,7 @@
       "score": 94.95,
       "rank": 1,
       "mine": 54.39,
-      "mine_rank": 131,
+      "mine_rank": 130,
       "gap": 40.56,
       "gap_weighted": 81.12,
       "recover": 0.0
@@ -30494,9 +30351,9 @@
     "vs_me": 354.1
    },
    {
-    "rank": 5,
+    "rank": 4,
     "name": "抽陀螺",
-    "score": 1668.62,
+    "score": 1681.61,
     "pass": 10,
     "problems": [
      {
@@ -30507,7 +30364,7 @@
       "score": 77.44,
       "rank": 2,
       "mine": 60.3,
-      "mine_rank": 172,
+      "mine_rank": 173,
       "gap": 17.14,
       "gap_weighted": 51.42,
       "recover": 0.0
@@ -30546,7 +30403,7 @@
       "score": 69.03,
       "rank": 5,
       "mine": 54.39,
-      "mine_rank": 131,
+      "mine_rank": 130,
       "gap": 14.64,
       "gap_weighted": 29.28,
       "recover": 0.0
@@ -30569,12 +30426,12 @@
       "title": "PadV3Grad",
       "slug": "padv3grad",
       "difficulty": 3,
-      "score": 69.39,
-      "rank": 18,
+      "score": 73.72,
+      "rank": 8,
       "mine": 49.8,
       "mine_rank": 128,
-      "gap": 19.59,
-      "gap_weighted": 58.77,
+      "gap": 23.92,
+      "gap_weighted": 71.76,
       "recover": 0.0
      },
      {
@@ -30630,14 +30487,14 @@
       "recover": 0.0
      }
     ],
-    "calc": 1668.62,
+    "calc": 1681.61,
     "bonus": 0.0,
-    "check": 1668.62,
+    "check": 1681.61,
     "problems_seen": 10,
-    "vs_me": 334.55
+    "vs_me": 347.54
    },
    {
-    "rank": 6,
+    "rank": 5,
     "name": "本质嘉豪",
     "score": 1650.11,
     "pass": 10,
@@ -30650,7 +30507,7 @@
       "score": 73.92,
       "rank": 5,
       "mine": 60.3,
-      "mine_rank": 172,
+      "mine_rank": 173,
       "gap": 13.62,
       "gap_weighted": 40.86,
       "recover": 0.0
@@ -30661,7 +30518,7 @@
       "slug": "confusiontransposed",
       "difficulty": 3,
       "score": 73.73,
-      "rank": 20,
+      "rank": 19,
       "mine": 62.55,
       "mine_rank": 210,
       "gap": 11.18,
@@ -30687,9 +30544,9 @@
       "slug": "layernormv3",
       "difficulty": 2,
       "score": 64.85,
-      "rank": 22,
+      "rank": 21,
       "mine": 54.39,
-      "mine_rank": 131,
+      "mine_rank": 130,
       "gap": 10.46,
       "gap_weighted": 20.92,
       "recover": 0.0
@@ -30780,7 +30637,7 @@
     "vs_me": 316.04
    },
    {
-    "rank": 7,
+    "rank": 6,
     "name": "不要和我们作队",
     "score": 1649.48,
     "pass": 10,
@@ -30793,7 +30650,7 @@
       "score": null,
       "rank": null,
       "mine": 60.3,
-      "mine_rank": 172,
+      "mine_rank": 173,
       "gap": null,
       "gap_weighted": null,
       "recover": null
@@ -30830,9 +30687,9 @@
       "slug": "layernormv3",
       "difficulty": 2,
       "score": 65.82,
-      "rank": 14,
+      "rank": 13,
       "mine": 54.39,
-      "mine_rank": 131,
+      "mine_rank": 130,
       "gap": 11.43,
       "gap_weighted": 22.86,
       "recover": 0.0
@@ -30856,7 +30713,7 @@
       "slug": "padv3grad",
       "difficulty": 3,
       "score": 71.48,
-      "rank": 12,
+      "rank": 13,
       "mine": 49.8,
       "mine_rank": 128,
       "gap": 21.68,
@@ -30923,7 +30780,7 @@
     "vs_me": 315.41
    },
    {
-    "rank": 8,
+    "rank": 7,
     "name": "Ovic",
     "score": 1633.73,
     "pass": 10,
@@ -30936,7 +30793,7 @@
       "score": 72.35,
       "rank": 9,
       "mine": 60.3,
-      "mine_rank": 172,
+      "mine_rank": 173,
       "gap": 12.05,
       "gap_weighted": 36.15,
       "recover": 0.0
@@ -30973,9 +30830,9 @@
       "slug": "layernormv3",
       "difficulty": 2,
       "score": 62.33,
-      "rank": 36,
+      "rank": 35,
       "mine": 54.39,
-      "mine_rank": 131,
+      "mine_rank": 130,
       "gap": 7.94,
       "gap_weighted": 15.88,
       "recover": 0.0
@@ -30999,7 +30856,7 @@
       "slug": "padv3grad",
       "difficulty": 3,
       "score": 72.94,
-      "rank": 8,
+      "rank": 9,
       "mine": 49.8,
       "mine_rank": 128,
       "gap": 23.14,
@@ -31066,7 +30923,7 @@
     "vs_me": 299.66
    },
    {
-    "rank": 9,
+    "rank": 8,
     "name": "天才南梁奥特曼",
     "score": 1615.85,
     "pass": 10,
@@ -31079,7 +30936,7 @@
       "score": 68.28,
       "rank": 26,
       "mine": 60.3,
-      "mine_rank": 172,
+      "mine_rank": 173,
       "gap": 7.98,
       "gap_weighted": 23.94,
       "recover": 0.0
@@ -31090,7 +30947,7 @@
       "slug": "confusiontransposed",
       "difficulty": 3,
       "score": 74.56,
-      "rank": 15,
+      "rank": 14,
       "mine": 62.55,
       "mine_rank": 210,
       "gap": 12.01,
@@ -31116,9 +30973,9 @@
       "slug": "layernormv3",
       "difficulty": 2,
       "score": 66.51,
-      "rank": 10,
+      "rank": 9,
       "mine": 54.39,
-      "mine_rank": 131,
+      "mine_rank": 130,
       "gap": 12.12,
       "gap_weighted": 24.24,
       "recover": 0.0
@@ -31142,7 +30999,7 @@
       "slug": "padv3grad",
       "difficulty": 3,
       "score": 70.92,
-      "rank": 15,
+      "rank": 16,
       "mine": 49.8,
       "mine_rank": 128,
       "gap": 21.12,
@@ -31168,7 +31025,7 @@
       "slug": "quantupdatescatter",
       "difficulty": 2,
       "score": 74.91,
-      "rank": 43,
+      "rank": 44,
       "mine": 68.96,
       "mine_rank": 109,
       "gap": 5.95,
@@ -31209,7 +31066,7 @@
     "vs_me": 281.78
    },
    {
-    "rank": 10,
+    "rank": 9,
     "name": "pipi",
     "score": 1612.16,
     "pass": 10,
@@ -31222,7 +31079,7 @@
       "score": 64.31,
       "rank": 81,
       "mine": 60.3,
-      "mine_rank": 172,
+      "mine_rank": 173,
       "gap": 4.01,
       "gap_weighted": 12.03,
       "recover": 0.0
@@ -31259,9 +31116,9 @@
       "slug": "layernormv3",
       "difficulty": 2,
       "score": 65.04,
-      "rank": 20,
+      "rank": 19,
       "mine": 54.39,
-      "mine_rank": 131,
+      "mine_rank": 130,
       "gap": 10.65,
       "gap_weighted": 21.3,
       "recover": 0.0
@@ -31350,24 +31207,167 @@
     "check": 1612.16,
     "problems_seen": 10,
     "vs_me": 278.09
+   },
+   {
+    "rank": 10,
+    "name": "昇生不息",
+    "score": 1607.23,
+    "pass": 10,
+    "problems": [
+     {
+      "id": 2322,
+      "title": "ConcatD",
+      "slug": "concatd",
+      "difficulty": 3,
+      "score": 70.65,
+      "rank": 12,
+      "mine": 60.3,
+      "mine_rank": 173,
+      "gap": 10.35,
+      "gap_weighted": 31.05,
+      "recover": 0.0
+     },
+     {
+      "id": 2323,
+      "title": "ConfusionTransposeD",
+      "slug": "confusiontransposed",
+      "difficulty": 3,
+      "score": 78.01,
+      "rank": 3,
+      "mine": 62.55,
+      "mine_rank": 210,
+      "gap": 15.46,
+      "gap_weighted": 46.38,
+      "recover": 0.0
+     },
+     {
+      "id": 2325,
+      "title": "CTCLossV2",
+      "slug": "ctclossv2",
+      "difficulty": 2,
+      "score": 58.25,
+      "rank": 22,
+      "mine": 51.54,
+      "mine_rank": 108,
+      "gap": 6.71,
+      "gap_weighted": 13.42,
+      "recover": 0.0
+     },
+     {
+      "id": 2326,
+      "title": "LayerNormV3",
+      "slug": "layernormv3",
+      "difficulty": 2,
+      "score": 67.97,
+      "rank": 6,
+      "mine": 54.39,
+      "mine_rank": 130,
+      "gap": 13.58,
+      "gap_weighted": 27.16,
+      "recover": 0.0
+     },
+     {
+      "id": 2327,
+      "title": "MultilabelMarginLoss",
+      "slug": "multilabelmarginloss",
+      "difficulty": 2,
+      "score": 50.15,
+      "rank": 19,
+      "mine": 33.35,
+      "mine_rank": 246,
+      "gap": 16.8,
+      "gap_weighted": 33.6,
+      "recover": 0.0
+     },
+     {
+      "id": 2328,
+      "title": "PadV3Grad",
+      "slug": "padv3grad",
+      "difficulty": 3,
+      "score": 68.5,
+      "rank": 21,
+      "mine": 49.8,
+      "mine_rank": 128,
+      "gap": 18.7,
+      "gap_weighted": 56.1,
+      "recover": 0.0
+     },
+     {
+      "id": 2329,
+      "title": "PReluGradUpdate",
+      "slug": "prelugradupdate",
+      "difficulty": 1,
+      "score": 75.76,
+      "rank": 10,
+      "mine": 65.4,
+      "mine_rank": 140,
+      "gap": 10.36,
+      "gap_weighted": 10.36,
+      "recover": 0.0
+     },
+     {
+      "id": 2330,
+      "title": "QuantUpdateScatter",
+      "slug": "quantupdatescatter",
+      "difficulty": 2,
+      "score": 78.82,
+      "rank": 25,
+      "mine": 68.96,
+      "mine_rank": 109,
+      "gap": 9.86,
+      "gap_weighted": 19.72,
+      "recover": 0.0
+     },
+     {
+      "id": 2331,
+      "title": "StridedSliceGrad",
+      "slug": "stridedslicegrad",
+      "difficulty": 3,
+      "score": 77.01,
+      "rank": 9,
+      "mine": 65.54,
+      "mine_rank": 75,
+      "gap": 11.47,
+      "gap_weighted": 34.41,
+      "recover": 0.0
+     },
+     {
+      "id": 2332,
+      "title": "SyncBatchNormGatherStats",
+      "slug": "syncbatchnormgatherstats",
+      "difficulty": 2,
+      "score": 69.29,
+      "rank": 58,
+      "mine": 68.81,
+      "mine_rank": 63,
+      "gap": 0.48,
+      "gap_weighted": 0.96,
+      "recover": 0.0
+     }
+    ],
+    "calc": 1607.23,
+    "bonus": 0.0,
+    "check": 1607.23,
+    "problems_seen": 10,
+    "vs_me": 273.16
    }
   ],
   "teams": [
     [1,"算子拓途",1726.34,10,10,3174],
-    [2,"北京范电",1711.25,10,10,1412],
-    [3,"深圳职业技术大学代表队",1694.84,10,10,4591],
-    [4,"米饭仙人2",1688.17,10,10,859],
-    [5,"抽陀螺",1668.62,10,10,2215],
-    [6,"本质嘉豪",1650.11,10,10,591],
-    [7,"不要和我们作队",1649.48,10,10,960],
-    [8,"Ovic",1633.73,10,10,3567],
-    [9,"天才南梁奥特曼",1615.85,10,10,3454],
-    [10,"pipi",1612.16,10,10,2466],
-    [11,"昇生不息",1607.23,10,10,1175],
-    [12,"三角粥",1602.09,10,10,304],
-    [13,"Lizzop",1588.42,10,10,972],
-    [14,"算子冲冲冲",1584.67,10,10,597],
-    [15,"根本没有这么牛的队",1564.54,10,10,1889],
+    [2,"深圳职业技术大学代表队",1694.84,10,10,4591],
+    [3,"米饭仙人2",1688.17,10,10,859],
+    [4,"抽陀螺",1681.61,10,10,2215],
+    [5,"本质嘉豪",1650.11,10,10,591],
+    [6,"不要和我们作队",1649.48,10,10,960],
+    [7,"Ovic",1633.73,10,10,3567],
+    [8,"天才南梁奥特曼",1615.85,10,10,3454],
+    [9,"pipi",1612.16,10,10,2466],
+    [10,"昇生不息",1607.23,10,10,1175],
+    [11,"三角粥",1602.09,10,10,304],
+    [12,"Lizzop",1588.42,10,10,972],
+    [13,"算子冲冲冲",1584.67,10,10,597],
+    [14,"北京范电",1573.83,10,10,1413],
+    [15,"根本没有这么牛的队",1564.33,10,10,1890],
     [16,"争取发ai4s",1563.11,10,10,1041],
     [17,"bakubaku",1558.32,10,10,826],
     [18,"MakeAscendGreatAgain",1558.08,10,10,771],
@@ -31375,11 +31375,11 @@
     [20,"咸粥联盟",1545.44,10,10,1969],
     [21,"d0uB4o",1545.43,10,10,1309],
     [22,"大水队",1532.76,10,10,1042],
-    [23,"永不掉包",1532.01,10,10,4235],
-    [24,"向着瓦纳海姆",1531.44,10,10,1204],
-    [25,"银狼小姐的狗",1529.57,10,10,2753],
-    [26,"九曜队",1528.93,10,10,839],
-    [27,"梁国兴",1527.51,10,10,794],
+    [23,"银狼小姐的狗",1532.07,10,10,2753],
+    [24,"永不掉包",1532.01,10,10,4235],
+    [25,"九曜队",1528.93,10,10,839],
+    [26,"梁国兴",1527.51,10,10,794],
+    [27,"向着瓦纳海姆",1518.66,10,10,1206],
     [28,"sudoAK",1516.7,10,10,859],
     [29,"好电兵2",1507.04,10,10,646],
     [30,"工程一队",1501.03,10,10,2971],
@@ -31404,10 +31404,10 @@
     [49,"mob1sxzhzzq",1470.78,10,10,855],
     [50,"昇华为国",1470.31,10,10,3852],
     [51,"蒜子批发",1463.5,10,10,318],
-    [52,"不贪心小队",1458.19,10,10,2862],
+    [52,"不贪心小队",1458.19,10,10,2863],
     [53,"算有所成队",1457.28,10,10,1421],
     [54,"我们队强的可怕",1451.34,10,10,4094],
-    [55,"A1R",1448.52,10,10,1442],
+    [55,"A1R",1446.6,10,10,1442],
     [56,"群星寂灭",1445.81,10,10,2417],
     [57,"全装猛攻队pro",1444.8,10,10,1913],
     [58,"XJU第二少年团",1443.76,10,10,660],
@@ -31423,8 +31423,8 @@
     [68,"凌云智算小队",1409.17,10,10,1012],
     [69,"梦之翼",1408.35,10,10,2499],
     [70,"吃完就得睡",1408.32,10,10,1379],
-    [71,"绝密ICT堵桥来",1403.0,10,10,1979],
-    [72,"UESTC",1401.9,10,10,2989],
+    [71,"UESTC",1407.78,10,10,2990],
+    [72,"绝密ICT堵桥来",1403.0,10,10,1979],
     [73,"人算不如天算",1398.08,10,10,2817],
     [74,"我想退出乐队",1394.81,10,10,458],
     [75,"算子支配者",1393.66,10,10,209],
@@ -31447,7 +31447,7 @@
     [92,"勉强能跑",1365.04,10,10,792],
     [93,"NebulaAgi",1363.75,10,10,1309],
     [94,"CANNailIt",1363.59,10,10,1689],
-    [95,"高能算子王",1361.7,10,10,455],
+    [95,"高能算子王",1361.7,10,10,456],
     [96,"Aurora星望",1361.6,10,10,1307],
     [97,"哈机密南北绿豆",1361.43,10,10,350],
     [98,"乐邦詹士",1359.99,10,10,520],
@@ -31481,7 +31481,7 @@
     [126,"榴莲大王",1293.49,10,10,482],
     [127,"1415926",1292.27,10,10,396],
     [128,"好运旺李豪",1289.01,10,10,273],
-    [129,"wawei",1288.84,10,10,1674],
+    [129,"wawei",1288.84,10,10,1675],
     [130,"OpMaker",1281.31,10,10,1628],
     [131,"wellwinallthetimE",1279.68,10,10,970],
     [132,"算出来肯定",1278.64,10,10,347],
@@ -31523,15 +31523,15 @@
     [168,"薛文卓",1215.62,10,10,2715],
     [169,"青大优化少年",1214.81,10,10,210],
     [170,"沃也不会啊",1211.44,10,10,4364],
-    [171,"地表最强冲击波战队",1208.54,10,10,277],
-    [172,"伪人组",1208.4,10,10,1115],
-    [173,"深职算子联盟",1203.75,10,10,1528],
-    [174,"请输入",1203.05,10,10,1308],
-    [175,"重邮ICT队",1201.02,10,10,1385],
-    [176,"cpu最队",1200.71,10,10,296],
-    [177,"菜狗菜狗叫叫叫",1197.7,10,10,195],
-    [178,"队名正在火速生成中",1197.17,10,10,257],
-    [179,"无名的小队",1196.01,10,10,546],
+    [171,"无名的小队",1210.92,10,10,546],
+    [172,"地表最强冲击波战队",1208.54,10,10,277],
+    [173,"伪人组",1208.4,10,10,1115],
+    [174,"深职算子联盟",1203.75,10,10,1528],
+    [175,"请输入",1203.05,10,10,1308],
+    [176,"重邮ICT队",1201.02,10,10,1385],
+    [177,"cpu最队",1200.71,10,10,296],
+    [178,"菜狗菜狗叫叫叫",1197.7,10,10,195],
+    [179,"队名正在火速生成中",1197.17,10,10,257],
     [180,"三个邮兵",1195.8,10,10,1678],
     [181,"没有香橙派的香橙队",1195.5,10,10,191],
     [182,"奶龙统治世界",1194.59,10,10,94],
