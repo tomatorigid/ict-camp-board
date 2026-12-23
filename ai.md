@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-24 06:46:17  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-24 06:52:04  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -26,7 +26,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 
 | 项 | 值 |
 |---|---|
-| 赛事名次 | #110 / 1010 支 |
+| 赛事名次 | #111 / 1010 支 |
 | 总榜分（加权） | 1334.07 |
 | 单题分合计 | 580.64 |
 | 通过 | 10/10 题 |
@@ -61,7 +61,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 2326 | LayerNormV3 | layernormv3 | ×2 | Pass | 54.39 | 130 | 米饭仙人2 | 94.95 | -40.56 | -81.12 | 101.12 | 1.41 |
 | 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 33.35 | 246 | 争取发ai4s | 66.18 | -32.83 | -65.66 | 85.66 | 1.75 |
 | 2328 | PadV3Grad | padv3grad | ×3 | Pass | 49.80 | 128 | 北京范电 | 83.40 | -33.60 | -100.80 | 130.80 | 1.31 |
-| 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 65.40 | 140 | 米饭仙人2 | 97.50 | -32.10 | -32.10 | 42.10 | 1.18 |
+| 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 65.40 | 139 | 米饭仙人2 | 97.50 | -32.10 | -32.10 | 42.10 | 1.18 |
 | 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 68.96 | 109 | 算子拓途 | 92.15 | -23.19 | -46.38 | 66.38 | 1.21 |
 | 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 65.54 | 75 | 不要和我们作队 | 84.46 | -18.92 | -56.76 | 86.76 | 1.23 |
 | 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 68.81 | 63 | 算子拓途 | 82.32 | -13.51 | -27.02 | 47.02 | 1.17 |
