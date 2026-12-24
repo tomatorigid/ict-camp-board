@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-25 05:56:38  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-25 06:02:14  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -46,7 +46,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 6 | ConfusionTransposeD | ×3 | 64.54 | pipi | 78.58 | -14.04 | -42.12 | 72.12 | None | 0 | 72.12 |
 | 7 | QuantUpdateScatter | ×2 | 68.87 | 算子拓途 | 91.99 | -23.12 | -46.24 | 66.24 | None | 0 | 66.24 |
 | 8 | MultilabelMarginLoss | ×2 | 38.76 | 咸粥联盟 | 58.92 | -20.16 | -40.32 | 60.32 | None | 0 | 60.32 |
-| 9 | SyncBatchNormGatherStats | ×2 | 68.70 | 算子拓途 | 82.19 | -13.49 | -26.98 | 46.98 | 66 | 65 | 0.72 |
+| 9 | SyncBatchNormGatherStats | ×2 | 68.70 | 算子拓途 | 82.19 | -13.49 | -26.98 | 46.98 | 65 | 64 | 0.73 |
 | 10 | PReluGradUpdate | ×1 | 65.20 | 米饭仙人2 | 97.12 | -31.92 | -31.92 | 41.92 | None | 0 | 41.92 |
 
 合计追回 825.22 分是各题上界之和（每题第一名是不同队伍，此合计 ≠ 追平第 1 队总分）。
@@ -62,9 +62,9 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 38.76 | 149 | 咸粥联盟 | 58.92 | -20.16 | -40.32 | 60.32 | 1.47 |
 | 2328 | PadV3Grad | padv3grad | ×3 | Pass | 49.80 | 132 | 北京范电 | 83.40 | -33.60 | -100.80 | 130.80 | 1.31 |
 | 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 65.20 | 145 | 米饭仙人2 | 97.12 | -31.92 | -31.92 | 41.92 | 1.18 |
-| 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 68.87 | 113 | 算子拓途 | 91.99 | -23.12 | -46.24 | 66.24 | 1.21 |
+| 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 68.87 | 112 | 算子拓途 | 91.99 | -23.12 | -46.24 | 66.24 | 1.21 |
 | 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 64.93 | 78 | 北京范电 | 84.70 | -19.77 | -59.31 | 89.31 | 1.23 |
-| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 68.70 | 66 | 算子拓途 | 82.19 | -13.49 | -26.98 | 46.98 | 1.17 |
+| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 68.70 | 65 | 算子拓途 | 82.19 | -13.49 | -26.98 | 46.98 | 1.17 |
 
 ## 5. 赛事前十逐题得分矩阵
 
