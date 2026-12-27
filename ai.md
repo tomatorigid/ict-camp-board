@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-27 10:24:43  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-27 10:30:16  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -46,7 +46,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 6 | QuantUpdateScatter | ×2 | 71.72 | 算子拓途 | 90.88 | -19.16 | -38.32 | 58.32 | 80 | 79 | 0.74 |
 | 7 | MultilabelMarginLoss | ×2 | 41.02 | 天才南梁奥特曼 | 59.00 | -17.98 | -35.96 | 55.96 | None | 0 | 55.96 |
 | 8 | CTCLossV2 | ×2 | 60.75 | 北京范电 | 78.23 | -17.48 | -34.96 | 54.96 | 67 | 66 | 0.83 |
-| 9 | SyncBatchNormGatherStats | ×2 | 73.96 | MakeOpsGreatAgain | 82.07 | -8.11 | -16.22 | 36.22 | 29 | 28 | 1.29 |
+| 9 | SyncBatchNormGatherStats | ×2 | 73.96 | MakeOpsGreatAgain | 82.07 | -8.11 | -16.22 | 36.22 | 30 | 29 | 1.25 |
 | 10 | PReluGradUpdate | ×1 | 70.53 | 抽陀螺 | 91.63 | -21.10 | -21.10 | 31.10 | None | 0 | 31.10 |
 
 合计追回 690.69 分是各题上界之和（每题第一名是不同队伍，此合计 ≠ 追平第 1 队总分）。
@@ -55,7 +55,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 
 | 题号 | 题目 | slug | 倍率 | 状态 | 我队分 | 我方名次 | 第①名 | 第①分 | 单题差距 | 加权差距 | 追回分 | 用时倍数 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2322 | ConcatD | concatd | ×3 | Pass | 59.79 | 218 | 深圳职业技术大学代表队 | 78.31 | -18.52 | -55.56 | 85.56 | 1.26 |
+| 2322 | ConcatD | concatd | ×3 | Pass | 59.79 | 217 | 深圳职业技术大学代表队 | 78.31 | -18.52 | -55.56 | 85.56 | 1.26 |
 | 2323 | ConfusionTransposeD | confusiontransposed | ×3 | Pass | 66.69 | 135 | 深圳职业技术大学代表队 | 79.40 | -12.71 | -38.13 | 68.13 | 1.13 |
 | 2325 | CTCLossV2 | ctclossv2 | ×2 | Pass | 60.75 | 67 | 北京范电 | 78.23 | -17.48 | -34.96 | 54.96 | 1.19 |
 | 2326 | LayerNormV3 | layernormv3 | ×2 | Pass | 62.46 | 132 | 三驱不是区 | 85.38 | -22.92 | -45.84 | 65.84 | 1.19 |
@@ -64,7 +64,7 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 | 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 70.53 | 128 | 抽陀螺 | 91.63 | -21.10 | -21.10 | 31.10 | 1.19 |
 | 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 71.72 | 80 | 算子拓途 | 90.88 | -19.16 | -38.32 | 58.32 | 1.13 |
 | 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 62.05 | 127 | 北京范电 | 86.63 | -24.58 | -73.74 | 103.74 | 1.22 |
-| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 73.96 | 29 | MakeOpsGreatAgain | 82.07 | -8.11 | -16.22 | 36.22 | 1.14 |
+| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 73.96 | 30 | MakeOpsGreatAgain | 82.07 | -8.11 | -16.22 | 36.22 | 1.14 |
 
 ## 5. 赛事前十逐题得分矩阵
 
