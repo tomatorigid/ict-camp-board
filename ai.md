@@ -4,7 +4,7 @@
 > 本文件由 fetch_data.py 每次抓取自动覆盖；机器请直接读本文件或 data.json，不要解析 HTML。
 > 原始全量数据：https://www.fuling.dns.army/ict-dashboard/data.json
 
-generated_at: 2026-12-29 21:02:32  (Asia/Shanghai, UTC+8)
+generated_at: 2026-12-30 04:17:37  (Asia/Shanghai, UTC+8)
 team: 哦不对一一哦对的对的
 contest: 第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）
 batch[b1]: 第一批 2026/11/02 – 2026/12/28，10 题
@@ -55,16 +55,16 @@ batch[b2]: 第二批 2027/01/05 – 2027/03/04（未开放）
 
 | 题号 | 题目 | slug | 倍率 | 状态 | 我队分 | 我方名次 | 第①名 | 第①分 | 单题差距 | 加权差距 | 追回分 | 用时倍数 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2322 | ConcatD | concatd | ×3 | Pass | 62.12 | 164 | 深圳职业技术大学代表队 | 79.16 | -17.04 | -51.12 | 81.12 | 1.23 |
-| 2323 | ConfusionTransposeD | confusiontransposed | ×3 | Pass | 64.29 | 217 | 名字别再重复了对对队 | 79.20 | -14.91 | -44.73 | 74.73 | 1.16 |
-| 2325 | CTCLossV2 | ctclossv2 | ×2 | Pass | 58.32 | 100 | 本质嘉豪 | 79.77 | -21.45 | -42.90 | 62.90 | 1.21 |
-| 2326 | LayerNormV3 | layernormv3 | ×2 | Pass | 63.73 | 135 | 算子别和我作队 | 86.50 | -22.77 | -45.54 | 65.54 | 1.24 |
-| 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 40.25 | 161 | 深圳职业技术大学代表队 | 61.32 | -21.07 | -42.14 | 62.14 | 1.41 |
-| 2328 | PadV3Grad | padv3grad | ×3 | Pass | 49.48 | 163 | 名字别再重复了对对队 | 88.01 | -38.53 | -115.59 | 145.59 | 1.35 |
-| 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 72.85 | 100 | 咸粥联盟 | 91.18 | -18.33 | -18.33 | 28.33 | 1.18 |
-| 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 71.75 | 102 | 算子拓途 | 90.81 | -19.06 | -38.12 | 58.12 | 1.17 |
-| 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 59.18 | 173 | 天才南梁奥特曼 | 82.11 | -22.93 | -68.79 | 98.79 | 1.28 |
-| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 73.94 | 38 | 根本没有这么牛的队 | 83.55 | -9.61 | -19.22 | 39.22 | 1.14 |
+| 2322 | ConcatD | concatd | ×3 | Pass | 62.12 | 164 | 深圳职业技术大学代表队 | 79.16 | -17.04 | -51.12 | 81.12 | 1.40 |
+| 2323 | ConfusionTransposeD | confusiontransposed | ×3 | Pass | 64.29 | 217 | 名字别再重复了对对队 | 79.20 | -14.91 | -44.73 | 74.73 | 1.73 |
+| 2325 | CTCLossV2 | ctclossv2 | ×2 | Pass | 58.32 | 100 | 本质嘉豪 | 79.77 | -21.45 | -42.90 | 62.90 | 13.58 |
+| 2326 | LayerNormV3 | layernormv3 | ×2 | Pass | 63.73 | 135 | 算子别和我作队 | 86.50 | -22.77 | -45.54 | 65.54 | 1.55 |
+| 2327 | MultilabelMarginLoss | multilabelmarginloss | ×2 | Pass | 40.25 | 161 | 深圳职业技术大学代表队 | 61.32 | -21.07 | -42.14 | 62.14 | 32.89 |
+| 2328 | PadV3Grad | padv3grad | ×3 | Pass | 49.48 | 163 | 名字别再重复了对对队 | 88.01 | -38.53 | -115.59 | 145.59 | 1.76 |
+| 2329 | PReluGradUpdate | prelugradupdate | ×1 | Pass | 72.85 | 100 | 咸粥联盟 | 91.18 | -18.33 | -18.33 | 28.33 | 1.20 |
+| 2330 | QuantUpdateScatter | quantupdatescatter | ×2 | Pass | 71.75 | 102 | 算子拓途 | 90.81 | -19.06 | -38.12 | 58.12 | 1.18 |
+| 2331 | StridedSliceGrad | stridedslicegrad | ×3 | Pass | 59.18 | 173 | 天才南梁奥特曼 | 82.11 | -22.93 | -68.79 | 98.79 | 1.49 |
+| 2332 | SyncBatchNormGatherStats | syncbatchnormgatherstats | ×2 | Pass | 73.94 | 38 | 根本没有这么牛的队 | 83.55 | -9.61 | -19.22 | 39.22 | 1.27 |
 
 ## 5. 赛事前十逐题得分矩阵
 
